@@ -1,0 +1,64 @@
+{
+  "drive_network": {
+    "nodes_raw": 37163,
+    "nodes_dup_removed": 1,
+    "nodes_isolated_removed": 0,
+    "nodes_clean": 37162,
+    "nodes_in_city_core": 19222,
+    "edges_raw": 91227,
+    "edges_self_loops_removed": 928,
+    "edges_emergency_removed": 2,
+    "edges_clean": 90297,
+    "edges_in_city_core": 48039,
+    "edges_closed_access_flagged": 64,
+    "lanes_imputed_pct": 50.8,
+    "maxspeed_imputed_pct": 45.9
+  },
+  "walk_network_city": {
+    "nodes_all_raw": 220228,
+    "nodes_all_dup_removed": 2,
+    "edges_all_raw": 565495,
+    "removed_self_loops": 4914,
+    "removed_outside_city_buffer": 278143,
+    "removed_motorways": 754,
+    "removed_private_or_no_access": 15184,
+    "removed_driveways_parking_service": 59629,
+    "nodes_walk_city_clean": 82626,
+    "edges_walk_city_clean": 206871,
+    "dedicated_walkway_edges": 82442
+  },
+  "aadt": {
+    "rows_raw": 2398,
+    "dropped_useless_cols": [
+      "Location Error",
+      "GIS Shape Length"
+    ],
+    "duplicate_station_ids_merged": 177,
+    "unique_stations": 2221,
+    "mainline_stations": 1445,
+    "ramp_stations": 776,
+    "stations_with_vehicle_class": 362,
+    "node_match_status_unique": {
+      "none": 1194,
+      "both": 549,
+      "partial": 478
+    }
+  },
+  "bus": {
+    "routes_clean": 66,
+    "routes_matched_to_stops": 66,
+    "citylink_codes_standardized": 12,
+    "stops_clean": 2654,
+    "duplicate_route_tokens_removed": 175,
+    "invalid_000_tokens_removed": 2,
+    "stops_with_shelter": 359,
+    "shelter_rate_pct": 13.5,
+    "median_dist_to_walk_node_m": 15.2,
+    "median_dist_to_drive_node_m": 24.55
+  },
+  "edge_names": {
+    "rows_raw": 11844,
+    "null_name_or_empty_removed": 1,
+    "rows_clean": 11843
+  }
+}

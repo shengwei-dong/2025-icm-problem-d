@@ -1,0 +1,220 @@
+﻿==============================================================================
+1. CITED NODES EXIST?
+cited=80 missing=0 []
+==============================================================================
+2. STITCH PAIRS: straight-line distance vs claimed length, direction sanity
+I-95 SW NB   2700205168(-76.6732,39.2611) -> 49473041(-76.6537,39.2713)
+             straight=   2026 m  claimed= 2130 m  ratio=1.05  dlat=+0.0102 dir=OK
+I-95 SW SB   268094742(-76.6732,39.2617) -> 37707505(-76.6749,39.2590)
+             straight=    331 m  claimed=  350 m  ratio=1.06  dlat=-0.0027 dir=OK
+I-95 NE NB   3219333344(-76.5331,39.3144) -> 649805776(-76.5279,39.3242)
+             straight=   1170 m  claimed= 1230 m  ratio=1.05  dlat=+0.0097 dir=OK
+I-95 NE SB   649805924(-76.5264,39.3265) -> 2723685986(-76.5329,39.3127)
+             straight=   1641 m  claimed= 1720 m  ratio=1.05  dlat=-0.0139 dir=OK
+I-895 SW NB  37850982(-76.6453,39.2312) -> 1931024008(-76.6068,39.2405)
+             straight=   3465 m  claimed= 3640 m  ratio=1.05  dlat=+0.0093 dir=OK
+I-895 SW SB  49452282(-76.6111,39.2400) -> 37355413(-76.6491,39.2322)
+             straight=   3394 m  claimed= 3560 m  ratio=1.05  dlat=-0.0079 dir=OK
+I-895 NE NB  4453501435(-76.5381,39.3144) -> 649805776(-76.5279,39.3242)
+             straight=   1394 m  claimed= 1460 m  ratio=1.05  dlat=+0.0098 dir=OK
+I-895 NE SB  649805924(-76.5264,39.3265) -> 49394161(-76.5382,39.3148)
+             straight=   1652 m  claimed= 1730 m  ratio=1.05  dlat=-0.0117 dir=OK
+==============================================================================
+3. DO THE STITCH ENDPOINTS LOOK LIKE FREEWAY ENDS? (incident edges, closed excluded)
+2700205168(-76.6732,39.2611) out=0 in=1
+    OUT: 
+    IN : nan|I 95|motorway|275m
+49473041(-76.6537,39.2713) out=2 in=0
+    OUT: nan|I 95|motorway|851m; nan|nan|motorway_link|388m
+    IN : 
+268094742(-76.6732,39.2617) out=0 in=2
+    OUT: 
+    IN : nan|I 95|motorway|1847m; nan|nan|motorway_link|712m
+37707505(-76.6749,39.2590) out=1 in=0
+    OUT: nan|I 95|motorway|263m
+    IN : 
+3219333344(-76.5331,39.3144) out=0 in=1
+    OUT: 
+    IN : nan|I 95|motorway|1037m
+649805776(-76.5279,39.3242) out=1 in=0
+    OUT: John F. Kennedy Memorial Highway|I 95|motorway|2865m
+    IN : 
+649805924(-76.5264,39.3265) out=0 in=1
+    OUT: 
+    IN : John F. Kennedy Memorial Highway|I 95|motorway|2363m
+2723685986(-76.5329,39.3127) out=1 in=0
+    OUT: nan|I 95|motorway|454m
+    IN : 
+37850982(-76.6453,39.2312) out=0 in=2
+    OUT: 
+    IN : Harbor Tunnel Thruway|I 895|motorway|1837m; nan|nan|motorway_link|485m
+1931024008(-76.6068,39.2405) out=1 in=1
+    OUT: Harbor Tunnel Thruway|I 895|motorway|1502m
+    IN : nan|nan|motorway_link|344m
+49452282(-76.6111,39.2400) out=1 in=1
+    OUT: nan|nan|motorway_link|591m
+    IN : Harbor Tunnel Thruway|I 895|motorway|1590m
+37355413(-76.6491,39.2322) out=2 in=0
+    OUT: Harbor Tunnel Thruway|I 895|motorway|1229m; nan|nan|motorway_link|712m
+    IN : 
+4453501435(-76.5381,39.3144) out=0 in=2
+    OUT: 
+    IN : Harbor Tunnel Thruway|I 895|motorway|345m; nan|nan|motorway_link|354m
+49394161(-76.5382,39.3148) out=2 in=0
+    OUT: Harbor Tunnel Thruway|I 895|motorway|181m; nan|nan|motorway_link|466m
+    IN : 
+37384740(-76.6672,39.2329) out=1 in=1
+    OUT: nan|nan|motorway_link|555m
+    IN : Baltimore Beltway|I 695|motorway|91m
+1930984860(-76.6675,39.2354) out=1 in=1
+    OUT: Baltimore Beltway|I 695|motorway|154m
+    IN : nan|nan|motorway_link|474m
+49506791(-76.5861,39.2111) out=2 in=2
+    OUT: Pennington Avenue|MD 173|secondary|118m; Pennington Avenue|MD 173|secondary|212m
+    IN : Pennington Avenue|MD 173|secondary|212m; Pennington Avenue|MD 173|secondary|38m
+==============================================================================
+4. SHORTEST PATH: is the city-county break real? (free-flow time, closed edges excluded)
+I-95 SW gateway 37707799 -> Fort McHenry tunnel entry 248799809
+    no stitch: 39.19 min   with stitch: 7.48 min
+I-95 SW gateway 37707799 -> tunnel exit 2719002559
+    no stitch: 41.32 min   with stitch: 9.80 min
+I-895 SW gateway 37390446 -> Harbor tunnel entry 49451594
+    no stitch: UNREACHABLE   with stitch: 7.00 min
+I-895 SW gateway 37390446 -> Harbor tunnel exit 49404636
+    no stitch: UNREACHABLE   with stitch: 10.49 min
+==============================================================================
+5. STATION -> EDGE MAPPING TABLE: do the claimed edges exist?
+-- T0007 I-95 Fort McHenry
+   (248799809->2719002559) Fort McHenry Tunnel (Bore 3)|I 95|motorway|len=3435m|lanes=3.0|cap=6000|tunnel=True|bridge=False|oneway=True|imputed_lanes=False
+   (631344883->3650910172) Fort McHenry Tunnel (Bore 4)|I 95|motorway|len=2711m|lanes=2.0|cap=4000|tunnel=True|bridge=False|oneway=True|imputed_lanes=False
+   (49400692->631343507) Fort McHenry Tunnel (Bore 1)|I 95|motorway|len=2981m|lanes=2.5|cap=5000|tunnel=True|bridge=False|oneway=True|imputed_lanes=False
+   (49473262->49473153) Fort McHenry Tunnel (Bore 2)|I 95|motorway|len=3744m|lanes=2.0|cap=4000|tunnel=True|bridge=False|oneway=True|imputed_lanes=False
+-- T0004 I-895 Harbor Tunnel
+   (49451594->49404636) Harbor Tunnel Thruway / Baltimore Harbor Tunnel|I 895|motorway|len=4677m|lanes=4.5|cap=9000|tunnel=True|bridge=True|oneway=True|imputed_lanes=False
+   (9660093703->1690031522) Harbor Tunnel Thruway / Baltimore Harbor Tunnel|I 895|motorway|len=3825m|lanes=3.2|cap=6400|tunnel=True|bridge=True|oneway=True|imputed_lanes=False
+-- B240006 MD 2 Hanover St
+   (49438222->1921377315) South Hanover Street|MD 2|primary|len=694m|lanes=5.0|cap=5500|tunnel=False|bridge=True|oneway=False|imputed_lanes=False
+   (1921377315->49438222) South Hanover Street|MD 2|primary|len=694m|lanes=5.0|cap=5500|tunnel=False|bridge=True|oneway=False|imputed_lanes=False
+-- BC044 I-895 Frankfurst
+   (49385641->49452282) Harbor Tunnel Thruway|I 895|motorway|len=1590m|lanes=2.0|cap=4000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+   (1931024008->632729167) Harbor Tunnel Thruway|I 895|motorway|len=1502m|lanes=2.5|cap=5000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+-- B240123 I-95 Washington Blvd
+   (49472928->49407881) nan|I 95|motorway|len=725m|lanes=4.0|cap=8000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+   (267904216->27033798) nan|I 95|motorway|len=972m|lanes=3.0|cap=6000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+-- B240124 I-95 MD 150
+   (27033900->27033915) nan|I 95|motorway|len=1527m|lanes=4.0|cap=8000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+   (2719719021->49473282) nan|I 95|motorway|len=1499m|lanes=4.0|cap=8000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+-- B1097 I-695 US 40 east beltway
+   (1334545119->37575437) Baltimore Beltway|I 695|motorway|len=1271m|lanes=2.5|cap=5000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+   (37314337->37578460) Baltimore Beltway|I 695|motorway|len=902m|lanes=2.0|cap=4000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+-- B1113 I-695 Arbutus
+   (37575698->37575629) Baltimore Beltway|I 695|motorway|len=1191m|lanes=2.5|cap=5000|tunnel=False|bridge=False|oneway=True|imputed_lanes=False
+   (266721638->9265750741) Baltimore Beltway|I 695|motorway|len=996m|lanes=4.0|cap=8000|tunnel=False|bridge=True|oneway=True|imputed_lanes=False
+==============================================================================
+6. STATION ARITHMETIC (two-way peak = base*K, main/secondary = base*K*D)
+B1097    AADT=   99070 AAWDT=  105010 K= 8.08 D=53.89 lanes=6 C/F=C NE=49.34 SW=50.66
+         2way(AAWDT)=   8485 (claim 8484)  2way(AADT)=   8005  main=  4572 (claim 4572)  sec=  3912 (claim 3912)  main(AADT base)=  4314
+         desc=MD695-.30 MI N OF US40 | section=US 40 TO MD 702
+B1113    AADT=  185250 AAWDT=  190810 K= 6.98 D=53.23 lanes=9 C/F=C NE=48.03 SW=51.97
+         2way(AAWDT)=  13319 (claim 13318)  2way(AADT)=  12930  main=  7089 (claim 7089)  sec=  6229 (claim 6229)  main(AADT base)=  6883
+         desc=IS695-.40 MI N OF US1 (ARBUTUS) | section=US 1 TO MD 372
+B240006  AADT=   38142 AAWDT=   40432 K= 8.07 D=59.39 lanes=4 C/F=F NE=56.6 SW=43.4
+         2way(AAWDT)=   3263 (claim 3263)  2way(AADT)=   3078  main=  1938 (claim 1938)  sec=  1325 (claim 1325)  main(AADT base)=  1828
+         desc=MD2-.20 MI S OF McCOMAS ST | section=POTEE ST TO W MONTGOMERY ST
+B240123  AADT=  182984 AAWDT=  188474 K= 7.04 D=51.29 lanes=7 C/F=F NE=48.77 SW=51.23
+         2way(AAWDT)=  13269 (claim 13269)  2way(AADT)=  12882  main=  6805 (claim 6806)  sec=  6463 (claim 6463)  main(AADT base)=  6607
+         desc=IS95-.30 MI N OF WASHINGTON BLVD | section=WASHINGTON BLVD TO IS 395
+B240124  AADT=  138824 AAWDT=  142994 K= 7.01 D=60.37 lanes=7 C/F=F NE=48.95 SW=51.05
+         2way(AAWDT)=  10024 (claim 10024)  2way(AADT)=   9732  main=  6051 (claim 6051)  sec=  3972 (claim 3973)  main(AADT base)=  5875
+         desc=IS95-.30 MI S OF MD150 | section=INTERSTATE AVE TO MD 150
+BC044    AADT=   70633 AAWDT=   72753 K= 6.91 D=54.12 lanes=4 C/F=F NE=48.93 SW=51.07
+         2way(AAWDT)=   5027 (claim 5027)  2way(AADT)=   4881  main=  2721 (claim 2721)  sec=  2306 (claim 2306)  main(AADT base)=  2641
+         desc=IS895-.30 MI S OF FRANKFURST AVE | section=POTEE ST (MD 2) TO FRANKFURST AVE
+T0004    AADT=   80209 AAWDT=   82203 K= 7.70 D=54.00 lanes=5 C/F=F NE=48.73 SW=51.27
+         2way(AAWDT)=   6330 (claim 6330)  2way(AADT)=   6176  main=  3418 (claim 3418)  sec=  2912 (claim 2912)  main(AADT base)=  3335
+         desc=IS 895 at Baltimore Harbor Tunnel | section=FRANKFURST AVE TO HOLABIRD AVE
+T0006    AADT=   34121 AAWDT=   39152 K=12.10 D=57.00 lanes=5 C/F=F NE=50.64 SW=49.36
+         2way(AAWDT)=   4737 (claim 4737)  2way(AADT)=   4129  main=  2700 (claim 2700)  sec=  2037 (claim 2037)  main(AADT base)=  2353
+         desc=MD 695 at Francis Scott Key Bridge | section=BALTIMORE CO/L TO QUARANTINE RD | RAMP 1 (TO MD 695A) TO BALTO CITY LINE
+T0007    AADT=  121275 AAWDT=  128108 K= 8.60 D=57.00 lanes=8 C/F=F NE=49.21 SW=50.79
+         2way(AAWDT)=  11017 (claim 11017)  2way(AADT)=  10430  main=  6280 (claim 6280)  sec=  4737 (claim 4737)  main(AADT base)=  5945
+         desc=IS 95 at Fort McHenry Tunnel | section=IS 395 TO INTERSTATE AVE
+==============================================================================
+7. CLOSED-ACCESS EDGES: are 14 of them the I-695 north approach?
+closed total=64
+closed with 695 in ref/name = 8
+   27029857->775383890 Baltimore Beltway|I 695|motorway|len=535m|lanes=2.0|cap=4000
+   37574728->1334544861 Baltimore Beltway|I 695|motorway|len=1321m|lanes=2.0|cap=4000
+   37574794->37574728 Baltimore Beltway|I 695|motorway|len=1492m|lanes=2.0|cap=4000
+   37577875->37577918 Baltimore Beltway|I 695|motorway|len=1070m|lanes=2.0|cap=4000
+   775383890->11735704183 Baltimore Beltway|I 695|motorway|len=61m|lanes=2.0|cap=4000
+   10053084035->775383839 Baltimore Beltway|I 695|motorway|len=503m|lanes=2.0|cap=4000
+   11735704183->11763173297 Baltimore Beltway|I 695|motorway|len=1139m|lanes=2.0|cap=4000
+   11763173296->10053084035 Baltimore Beltway|I 695|motorway|len=1187m|lanes=2.0|cap=4000
+-- all closed edges grouped by name/ref --
+   ('-', '-', 'motorway_link') n=11 total_len=2179m
+   ('-', '-', 'unclassified') n=1 total_len=104m
+   ('Baltimore Beltway', 'I 695', 'motorway') n=8 total_len=7308m
+   ('Carroll Island Road', '-', 'tertiary') n=2 total_len=1344m
+   ('Doll Avenue', '-', 'residential') n=2 total_len=238m
+   ('East Hoffman Street', '-', 'residential') n=2 total_len=64m
+   ('Enclave Court', '-', 'residential') n=2 total_len=63m
+   ('Glen Drive', '-', 'unclassified') n=2 total_len=758m
+   ('Gorsuch Mill Road', '-', 'unclassified') n=4 total_len=3876m
+   ('Hopkins Lane', '-', 'residential') n=2 total_len=279m
+   ('Leadenhall Street', '-', 'unclassified') n=2 total_len=1213m
+   ('Mohrs Lane', '-', 'residential') n=4 total_len=1102m
+   ('Nevada Street', '-', 'unclassified') n=1 total_len=209m
+   ('New Gerst Lane', '-', 'residential') n=2 total_len=775m
+   ('Norfolk Street', '-', 'unclassified') n=2 total_len=160m
+   ('Norfolk Street / Kent Street', '-', 'unclassified') n=2 total_len=530m
+   ('North Calverton Road', '-', 'residential') n=2 total_len=100m
+   ('Nursery Place', '-', 'unclassified') n=2 total_len=241m
+   ('Russell Street', '-', 'residential') n=2 total_len=674m
+   ('Salerno Place', '-', 'unclassified') n=2 total_len=166m
+   ('Skyview', '-', 'residential') n=2 total_len=71m
+   ('Technology Way', '-', 'residential') n=2 total_len=257m
+   ('Washington Boulevard', '-', 'residential') n=1 total_len=65m
+   ('Wire Mill Road', '-', 'residential') n=2 total_len=3516m
+==============================================================================
+8. ARE THE VIRTUAL NODES REALLY OUTSIDE THE GRAPH?
+v_HP Hawkins Point: nearest node 11763173296 at (-76.5227,39.2213) dist=1583 m
+v_I97 I-695/I-97: nearest node 37448849 at (-76.6390,39.2264) dist=2782 m
+MD173 point claimed (-76.5861,39.2111): nearest node 49506791 at (-76.5861,39.2111) dist=5 m
+network bbox: lon -76.8888135 -76.3398094  lat 39.1988939 39.7210905
+node 49506791 coords: 49506791(-76.5861,39.2111)  49413815: 49413815(-76.5840,39.2087)
+==============================================================================
+9. ZONE CONNECTOR NODES: which road are they on?
+37707799(-76.7094,39.2358) deg=3
+     nan|I 95|motorway|oneway=True|lanes=4.0
+     nan|nan|motorway_link|oneway=True|lanes=1.0
+37362344(-76.7056,39.2386) deg=3
+     nan|I 95|motorway|oneway=True|lanes=4.0
+     nan|I 95|motorway|oneway=True|lanes=4.5
+     nan|nan|motorway_link|oneway=True|lanes=1.0
+37390446(-76.7018,39.2182) deg=1
+     Harbor Tunnel Thruway|I 895|motorway|oneway=True|lanes=2.5
+37851056(-76.6994,39.2189) deg=1
+     Harbor Tunnel Thruway|I 895|motorway|oneway=True|lanes=2.0
+37407258(-76.4535,39.3754) deg=3
+     John F. Kennedy Memorial Highway|I 95|motorway|oneway=True|lanes=4.0
+     John F. Kennedy Memorial Highway|I 95|motorway|oneway=True|lanes=5.0
+     nan|nan|motorway_link|oneway=True|lanes=1.0
+37708474(-76.4530,39.3749) deg=3
+     John F. Kennedy Memorial Highway|I 95|motorway|oneway=True|lanes=4.0
+     John F. Kennedy Memorial Highway|I 95|motorway|oneway=True|lanes=4.5
+     nan|nan|motorway_link|oneway=True|lanes=2.0
+387550137(-76.5097,39.3668) deg=3
+     Baltimore Beltway|I 695|motorway|oneway=True|lanes=3.0
+     Baltimore Beltway|I 695|motorway|oneway=True|lanes=4.5
+     nan|nan|motorway_link|oneway=True|lanes=1.0
+960965847(-76.7366,39.2867) deg=3
+     Baltimore National Pike|US 40|primary|oneway=True|lanes=3.0
+     nan|nan|primary_link|oneway=True|lanes=1.5
+37756260(-76.7199,39.2747) deg=6
+     Dunmore Road|nan|residential|oneway=False|lanes=2.0
+     Frederick Road|MD 144|primary|oneway=False|lanes=2.0
+9265750727(-76.6909,39.2563) deg=4
+     Southwestern Boulevard|US 1|primary|oneway=True|lanes=1.0
+     Southwestern Boulevard|US 1|primary|oneway=True|lanes=1.5
+     nan|nan|motorway_link|oneway=True|lanes=1.0

@@ -1,0 +1,152 @@
+﻿==============================================================================
+A. ZONE CONNECTORS: position, degree, in/out edges, dead-end check
+-- Z1 Dundalk/port
+   37582148 (-76.5226,39.2550) out=2 in=2
+       OUT: Mornington Road|nan|residential|12m; South Dundalk Avenue / Dundalk Avenue|nan|primary|163m
+       IN : Dundalk Avenue|nan|primary|259m; Mornington Road|nan|residential|76m
+   37677132 (-76.4953,39.2667) out=4 in=4
+       OUT: Lynch Road|nan|residential|111m; Lynch Road|nan|tertiary|83m; Wise Avenue|nan|secondary|373m
+       IN : Lynch Road|nan|residential|111m; Lynch Road|nan|tertiary|83m; Wise Avenue|nan|secondary|373m
+   1030356845 (-76.4759,39.2424) out=2 in=3
+       OUT: Peninsula Expressway|MD 157|primary|1824m; Peninsula Expressway|MD 157|primary|66m
+       IN : Peninsula Expressway|MD 157|primary|1824m; Peninsula Expressway|MD 157|primary|66m; nan|nan|primary_link|80m
+-- Z2 south external
+   v_HP (-76.5320,39.2090) out=0 in=0  <-- DEAD END
+   v_I97 (-76.6320,39.2020) out=0 in=0  <-- DEAD END
+-- Z3 S Baltimore
+   49521022 (-76.6039,39.2368) out=4 in=4
+       OUT: 5th Street|nan|residential|66m; East Patapsco Avenue|MD 173|secondary|143m
+       IN : 5th Street|nan|residential|66m; East Patapsco Avenue|MD 173|secondary|143m
+   49469237 (-76.5914,39.2228) out=3 in=3
+       OUT: Church Street|MD 171|secondary|136m; Church Street|MD 171|secondary|143m; Prudence Street|nan|residential|86m
+       IN : Church Street|MD 171|secondary|136m; Church Street|MD 171|secondary|143m; Prudence Street|nan|residential|86m
+   49437729 (-76.6110,39.2390) out=3 in=3
+       OUT: East Patapsco Avenue|MD 173|primary|11m; Potee Street|MD 2|primary|167m; West Patapsco Avenue|nan|primary|1735m
+       IN : East Patapsco Avenue|MD 173|primary|11m; Potee Street|MD 2|primary|67m; West Patapsco Avenue|nan|primary|1801m
+-- Z4 CBD
+   288278897 (-76.6152,39.2904) out=3 in=2
+       OUT: Fayette Street|nan|secondary_link|154m; North Charles Street|nan|secondary|82m; West Fayette Street|nan|secondary|108m
+       IN : East Fayette Street|nan|secondary|114m; North Charles Street|nan|secondary|93m
+   49480794 (-76.6088,39.2878) out=2 in=2
+       OUT: East Lombard Street|nan|primary|117m; South Gay Street|nan|primary|95m
+       IN : East Lombard Street|nan|primary|164m; South Gay Street|nan|primary|117m
+   49514159 (-76.6198,39.2962) out=2 in=2
+       OUT: North Howard Street|nan|primary|127m; West Centre Street|nan|secondary|130m
+       IN : North Howard Street|nan|primary|142m; West Centre Street|nan|secondary|142m
+-- Z5 W Baltimore
+   49466562 (-76.6532,39.2948) out=4 in=4
+       OUT: Edmondson Avenue|nan|secondary|134m; Edmondson Avenue|nan|secondary|242m; North Bentalou Street|nan|residential|77m
+       IN : Edmondson Avenue|nan|secondary|134m; Edmondson Avenue|nan|secondary|242m; North Bentalou Street|nan|residential|77m
+   49457784 (-76.6425,39.3101) out=4 in=4
+       OUT: Pennsylvania Avenue|nan|primary|113m; Pennsylvania Avenue|nan|primary|181m; West North Avenue|US 1;US 40 Truck|primary|101m
+       IN : Pennsylvania Avenue|nan|primary|113m; Pennsylvania Avenue|nan|primary|181m; West North Avenue|US 1;US 40 Truck|primary|101m
+   49462180 (-76.6682,39.2859) out=4 in=4
+       OUT: Lohrs Lane / South Mount Olivet Lane|nan|residential|155m; North Mount Olivet Lane|nan|residential|165m; West Baltimore Street|nan|secondary|71m
+       IN : Lohrs Lane / South Mount Olivet Lane|nan|residential|155m; North Mount Olivet Lane|nan|residential|165m; West Baltimore Street|nan|secondary|71m
+-- Z6 E Baltimore
+   49488617 (-76.5783,39.2921) out=3 in=2
+       OUT: East Baltimore Street|nan|secondary|59m; East Baltimore Street|nan|secondary|63m; North Belnord Avenue|nan|residential|125m
+       IN : East Baltimore Street|nan|secondary|59m; East Baltimore Street|nan|secondary|63m
+   2389081131 (-76.5644,39.2806) out=2 in=2
+       OUT: O'Donnell Street|nan|primary|564m; South Eaton Street|nan|residential|127m
+       IN : O'Donnell Street|nan|primary|126m; South Eaton Street|nan|residential|127m
+   49414092 (-76.5885,39.3088) out=6 in=6
+       OUT: East Federal Street|nan|tertiary|101m; East Federal Street|nan|tertiary|75m; North Chester Street|nan|residential|117m
+       IN : East Federal Street|nan|tertiary|101m; East Federal Street|nan|tertiary|75m; North Chester Street|nan|residential|117m
+-- Z7 N/Towson
+   37622659 (-76.6055,39.3959) out=3 in=3
+       OUT: University Avenue|nan|unclassified|13m; University Avenue|nan|unclassified|27m; West Burke Avenue|MD 45 Bypass|primary|24m
+       IN : Bosley Avenue|MD 45 Bypass|primary|122m; University Avenue|nan|unclassified|13m; University Avenue|nan|unclassified|27m
+   49563379 (-76.6282,39.3619) out=2 in=2
+       OUT: Kemper Road|nan|residential|165m; West Northern Parkway|nan|primary|419m
+       IN : Kemper Road|nan|residential|165m; West Northern Parkway|nan|primary|68m
+   49537541 (-76.5782,39.3680) out=2 in=2
+       OUT: East Northern Parkway|nan|primary|268m; Hillen Road|nan|tertiary|16m
+       IN : East Northern Parkway|nan|primary|242m; Hillen Road|nan|tertiary|16m
+-- Z8 W suburb
+   37756260 (-76.7199,39.2747) out=3 in=3
+       OUT: Dunmore Road|nan|residential|23m; Frederick Road|MD 144|primary|15m; Frederick Road|MD 144|primary|59m
+       IN : Dunmore Road|nan|residential|23m; Frederick Road|MD 144|primary|15m; Frederick Road|MD 144|primary|59m
+   9265750727 (-76.6909,39.2563) out=2 in=2
+       OUT: Southwestern Boulevard|US 1|primary|500m; nan|nan|motorway_link|21m
+       IN : Southwestern Boulevard|US 1|primary|203m; nan|nan|motorway_link|11m
+   960965847 (-76.7366,39.2867) out=2 in=1
+       OUT: Baltimore National Pike|US 40|primary|183m; nan|nan|primary_link|242m
+       IN : Baltimore National Pike|US 40|primary|59m
+-- Z9 NE gateway
+   37407258 (-76.4535,39.3754) out=1 in=2
+       OUT: John F. Kennedy Memorial Highway|I 95|motorway|3055m
+       IN : John F. Kennedy Memorial Highway|I 95|motorway|255m; nan|nan|motorway_link|406m
+   37708474 (-76.4530,39.3749) out=2 in=1
+       OUT: John F. Kennedy Memorial Highway|I 95|motorway|900m; nan|nan|motorway_link|394m
+       IN : John F. Kennedy Memorial Highway|I 95|motorway|3315m
+   387550137 (-76.5097,39.3668) out=2 in=1
+       OUT: Baltimore Beltway|I 695|motorway|432m; nan|nan|motorway_link|621m
+       IN : Baltimore Beltway|I 695|motorway|1068m
+-- Z10 SW gateway
+   37707799 (-76.7094,39.2358) out=1 in=2
+       OUT: nan|I 95|motorway|554m
+       IN : nan|I 95|motorway|822m; nan|nan|motorway_link|840m
+   37362344 (-76.7056,39.2386) out=2 in=1
+       OUT: nan|I 95|motorway|594m; nan|nan|motorway_link|297m
+       IN : nan|I 95|motorway|1916m
+   37390446 (-76.7018,39.2182) out=1 in=0  <-- DEAD END
+       OUT: Harbor Tunnel Thruway|I 895|motorway|3574m
+   37851056 (-76.6994,39.2189) out=0 in=1  <-- DEAD END
+       IN : Harbor Tunnel Thruway|I 895|motorway|3622m
+==============================================================================
+B. CLOSED I-695 CHAIN: does it connect to the open beltway?
+   node 10053084035 (-76.5126,39.2285) has NO open I-695 edge
+   node 11735704183 (-76.5131,39.2283) has NO open I-695 edge
+   node 11763173296 (-76.5227,39.2213) has NO open I-695 edge
+   node 11763173297 (-76.5227,39.2213) has NO open I-695 edge
+   node 1334544861 (-76.4829,39.2385) has 1 OPEN I-695 edge(s): 1334544861->37283075 2242m lanes=2.0
+   node 27029857 (-76.5077,39.2316) has 1 OPEN I-695 edge(s): 37283075->27029857 94m lanes=3.0
+   node 37574728 (-76.4680,39.2371) has NO open I-695 edge
+   node 37574794 (-76.4558,39.2462) has 1 OPEN I-695 edge(s): 37423257->37574794 3232m lanes=2.0
+   node 37577875 (-76.4782,39.2384) has 1 OPEN I-695 edge(s): 37577839->37577875 2643m lanes=2.0
+   node 37577918 (-76.4663,39.2375) has 1 OPEN I-695 edge(s): 37577918->1334544954 1700m lanes=2.0
+   node 775383839 (-76.5080,39.2313) has 1 OPEN I-695 edge(s): 775383839->37577839 132m lanes=3.0
+   node 775383890 (-76.5126,39.2287) has NO open I-695 edge
+   closed edges incident to the chain (incl. unnamed ramps):
+   unnamed closed motorway_link touching the chain: 4
+      37574728->37454866 len=345m lanes=1.0
+      775383785->11735704183 len=97m lanes=1.0
+      9334050693->775383890 len=111m lanes=1.0
+      10053084035->10053084038 len=105m lanes=1.0
+==============================================================================
+C. RECONSTRUCTED NETWORK: does the Key Bridge corridor work end to end?
+I-97 (v_I97) -> Dundalk Z1 node 37582148
+     bridge OPEN:  12.95 min   bridge CLOSED:  32.96 min
+Dundalk Z1 node 37582148 -> I-97 (v_I97)
+     bridge OPEN:  12.62 min   bridge CLOSED:  34.90 min
+MD173 node 49506791 -> Dundalk 37582148
+     bridge OPEN:  11.82 min   bridge CLOSED:  27.83 min
+Dundalk 37582148 -> MD173 node 49506791
+     bridge OPEN:  11.49 min   bridge CLOSED:  30.50 min
+I-97 (v_I97) -> CBD Z4 node 288278897
+     bridge OPEN:  12.88 min   bridge CLOSED:  12.88 min
+I-97 (v_I97) -> Harbor tunnel entry 49451594
+     bridge OPEN:  10.62 min   bridge CLOSED:  10.62 min
+bridge north end 11763173296 -> v_HP
+     bridge OPEN:   4.64 min   bridge CLOSED:  38.85 min
+v_HP -> bridge north end 11763173296
+     bridge OPEN:   1.08 min   bridge CLOSED: UNREACHABLE
+==============================================================================
+D. IS THE RESTORED BRIDGE ACTUALLY USED? (path via span vs via tunnels)
+v_I97 -> 37582148: hops=25 uses_bridge_span=True
+   v_I97 -> v_HP -> 11763173296 -> 10053084035 -> 775383839 -> 37577839 ... 37617639 -> 37763844 -> 37710708 -> 37582148
+49506791 -> 37582148: hops=25 uses_bridge_span=True
+   49506791 -> v_HP -> 11763173296 -> 10053084035 -> 775383839 -> 37577839 ... 37617639 -> 37763844 -> 37710708 -> 37582148
+==============================================================================
+E. GEOMETRY SANITY of the invented links
+   11763173297->v_HP: straight=  1585 m  claimed= 1600 m  ratio=1.01  speed=55mph  fft= 1.08 min
+   v_HP->11763173296: straight=  1583 m  claimed= 1600 m  ratio=1.01  speed=55mph  fft= 1.08 min
+   v_HP->v_I97: straight=  8651 m  claimed= 9690 m  ratio=1.12  speed=55mph  fft= 6.57 min
+   v_I97->v_HP: straight=  8651 m  claimed= 9690 m  ratio=1.12  speed=55mph  fft= 6.57 min
+   37384740->v_I97: straight=  4581 m  claimed= 5040 m  ratio=1.10  speed=55mph  fft= 3.42 min
+   v_I97->1930984860: straight=  4807 m  claimed= 5040 m  ratio=1.05  speed=55mph  fft= 3.42 min
+   v_HP->49506791: straight=  4670 m  claimed= 5100 m  ratio=1.09  speed=35mph  fft= 5.43 min
+   49506791->v_HP: straight=  4670 m  claimed= 5100 m  ratio=1.09  speed=35mph  fft= 5.43 min
+   south arc v_HP<->v_I97 real-world check: I-695 Hawkins Point -> I-97 interchange
+   v_HP (-76.532, 39.209)  v_I97 (-76.632, 39.202)
