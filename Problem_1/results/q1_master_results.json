@@ -1,0 +1,1407 @@
+{
+  "runtime_sec": 209.34,
+  "algorithm": "Conjugate Frank-Wolfe (CFW) + Embedded Akcelik Queue Delay + Bi-level Entropy-Regularized WLS ODME (L-BFGS-B)",
+  "network_stats": {
+    "N_open": 14576,
+    "M_open": 27512,
+    "N_closed": 14567,
+    "M_closed": 27496,
+    "total_trips_P1": 86446.1,
+    "cal_mape_pct": 9.32,
+    "cal_harbor4_mape_pct": 1.79,
+    "val_mape_pct": 31.65
+  },
+  "scenarios": {
+    "P1_s0_Baseline": {
+      "Key_Bridge": {
+        "flow_bi": 4157.1,
+        "flow_dir1": 2434.7,
+        "vc_dir1": 0.609,
+        "t_tot_dir1_min": 1.12,
+        "t_bpr_dir1_min": 1.11,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 1722.4,
+        "vc_dir2": 0.431,
+        "t_tot_dir2_min": 1.1,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.01
+      },
+      "Fort_McHenry": {
+        "flow_bi": 10098.2,
+        "flow_dir1": 6365.6,
+        "vc_dir1": 0.796,
+        "t_tot_dir1_min": 2.24,
+        "t_bpr_dir1_min": 2.21,
+        "q_delay_dir1_min": 0.03,
+        "flow_dir2": 3732.5,
+        "vc_dir2": 0.467,
+        "t_tot_dir2_min": 2.28,
+        "t_bpr_dir2_min": 2.27,
+        "q_delay_dir2_min": 0.01
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 6293.4,
+        "flow_dir1": 3042.2,
+        "vc_dir1": 0.761,
+        "t_tot_dir1_min": 3.02,
+        "t_bpr_dir1_min": 3.0,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 3251.2,
+        "vc_dir2": 0.813,
+        "t_tot_dir2_min": 3.75,
+        "t_bpr_dir2_min": 3.72,
+        "q_delay_dir2_min": 0.03
+      },
+      "Hanover_St": {
+        "flow_bi": 3035.4,
+        "flow_dir1": 1664.0,
+        "vc_dir1": 0.756,
+        "t_tot_dir1_min": 0.82,
+        "t_bpr_dir1_min": 0.78,
+        "q_delay_dir1_min": 0.04,
+        "flow_dir2": 1371.4,
+        "vc_dir2": 0.623,
+        "t_tot_dir2_min": 0.78,
+        "t_bpr_dir2_min": 0.76,
+        "q_delay_dir2_min": 0.02
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 12871.0,
+        "flow_dir1": 4035.4,
+        "vc_dir1": 0.807,
+        "t_tot_dir1_min": 0.86,
+        "t_bpr_dir1_min": 0.86,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 8835.7,
+        "vc_dir2": 1.104,
+        "t_tot_dir2_min": 0.83,
+        "t_bpr_dir2_min": 0.83,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 8018.1,
+        "flow_dir1": 4407.3,
+        "vc_dir1": 0.881,
+        "t_tot_dir1_min": 0.94,
+        "t_bpr_dir1_min": 0.94,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 3610.8,
+        "vc_dir2": 0.903,
+        "t_tot_dir2_min": 0.67,
+        "t_bpr_dir2_min": 0.67,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 27957.5,
+        "TSTT_pure_BPR_veh_hr": 27948.7,
+        "Avg_Trip_Min": 19.38,
+        "E_OD_per_min": 0.0652,
+        "Congested_km_gt085": 161.33,
+        "CityCore_Congested_km_gt085": 102.91
+      },
+      "_meta": {
+        "rel_gap": 0.001109,
+        "iters": 250
+      }
+    },
+    "P1_s1_Collapsed": {
+      "Key_Bridge": {
+        "flow_bi": 0.0,
+        "flow_dir1": 0.0,
+        "vc_dir1": 0.0,
+        "t_tot_dir1_min": 0.0,
+        "t_bpr_dir1_min": 0.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 0.0,
+        "vc_dir2": 0.0,
+        "t_tot_dir2_min": 0.0,
+        "t_bpr_dir2_min": 0.0,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11937.8,
+        "flow_dir1": 7285.3,
+        "vc_dir1": 0.911,
+        "t_tot_dir1_min": 2.37,
+        "t_bpr_dir1_min": 2.3,
+        "q_delay_dir1_min": 0.07,
+        "flow_dir2": 4652.5,
+        "vc_dir2": 0.582,
+        "t_tot_dir2_min": 2.32,
+        "t_bpr_dir2_min": 2.31,
+        "q_delay_dir2_min": 0.01
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 7704.9,
+        "flow_dir1": 3776.8,
+        "vc_dir1": 0.944,
+        "t_tot_dir1_min": 3.31,
+        "t_bpr_dir1_min": 3.19,
+        "q_delay_dir1_min": 0.12,
+        "flow_dir2": 3928.1,
+        "vc_dir2": 0.982,
+        "t_tot_dir2_min": 4.25,
+        "t_bpr_dir2_min": 3.97,
+        "q_delay_dir2_min": 0.27
+      },
+      "Hanover_St": {
+        "flow_bi": 2980.8,
+        "flow_dir1": 1614.8,
+        "vc_dir1": 0.734,
+        "t_tot_dir1_min": 0.81,
+        "t_bpr_dir1_min": 0.77,
+        "q_delay_dir1_min": 0.04,
+        "flow_dir2": 1366.0,
+        "vc_dir2": 0.621,
+        "t_tot_dir2_min": 0.78,
+        "t_bpr_dir2_min": 0.76,
+        "q_delay_dir2_min": 0.02
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 11994.1,
+        "flow_dir1": 3141.0,
+        "vc_dir1": 0.628,
+        "t_tot_dir1_min": 0.83,
+        "t_bpr_dir1_min": 0.83,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 8853.1,
+        "vc_dir2": 1.107,
+        "t_tot_dir2_min": 0.83,
+        "t_bpr_dir2_min": 0.83,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 4271.9,
+        "flow_dir1": 2178.1,
+        "vc_dir1": 0.436,
+        "t_tot_dir1_min": 0.87,
+        "t_bpr_dir1_min": 0.87,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 2093.9,
+        "vc_dir2": 0.523,
+        "t_tot_dir2_min": 0.62,
+        "t_bpr_dir2_min": 0.62,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 29805.4,
+        "TSTT_pure_BPR_veh_hr": 29768.8,
+        "Avg_Trip_Min": 20.66,
+        "E_OD_per_min": 0.06289,
+        "Congested_km_gt085": 199.78,
+        "CityCore_Congested_km_gt085": 133.43
+      },
+      "_meta": {
+        "rel_gap": 0.001238,
+        "iters": 250
+      }
+    },
+    "P1_s1_PureBPR_Abl": {
+      "Key_Bridge": {
+        "flow_bi": 0.0,
+        "flow_dir1": 0.0,
+        "vc_dir1": 0.0,
+        "t_tot_dir1_min": 0.0,
+        "t_bpr_dir1_min": 0.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 0.0,
+        "vc_dir2": 0.0,
+        "t_tot_dir2_min": 0.0,
+        "t_bpr_dir2_min": 0.0,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11832.5,
+        "flow_dir1": 7232.4,
+        "vc_dir1": 0.904,
+        "t_tot_dir1_min": 2.29,
+        "t_bpr_dir1_min": 2.29,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4600.1,
+        "vc_dir2": 0.575,
+        "t_tot_dir2_min": 2.31,
+        "t_bpr_dir2_min": 2.31,
+        "q_delay_dir2_min": 0.0
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 7857.4,
+        "flow_dir1": 3836.1,
+        "vc_dir1": 0.959,
+        "t_tot_dir1_min": 3.21,
+        "t_bpr_dir1_min": 3.21,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4021.4,
+        "vc_dir2": 1.005,
+        "t_tot_dir2_min": 4.02,
+        "t_bpr_dir2_min": 4.02,
+        "q_delay_dir2_min": 0.0
+      },
+      "Hanover_St": {
+        "flow_bi": 3044.5,
+        "flow_dir1": 1679.2,
+        "vc_dir1": 0.763,
+        "t_tot_dir1_min": 0.78,
+        "t_bpr_dir1_min": 0.78,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 1365.4,
+        "vc_dir2": 0.621,
+        "t_tot_dir2_min": 0.76,
+        "t_bpr_dir2_min": 0.76,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 12001.5,
+        "flow_dir1": 3162.3,
+        "vc_dir1": 0.632,
+        "t_tot_dir1_min": 0.83,
+        "t_bpr_dir1_min": 0.83,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 8839.1,
+        "vc_dir2": 1.105,
+        "t_tot_dir2_min": 0.83,
+        "t_bpr_dir2_min": 0.83,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 4271.9,
+        "flow_dir1": 2178.1,
+        "vc_dir1": 0.436,
+        "t_tot_dir1_min": 0.87,
+        "t_bpr_dir1_min": 0.87,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 2093.9,
+        "vc_dir2": 0.523,
+        "t_tot_dir2_min": 0.62,
+        "t_bpr_dir2_min": 0.62,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 29776.5,
+        "TSTT_pure_BPR_veh_hr": 29776.5,
+        "Avg_Trip_Min": 20.64,
+        "E_OD_per_min": 0.06293,
+        "Congested_km_gt085": 196.84,
+        "CityCore_Congested_km_gt085": 133.44
+      },
+      "_meta": {
+        "rel_gap": 0.001062,
+        "iters": 250
+      }
+    },
+    "P1_s2_Rebuild4L_g15": {
+      "Key_Bridge": {
+        "flow_bi": 4782.1,
+        "flow_dir1": 2801.5,
+        "vc_dir1": 0.7,
+        "t_tot_dir1_min": 1.14,
+        "t_bpr_dir1_min": 1.12,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 1980.6,
+        "vc_dir2": 0.495,
+        "t_tot_dir2_min": 1.1,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.01
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11711.8,
+        "flow_dir1": 7219.0,
+        "vc_dir1": 0.902,
+        "t_tot_dir1_min": 2.36,
+        "t_bpr_dir1_min": 2.29,
+        "q_delay_dir1_min": 0.07,
+        "flow_dir2": 4492.8,
+        "vc_dir2": 0.562,
+        "t_tot_dir2_min": 2.31,
+        "t_bpr_dir2_min": 2.3,
+        "q_delay_dir2_min": 0.01
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 7209.3,
+        "flow_dir1": 3551.3,
+        "vc_dir1": 0.888,
+        "t_tot_dir1_min": 3.18,
+        "t_bpr_dir1_min": 3.12,
+        "q_delay_dir1_min": 0.06,
+        "flow_dir2": 3658.0,
+        "vc_dir2": 0.915,
+        "t_tot_dir2_min": 3.93,
+        "t_bpr_dir2_min": 3.85,
+        "q_delay_dir2_min": 0.08
+      },
+      "Hanover_St": {
+        "flow_bi": 3343.7,
+        "flow_dir1": 1763.9,
+        "vc_dir1": 0.802,
+        "t_tot_dir1_min": 0.84,
+        "t_bpr_dir1_min": 0.79,
+        "q_delay_dir1_min": 0.05,
+        "flow_dir2": 1579.8,
+        "vc_dir2": 0.718,
+        "t_tot_dir2_min": 0.8,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.03
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 14455.5,
+        "flow_dir1": 4803.8,
+        "vc_dir1": 0.961,
+        "t_tot_dir1_min": 0.91,
+        "t_bpr_dir1_min": 0.91,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 9651.7,
+        "vc_dir2": 1.206,
+        "t_tot_dir2_min": 0.89,
+        "t_bpr_dir2_min": 0.89,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 9219.4,
+        "flow_dir1": 5068.5,
+        "vc_dir1": 1.014,
+        "t_tot_dir1_min": 1.0,
+        "t_bpr_dir1_min": 1.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4150.9,
+        "vc_dir2": 1.038,
+        "t_tot_dir2_min": 0.72,
+        "t_bpr_dir2_min": 0.72,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 35244.0,
+        "TSTT_pure_BPR_veh_hr": 35223.4,
+        "Avg_Trip_Min": 21.24,
+        "E_OD_per_min": 0.06096,
+        "Congested_km_gt085": 228.11,
+        "CityCore_Congested_km_gt085": 157.15
+      },
+      "_meta": {
+        "rel_gap": 0.001585,
+        "iters": 250
+      }
+    },
+    "P1_s1_NoReb_g15": {
+      "Key_Bridge": {
+        "flow_bi": 0.0,
+        "flow_dir1": 0.0,
+        "vc_dir1": 0.0,
+        "t_tot_dir1_min": 0.0,
+        "t_bpr_dir1_min": 0.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 0.0,
+        "vc_dir2": 0.0,
+        "t_tot_dir2_min": 0.0,
+        "t_bpr_dir2_min": 0.0,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 13613.4,
+        "flow_dir1": 7867.2,
+        "vc_dir1": 0.983,
+        "t_tot_dir1_min": 2.66,
+        "t_bpr_dir1_min": 2.38,
+        "q_delay_dir1_min": 0.28,
+        "flow_dir2": 5746.2,
+        "vc_dir2": 0.718,
+        "t_tot_dir2_min": 2.38,
+        "t_bpr_dir2_min": 2.37,
+        "q_delay_dir2_min": 0.02
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 8165.6,
+        "flow_dir1": 4084.0,
+        "vc_dir1": 1.021,
+        "t_tot_dir1_min": 4.21,
+        "t_bpr_dir1_min": 3.32,
+        "q_delay_dir1_min": 0.89,
+        "flow_dir2": 4081.6,
+        "vc_dir2": 1.02,
+        "t_tot_dir2_min": 4.93,
+        "t_bpr_dir2_min": 4.05,
+        "q_delay_dir2_min": 0.87
+      },
+      "Hanover_St": {
+        "flow_bi": 3274.5,
+        "flow_dir1": 1707.1,
+        "vc_dir1": 0.776,
+        "t_tot_dir1_min": 0.83,
+        "t_bpr_dir1_min": 0.78,
+        "q_delay_dir1_min": 0.05,
+        "flow_dir2": 1567.4,
+        "vc_dir2": 0.712,
+        "t_tot_dir2_min": 0.8,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.03
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 12902.1,
+        "flow_dir1": 3336.9,
+        "vc_dir1": 0.667,
+        "t_tot_dir1_min": 0.83,
+        "t_bpr_dir1_min": 0.83,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 9565.2,
+        "vc_dir2": 1.196,
+        "t_tot_dir2_min": 0.88,
+        "t_bpr_dir2_min": 0.88,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 4912.7,
+        "flow_dir1": 2504.8,
+        "vc_dir1": 0.501,
+        "t_tot_dir1_min": 0.87,
+        "t_bpr_dir1_min": 0.87,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 2408.0,
+        "vc_dir2": 0.602,
+        "t_tot_dir2_min": 0.62,
+        "t_bpr_dir2_min": 0.62,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 37814.8,
+        "TSTT_pure_BPR_veh_hr": 37653.5,
+        "Avg_Trip_Min": 22.78,
+        "E_OD_per_min": 0.05862,
+        "Congested_km_gt085": 239.71,
+        "CityCore_Congested_km_gt085": 158.74
+      },
+      "_meta": {
+        "rel_gap": 0.00181,
+        "iters": 250
+      }
+    },
+    "P1_s2B_Exp6L_g15": {
+      "Key_Bridge": {
+        "flow_bi": 4782.5,
+        "flow_dir1": 2801.9,
+        "vc_dir1": 0.467,
+        "t_tot_dir1_min": 1.1,
+        "t_bpr_dir1_min": 1.09,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 1980.6,
+        "vc_dir2": 0.33,
+        "t_tot_dir2_min": 1.09,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11726.2,
+        "flow_dir1": 7232.3,
+        "vc_dir1": 0.904,
+        "t_tot_dir1_min": 2.36,
+        "t_bpr_dir1_min": 2.29,
+        "q_delay_dir1_min": 0.07,
+        "flow_dir2": 4493.8,
+        "vc_dir2": 0.562,
+        "t_tot_dir2_min": 2.31,
+        "t_bpr_dir2_min": 2.3,
+        "q_delay_dir2_min": 0.01
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 7216.7,
+        "flow_dir1": 3550.4,
+        "vc_dir1": 0.888,
+        "t_tot_dir1_min": 3.18,
+        "t_bpr_dir1_min": 3.12,
+        "q_delay_dir1_min": 0.06,
+        "flow_dir2": 3666.3,
+        "vc_dir2": 0.917,
+        "t_tot_dir2_min": 3.94,
+        "t_bpr_dir2_min": 3.86,
+        "q_delay_dir2_min": 0.08
+      },
+      "Hanover_St": {
+        "flow_bi": 3340.5,
+        "flow_dir1": 1760.6,
+        "vc_dir1": 0.8,
+        "t_tot_dir1_min": 0.84,
+        "t_bpr_dir1_min": 0.78,
+        "q_delay_dir1_min": 0.05,
+        "flow_dir2": 1580.0,
+        "vc_dir2": 0.718,
+        "t_tot_dir2_min": 0.8,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.03
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 14481.5,
+        "flow_dir1": 4828.3,
+        "vc_dir1": 0.966,
+        "t_tot_dir1_min": 0.91,
+        "t_bpr_dir1_min": 0.91,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 9653.2,
+        "vc_dir2": 1.207,
+        "t_tot_dir2_min": 0.89,
+        "t_bpr_dir2_min": 0.89,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 9218.9,
+        "flow_dir1": 5068.5,
+        "vc_dir1": 1.014,
+        "t_tot_dir1_min": 1.0,
+        "t_bpr_dir1_min": 1.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4150.4,
+        "vc_dir2": 1.038,
+        "t_tot_dir2_min": 0.72,
+        "t_bpr_dir2_min": 0.72,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 35251.8,
+        "TSTT_pure_BPR_veh_hr": 35231.6,
+        "Avg_Trip_Min": 21.25,
+        "E_OD_per_min": 0.06096,
+        "Congested_km_gt085": 227.62,
+        "CityCore_Congested_km_gt085": 157.3
+      },
+      "_meta": {
+        "rel_gap": 0.001745,
+        "iters": 250
+      }
+    },
+    "P2_s0_Baseline": {
+      "Key_Bridge": {
+        "flow_bi": 4151.0,
+        "flow_dir1": 2439.2,
+        "vc_dir1": 0.61,
+        "t_tot_dir1_min": 1.12,
+        "t_bpr_dir1_min": 1.11,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 1711.8,
+        "vc_dir2": 0.428,
+        "t_tot_dir2_min": 1.1,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.01
+      },
+      "Fort_McHenry": {
+        "flow_bi": 9881.8,
+        "flow_dir1": 4927.9,
+        "vc_dir1": 0.616,
+        "t_tot_dir1_min": 2.15,
+        "t_bpr_dir1_min": 2.13,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 4953.9,
+        "vc_dir2": 0.619,
+        "t_tot_dir2_min": 2.33,
+        "t_bpr_dir2_min": 2.32,
+        "q_delay_dir2_min": 0.01
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 5592.6,
+        "flow_dir1": 1568.7,
+        "vc_dir1": 0.392,
+        "t_tot_dir1_min": 2.87,
+        "t_bpr_dir1_min": 2.86,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4024.0,
+        "vc_dir2": 1.006,
+        "t_tot_dir2_min": 4.6,
+        "t_bpr_dir2_min": 4.02,
+        "q_delay_dir2_min": 0.57
+      },
+      "Hanover_St": {
+        "flow_bi": 3193.7,
+        "flow_dir1": 1562.9,
+        "vc_dir1": 0.71,
+        "t_tot_dir1_min": 0.8,
+        "t_bpr_dir1_min": 0.77,
+        "q_delay_dir1_min": 0.03,
+        "flow_dir2": 1630.8,
+        "vc_dir2": 0.741,
+        "t_tot_dir2_min": 0.81,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.04
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 10267.1,
+        "flow_dir1": 6492.5,
+        "vc_dir1": 1.299,
+        "t_tot_dir1_min": 1.15,
+        "t_bpr_dir1_min": 1.15,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 3774.6,
+        "vc_dir2": 0.472,
+        "t_tot_dir2_min": 0.68,
+        "t_bpr_dir2_min": 0.68,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 8024.1,
+        "flow_dir1": 4458.6,
+        "vc_dir1": 0.892,
+        "t_tot_dir1_min": 0.94,
+        "t_bpr_dir1_min": 0.94,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 3565.5,
+        "vc_dir2": 0.891,
+        "t_tot_dir2_min": 0.67,
+        "t_bpr_dir2_min": 0.67,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 29411.7,
+        "TSTT_pure_BPR_veh_hr": 29368.5,
+        "Avg_Trip_Min": 20.38,
+        "E_OD_per_min": 0.06413,
+        "Congested_km_gt085": 172.84,
+        "CityCore_Congested_km_gt085": 113.82
+      },
+      "_meta": {
+        "rel_gap": 0.001844,
+        "iters": 250
+      }
+    },
+    "P2_s1_Collapsed": {
+      "Key_Bridge": {
+        "flow_bi": 0.0,
+        "flow_dir1": 0.0,
+        "vc_dir1": 0.0,
+        "t_tot_dir1_min": 0.0,
+        "t_bpr_dir1_min": 0.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 0.0,
+        "vc_dir2": 0.0,
+        "t_tot_dir2_min": 0.0,
+        "t_bpr_dir2_min": 0.0,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11543.0,
+        "flow_dir1": 5775.4,
+        "vc_dir1": 0.722,
+        "t_tot_dir1_min": 2.19,
+        "t_bpr_dir1_min": 2.17,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 5767.6,
+        "vc_dir2": 0.721,
+        "t_tot_dir2_min": 2.39,
+        "t_bpr_dir2_min": 2.37,
+        "q_delay_dir2_min": 0.02
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 6607.5,
+        "flow_dir1": 2326.6,
+        "vc_dir1": 0.582,
+        "t_tot_dir1_min": 2.91,
+        "t_bpr_dir1_min": 2.9,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 4280.9,
+        "vc_dir2": 1.07,
+        "t_tot_dir2_min": 6.39,
+        "t_bpr_dir2_min": 4.17,
+        "q_delay_dir2_min": 2.22
+      },
+      "Hanover_St": {
+        "flow_bi": 3155.7,
+        "flow_dir1": 1520.2,
+        "vc_dir1": 0.691,
+        "t_tot_dir1_min": 0.8,
+        "t_bpr_dir1_min": 0.76,
+        "q_delay_dir1_min": 0.03,
+        "flow_dir2": 1635.5,
+        "vc_dir2": 0.743,
+        "t_tot_dir2_min": 0.81,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.04
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 9711.2,
+        "flow_dir1": 5584.8,
+        "vc_dir1": 1.117,
+        "t_tot_dir1_min": 1.0,
+        "t_bpr_dir1_min": 1.0,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4126.4,
+        "vc_dir2": 0.516,
+        "t_tot_dir2_min": 0.68,
+        "t_bpr_dir2_min": 0.68,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 4271.9,
+        "flow_dir1": 2218.8,
+        "vc_dir1": 0.444,
+        "t_tot_dir1_min": 0.87,
+        "t_bpr_dir1_min": 0.87,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 2053.2,
+        "vc_dir2": 0.513,
+        "t_tot_dir2_min": 0.62,
+        "t_bpr_dir2_min": 0.62,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 31268.1,
+        "TSTT_pure_BPR_veh_hr": 31104.0,
+        "Avg_Trip_Min": 21.66,
+        "E_OD_per_min": 0.06199,
+        "Congested_km_gt085": 188.8,
+        "CityCore_Congested_km_gt085": 119.09
+      },
+      "_meta": {
+        "rel_gap": 0.002566,
+        "iters": 250
+      }
+    },
+    "P2_s2_Rebuild4L_g15": {
+      "Key_Bridge": {
+        "flow_bi": 4805.9,
+        "flow_dir1": 2837.3,
+        "vc_dir1": 0.709,
+        "t_tot_dir1_min": 1.14,
+        "t_bpr_dir1_min": 1.13,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 1968.6,
+        "vc_dir2": 0.492,
+        "t_tot_dir2_min": 1.1,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.01
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11589.2,
+        "flow_dir1": 5755.8,
+        "vc_dir1": 0.719,
+        "t_tot_dir1_min": 2.19,
+        "t_bpr_dir1_min": 2.17,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 5833.4,
+        "vc_dir2": 0.729,
+        "t_tot_dir2_min": 2.39,
+        "t_bpr_dir2_min": 2.37,
+        "q_delay_dir2_min": 0.02
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 6213.3,
+        "flow_dir1": 2028.7,
+        "vc_dir1": 0.507,
+        "t_tot_dir1_min": 2.89,
+        "t_bpr_dir1_min": 2.88,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 4184.6,
+        "vc_dir2": 1.046,
+        "t_tot_dir2_min": 5.65,
+        "t_bpr_dir2_min": 4.11,
+        "q_delay_dir2_min": 1.54
+      },
+      "Hanover_St": {
+        "flow_bi": 3271.4,
+        "flow_dir1": 1634.4,
+        "vc_dir1": 0.743,
+        "t_tot_dir1_min": 0.81,
+        "t_bpr_dir1_min": 0.77,
+        "q_delay_dir1_min": 0.04,
+        "flow_dir2": 1637.0,
+        "vc_dir2": 0.744,
+        "t_tot_dir2_min": 0.81,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.04
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 11328.9,
+        "flow_dir1": 6947.3,
+        "vc_dir1": 1.389,
+        "t_tot_dir1_min": 1.26,
+        "t_bpr_dir1_min": 1.26,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4381.6,
+        "vc_dir2": 0.548,
+        "t_tot_dir2_min": 0.68,
+        "t_bpr_dir2_min": 0.68,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 9235.5,
+        "flow_dir1": 5134.7,
+        "vc_dir1": 1.027,
+        "t_tot_dir1_min": 1.01,
+        "t_bpr_dir1_min": 1.01,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4100.9,
+        "vc_dir2": 1.025,
+        "t_tot_dir2_min": 0.71,
+        "t_bpr_dir2_min": 0.71,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 37094.7,
+        "TSTT_pure_BPR_veh_hr": 36980.1,
+        "Avg_Trip_Min": 22.33,
+        "E_OD_per_min": 0.06027,
+        "Congested_km_gt085": 223.45,
+        "CityCore_Congested_km_gt085": 143.13
+      },
+      "_meta": {
+        "rel_gap": 0.002421,
+        "iters": 250
+      }
+    },
+    "P2_s2B_Exp6L_g15": {
+      "Key_Bridge": {
+        "flow_bi": 4824.1,
+        "flow_dir1": 2855.4,
+        "vc_dir1": 0.476,
+        "t_tot_dir1_min": 1.1,
+        "t_bpr_dir1_min": 1.09,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 1968.7,
+        "vc_dir2": 0.328,
+        "t_tot_dir2_min": 1.09,
+        "t_bpr_dir2_min": 1.09,
+        "q_delay_dir2_min": 0.0
+      },
+      "Fort_McHenry": {
+        "flow_bi": 11629.4,
+        "flow_dir1": 5777.7,
+        "vc_dir1": 0.722,
+        "t_tot_dir1_min": 2.19,
+        "t_bpr_dir1_min": 2.17,
+        "q_delay_dir1_min": 0.02,
+        "flow_dir2": 5851.7,
+        "vc_dir2": 0.731,
+        "t_tot_dir2_min": 2.39,
+        "t_bpr_dir2_min": 2.37,
+        "q_delay_dir2_min": 0.02
+      },
+      "Harbor_Tunnel": {
+        "flow_bi": 6217.9,
+        "flow_dir1": 2046.9,
+        "vc_dir1": 0.512,
+        "t_tot_dir1_min": 2.89,
+        "t_bpr_dir1_min": 2.88,
+        "q_delay_dir1_min": 0.01,
+        "flow_dir2": 4171.0,
+        "vc_dir2": 1.043,
+        "t_tot_dir2_min": 5.55,
+        "t_bpr_dir2_min": 4.11,
+        "q_delay_dir2_min": 1.44
+      },
+      "Hanover_St": {
+        "flow_bi": 3260.9,
+        "flow_dir1": 1625.3,
+        "vc_dir1": 0.739,
+        "t_tot_dir1_min": 0.81,
+        "t_bpr_dir1_min": 0.77,
+        "q_delay_dir1_min": 0.04,
+        "flow_dir2": 1635.6,
+        "vc_dir2": 0.743,
+        "t_tot_dir2_min": 0.81,
+        "t_bpr_dir2_min": 0.77,
+        "q_delay_dir2_min": 0.04
+      },
+      "I695_SW_Ring": {
+        "flow_bi": 11326.2,
+        "flow_dir1": 6941.6,
+        "vc_dir1": 1.388,
+        "t_tot_dir1_min": 1.26,
+        "t_bpr_dir1_min": 1.26,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4384.6,
+        "vc_dir2": 0.548,
+        "t_tot_dir2_min": 0.68,
+        "t_bpr_dir2_min": 0.68,
+        "q_delay_dir2_min": 0.0
+      },
+      "I695_E_Ring": {
+        "flow_bi": 9234.6,
+        "flow_dir1": 5134.5,
+        "vc_dir1": 1.027,
+        "t_tot_dir1_min": 1.01,
+        "t_bpr_dir1_min": 1.01,
+        "q_delay_dir1_min": 0.0,
+        "flow_dir2": 4100.2,
+        "vc_dir2": 1.025,
+        "t_tot_dir2_min": 0.71,
+        "t_bpr_dir2_min": 0.71,
+        "q_delay_dir2_min": 0.0
+      },
+      "_global": {
+        "TSTT_veh_hr": 37075.5,
+        "TSTT_pure_BPR_veh_hr": 36968.5,
+        "Avg_Trip_Min": 22.33,
+        "E_OD_per_min": 0.06028,
+        "Congested_km_gt085": 222.5,
+        "CityCore_Congested_km_gt085": 142.24
+      },
+      "_meta": {
+        "rel_gap": 0.002515,
+        "iters": 250
+      }
+    }
+  },
+  "aon_flow_vc_only": {
+    "Fort_McHenry": {
+      "flow_bi": 861.5,
+      "flow_dir1": 0.0,
+      "vc_dir1": 0.0,
+      "flow_dir2": 861.5,
+      "vc_dir2": 0.108
+    },
+    "Harbor_Tunnel": {
+      "flow_bi": 18082.8,
+      "flow_dir1": 6186.3,
+      "vc_dir1": 1.547,
+      "flow_dir2": 11896.6,
+      "vc_dir2": 2.974
+    },
+    "Hanover_St": {
+      "flow_bi": 3945.6,
+      "flow_dir1": 2599.0,
+      "vc_dir1": 1.181,
+      "flow_dir2": 1346.6,
+      "vc_dir2": 0.612
+    }
+  },
+  "bus_exposure_P1": {
+    "s0": {
+      "valid_stops_le200m": 2632,
+      "outliers_gt200m_filtered": 22,
+      "buffer_m": 100.0,
+      "city_surface_cong_edges_vc_gt085": 419,
+      "stops_within_100m_vc_gt085": 189,
+      "ridership_within_100m_vc_gt085": 32475,
+      "routes_within_100m_vc_gt085": 52,
+      "city_surface_degraded_edges": 0,
+      "stops_within_100m_degraded": 0,
+      "ridership_within_100m_degraded": 0,
+      "routes_within_100m_degraded": 0
+    },
+    "s1": {
+      "valid_stops_le200m": 2632,
+      "outliers_gt200m_filtered": 22,
+      "buffer_m": 100.0,
+      "city_surface_cong_edges_vc_gt085": 448,
+      "stops_within_100m_vc_gt085": 199,
+      "ridership_within_100m_vc_gt085": 33087,
+      "routes_within_100m_vc_gt085": 53,
+      "city_surface_degraded_edges": 69,
+      "stops_within_100m_degraded": 48,
+      "ridership_within_100m_degraded": 5730,
+      "routes_within_100m_degraded": 23
+    }
+  },
+  "bus_exposure_P2": {
+    "s0": {
+      "valid_stops_le200m": 2632,
+      "outliers_gt200m_filtered": 22,
+      "buffer_m": 100.0,
+      "city_surface_cong_edges_vc_gt085": 490,
+      "stops_within_100m_vc_gt085": 227,
+      "ridership_within_100m_vc_gt085": 52144,
+      "routes_within_100m_vc_gt085": 56,
+      "city_surface_degraded_edges": 0,
+      "stops_within_100m_degraded": 0,
+      "ridership_within_100m_degraded": 0,
+      "routes_within_100m_degraded": 0
+    },
+    "s1": {
+      "valid_stops_le200m": 2632,
+      "outliers_gt200m_filtered": 22,
+      "buffer_m": 100.0,
+      "city_surface_cong_edges_vc_gt085": 463,
+      "stops_within_100m_vc_gt085": 213,
+      "ridership_within_100m_vc_gt085": 49378,
+      "routes_within_100m_vc_gt085": 54,
+      "city_surface_degraded_edges": 65,
+      "stops_within_100m_degraded": 26,
+      "ridership_within_100m_degraded": 15705,
+      "routes_within_100m_degraded": 17
+    }
+  },
+  "emergency_access_P1": {
+    "s0": {
+      "Z1": {
+        "to_JHH_min": 26.71,
+        "to_UMMC_min": 24.44,
+        "nearest_trauma_min": 24.44
+      },
+      "Z2": {
+        "to_JHH_min": 18.35,
+        "to_UMMC_min": 14.86,
+        "nearest_trauma_min": 14.86
+      },
+      "Z3": {
+        "to_JHH_min": 10.83,
+        "to_UMMC_min": 8.02,
+        "nearest_trauma_min": 8.02
+      },
+      "avg_Z1_Z2_Z3_nearest_min": 15.77
+    },
+    "s1": {
+      "Z1": {
+        "to_JHH_min": 26.66,
+        "to_UMMC_min": 29.08,
+        "nearest_trauma_min": 26.66
+      },
+      "Z2": {
+        "to_JHH_min": 19.05,
+        "to_UMMC_min": 15.57,
+        "nearest_trauma_min": 15.57
+      },
+      "Z3": {
+        "to_JHH_min": 10.83,
+        "to_UMMC_min": 8.03,
+        "nearest_trauma_min": 8.03
+      },
+      "avg_Z1_Z2_Z3_nearest_min": 16.75
+    },
+    "s2_g15": {
+      "Z1": {
+        "to_JHH_min": 27.41,
+        "to_UMMC_min": 24.61,
+        "nearest_trauma_min": 24.61
+      },
+      "Z2": {
+        "to_JHH_min": 19.35,
+        "to_UMMC_min": 15.91,
+        "nearest_trauma_min": 15.91
+      },
+      "Z3": {
+        "to_JHH_min": 11.06,
+        "to_UMMC_min": 8.26,
+        "nearest_trauma_min": 8.26
+      },
+      "avg_Z1_Z2_Z3_nearest_min": 16.26
+    },
+    "s2B_g15": {
+      "Z1": {
+        "to_JHH_min": 27.39,
+        "to_UMMC_min": 24.58,
+        "nearest_trauma_min": 24.58
+      },
+      "Z2": {
+        "to_JHH_min": 19.36,
+        "to_UMMC_min": 15.91,
+        "nearest_trauma_min": 15.91
+      },
+      "Z3": {
+        "to_JHH_min": 11.06,
+        "to_UMMC_min": 8.26,
+        "nearest_trauma_min": 8.26
+      },
+      "avg_Z1_Z2_Z3_nearest_min": 16.25
+    }
+  },
+  "stakeholder_kpis_P1_s1_vs_s0": {
+    "City_Residents": {
+      "Z3_Z1_port_job_min": 28.06,
+      "Z3_Z1_delta_min": 14.74,
+      "Z3_Z1_delta_pct": 110.65,
+      "city_internal_delta_min": 0.0,
+      "bus_stops_100m_degraded": 48,
+      "bus_ridership_100m_degraded": 5730,
+      "bus_stops_100m_vc_gt085": 199,
+      "bus_stops_100m_vc_gt085_delta": 10,
+      "emergency_Z123_delta_min": 0.98
+    },
+    "Port_Shipping_Local_Biz": {
+      "avg_port_corridor_min": 30.52,
+      "delta_min": 11.92,
+      "delta_pct": 64.05
+    },
+    "Suburban_Commuters": {
+      "avg_commute_min": 19.38,
+      "delta_min": 0.48,
+      "delta_pct": 2.57
+    },
+    "Passthrough_Travelers": {
+      "Z9_Z10_avg_min": 26.04,
+      "delta_min": 1.92,
+      "delta_pct": 7.95
+    },
+    "Tourists": {
+      "gateway_to_CBD_min": 18.34,
+      "delta_min": 1.11,
+      "delta_pct": 6.46
+    }
+  },
+  "stakeholder_kpis_P2_s1_vs_s0": {
+    "City_Residents": {
+      "Z3_Z1_port_job_min": 27.94,
+      "Z3_Z1_delta_min": 14.43,
+      "Z3_Z1_delta_pct": 106.83,
+      "city_internal_delta_min": -0.01,
+      "bus_stops_100m_degraded": 26,
+      "bus_ridership_100m_degraded": 15705,
+      "bus_stops_100m_vc_gt085": 213,
+      "bus_stops_100m_vc_gt085_delta": -14,
+      "emergency_Z123_delta_min": 1.22
+    },
+    "Port_Shipping_Local_Biz": {
+      "avg_port_corridor_min": 31.19,
+      "delta_min": 12.41,
+      "delta_pct": 66.08
+    },
+    "Suburban_Commuters": {
+      "avg_commute_min": 21.99,
+      "delta_min": 0.7,
+      "delta_pct": 3.27
+    },
+    "Passthrough_Travelers": {
+      "Z9_Z10_avg_min": 26.12,
+      "delta_min": 1.7,
+      "delta_pct": 6.94
+    },
+    "Tourists": {
+      "gateway_to_CBD_min": 18.6,
+      "delta_min": 0.92,
+      "delta_pct": 5.2
+    }
+  },
+  "construction_4_5yr_impact": {
+    "peak_hr_delta_TSTT_P1_veh_hr": 1847.9,
+    "peak_hr_delta_TSTT_P2_veh_hr": 1856.4,
+    "annual_extra_delay_M_veh_hr": 1.978,
+    "annual_time_cost_MUSD": 59.3,
+    "cumulative_4_5yr_cost_MUSD": 267.0,
+    "saving_per_1yr_faster_rebuild_MUSD": 59.3
+  },
+  "freight_option_A": {
+    "base_Z1_to_Z2": {
+      "dist_km": 6.71,
+      "dist_mi": 4.17,
+      "time_min": 5.37,
+      "used_tunnel": false,
+      "city_surface_km": 0.0,
+      "exposed_bus_stops": 0,
+      "exposed_bus_ridership": 0
+    },
+    "base_Z2_to_Z1": {
+      "dist_km": 7.35,
+      "dist_mi": 4.57,
+      "time_min": 5.86,
+      "used_tunnel": false,
+      "city_surface_km": 0.0,
+      "exposed_bus_stops": 0,
+      "exposed_bus_ridership": 0
+    },
+    "normal_car_detour_Z1_to_Z2": {
+      "dist_km": 37.38,
+      "dist_mi": 23.22,
+      "time_min": 37.73,
+      "used_tunnel": true,
+      "city_surface_km": 6.45,
+      "exposed_bus_stops": 7,
+      "exposed_bus_ridership": 499
+    },
+    "unregulated_tunnel_banned_Z1_to_Z2": {
+      "dist_km": 42.5,
+      "dist_mi": 26.41,
+      "time_min": 44.39,
+      "used_tunnel": false,
+      "city_surface_km": 11.25,
+      "exposed_bus_stops": 46,
+      "exposed_bus_ridership": 15718
+    },
+    "unregulated_tunnel_banned_Z2_to_Z1": {
+      "dist_km": 40.57,
+      "dist_mi": 25.21,
+      "time_min": 43.95,
+      "used_tunnel": false,
+      "city_surface_km": 10.64,
+      "exposed_bus_stops": 36,
+      "exposed_bus_ridership": 8932
+    },
+    "compliant_I695W_Z1_to_Z2": {
+      "dist_km": 65.23,
+      "dist_mi": 40.53,
+      "time_min": 49.1,
+      "used_tunnel": false,
+      "city_surface_km": 0.0,
+      "exposed_bus_stops": 0,
+      "exposed_bus_ridership": 0
+    },
+    "compliant_I695W_Z2_to_Z1": {
+      "dist_km": 64.34,
+      "dist_mi": 39.98,
+      "time_min": 48.17,
+      "used_tunnel": false,
+      "city_surface_km": 0.0,
+      "exposed_bus_stops": 0,
+      "exposed_bus_ridership": 0
+    },
+    "summary_avg": {
+      "base_km": 7.03,
+      "base_min": 5.62,
+      "unreg_km": 41.53,
+      "unreg_min": 44.17,
+      "unreg_city_surface_km_avg": 10.95,
+      "unreg_exposed_bus_stops_avg": 41.0,
+      "compliant_km": 64.78,
+      "compliant_min": 48.64,
+      "compliant_extra_km": 57.75,
+      "compliant_extra_mi": 35.89,
+      "compliant_extra_min": 43.02,
+      "compliant_city_surface_km_avg": 0.0,
+      "compliant_exposed_bus_stops_avg": 0.0
+    },
+    "theta_sensitivity": [
+      {
+        "theta_pct": 1.0,
+        "daily_trucks": 341.0,
+        "pce_equiv_range": "682-853",
+        "extra_km_per_trip": 57.75,
+        "extra_mi_per_trip": 35.89,
+        "extra_min_per_trip": 43.02,
+        "daily_extra_truck_hr": 244.6,
+        "annual_cost_MUSD": 6.61
+      },
+      {
+        "theta_pct": 2.0,
+        "daily_trucks": 682.0,
+        "pce_equiv_range": "1365-1706",
+        "extra_km_per_trip": 57.75,
+        "extra_mi_per_trip": 35.89,
+        "extra_min_per_trip": 43.02,
+        "daily_extra_truck_hr": 489.3,
+        "annual_cost_MUSD": 13.21
+      },
+      {
+        "theta_pct": 3.0,
+        "daily_trucks": 1024.0,
+        "pce_equiv_range": "2047-2559",
+        "extra_km_per_trip": 57.75,
+        "extra_mi_per_trip": 35.89,
+        "extra_min_per_trip": 43.02,
+        "daily_extra_truck_hr": 733.9,
+        "annual_cost_MUSD": 19.82
+      },
+      {
+        "theta_pct": 11.73,
+        "daily_trucks": 4002.0,
+        "pce_equiv_range": "8005-10006",
+        "extra_km_per_trip": 57.75,
+        "extra_mi_per_trip": 35.89,
+        "extra_min_per_trip": 43.02,
+        "daily_extra_truck_hr": 2869.7,
+        "annual_cost_MUSD": 77.48
+      }
+    ]
+  },
+  "sensitivity_summary": [
+    {
+      "Case": "0. Baseline (v5 Main)",
+      "Delta_TSTT_veh_hr": 1847.9,
+      "Delta_TSTT_pct": 6.61,
+      "FMT_Flow_Chg_pct": 18.22,
+      "HT_Flow_Chg_pct": 22.43,
+      "FMT_Max_VC": 0.911,
+      "HT_Max_VC": 0.982,
+      "Z1_Z2_Delta_Min": 32.43
+    },
+    {
+      "Case": "1. AAWDT*K Weekday Basis",
+      "Delta_TSTT_veh_hr": 2263.6,
+      "Delta_TSTT_pct": 7.52,
+      "FMT_Flow_Chg_pct": 18.15,
+      "HT_Flow_Chg_pct": 21.65,
+      "FMT_Max_VC": 0.883,
+      "HT_Max_VC": 0.997,
+      "Z1_Z2_Delta_Min": 33.83
+    },
+    {
+      "Case": "2a. Tunnel Cap Reduced (7400/3500)",
+      "Delta_TSTT_veh_hr": 1928.4,
+      "Delta_TSTT_pct": 6.89,
+      "FMT_Flow_Chg_pct": 19.85,
+      "HT_Flow_Chg_pct": 15.0,
+      "FMT_Max_VC": 0.991,
+      "HT_Max_VC": 1.029,
+      "Z1_Z2_Delta_Min": 32.71
+    },
+    {
+      "Case": "2b. City Primary Signal Cap 850",
+      "Delta_TSTT_veh_hr": 1795.5,
+      "Delta_TSTT_pct": 6.24,
+      "FMT_Flow_Chg_pct": 18.31,
+      "HT_Flow_Chg_pct": 21.57,
+      "FMT_Max_VC": 0.905,
+      "HT_Max_VC": 0.977,
+      "Z1_Z2_Delta_Min": 32.57
+    },
+    {
+      "Case": "3a. Queue Duration T=0.5 hr",
+      "Delta_TSTT_veh_hr": 1839.3,
+      "Delta_TSTT_pct": 6.58,
+      "FMT_Flow_Chg_pct": 18.29,
+      "HT_Flow_Chg_pct": 22.07,
+      "FMT_Max_VC": 0.91,
+      "HT_Max_VC": 0.984,
+      "Z1_Z2_Delta_Min": 32.42
+    },
+    {
+      "Case": "3b. Stiffer BPR (a=0.25, b=5)",
+      "Delta_TSTT_veh_hr": 2478.2,
+      "Delta_TSTT_pct": 7.66,
+      "FMT_Flow_Chg_pct": 10.25,
+      "HT_Flow_Chg_pct": 17.47,
+      "FMT_Max_VC": 0.799,
+      "HT_Max_VC": 0.978,
+      "Z1_Z2_Delta_Min": 36.37
+    },
+    {
+      "Case": "4a. Gravity Prior beta=0.035",
+      "Delta_TSTT_veh_hr": 1761.5,
+      "Delta_TSTT_pct": 6.13,
+      "FMT_Flow_Chg_pct": 17.52,
+      "HT_Flow_Chg_pct": 21.01,
+      "FMT_Max_VC": 0.898,
+      "HT_Max_VC": 1.001,
+      "Z1_Z2_Delta_Min": 32.71
+    },
+    {
+      "Case": "4b. Gravity Prior beta=0.080",
+      "Delta_TSTT_veh_hr": 1669.4,
+      "Delta_TSTT_pct": 6.34,
+      "FMT_Flow_Chg_pct": 17.2,
+      "HT_Flow_Chg_pct": 22.22,
+      "FMT_Max_VC": 0.803,
+      "HT_Max_VC": 0.999,
+      "Z1_Z2_Delta_Min": 32.28
+    },
+    {
+      "Case": "5a. South Ring Length -15%",
+      "Delta_TSTT_veh_hr": 1789.1,
+      "Delta_TSTT_pct": 6.42,
+      "FMT_Flow_Chg_pct": 18.1,
+      "HT_Flow_Chg_pct": 22.45,
+      "FMT_Max_VC": 0.909,
+      "HT_Max_VC": 0.984,
+      "Z1_Z2_Delta_Min": 31.78
+    },
+    {
+      "Case": "5b. South Ring Length +15%",
+      "Delta_TSTT_veh_hr": 1901.4,
+      "Delta_TSTT_pct": 6.78,
+      "FMT_Flow_Chg_pct": 18.78,
+      "HT_Flow_Chg_pct": 21.58,
+      "FMT_Max_VC": 0.912,
+      "HT_Max_VC": 0.98,
+      "Z1_Z2_Delta_Min": 33.07
+    },
+    {
+      "Case": "6a. Post-Collapse Demand -5%",
+      "Delta_TSTT_veh_hr": -499.6,
+      "Delta_TSTT_pct": -1.79,
+      "FMT_Flow_Chg_pct": 12.74,
+      "HT_Flow_Chg_pct": 17.4,
+      "FMT_Max_VC": 0.875,
+      "HT_Max_VC": 0.962,
+      "Z1_Z2_Delta_Min": 31.49
+    },
+    {
+      "Case": "6b. Post-Collapse Demand -10%",
+      "Delta_TSTT_veh_hr": -2652.9,
+      "Delta_TSTT_pct": -9.49,
+      "FMT_Flow_Chg_pct": 7.51,
+      "HT_Flow_Chg_pct": 11.94,
+      "FMT_Max_VC": 0.844,
+      "HT_Max_VC": 0.934,
+      "Z1_Z2_Delta_Min": 30.69
+    }
+  ]
+}

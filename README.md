@@ -1,29 +1,37 @@
 # 2025 ICM Problem D — A Roadmap to a Better City (Baltimore)
 
-Workspace outputs for **2025 ICM Problem D**, including the problem statement and Chinese translation, raw dataset, data cleaning pipeline, cleaned transportation network tables, and network verification scripts.
+Workspace and modeling deliverables for **2025 ICM Problem D**, organized cleanly by problem module (`code/`, `figures/`, `results/`). All publication figures are exported as **lossless vector graphics (`.svg` and `.pdf`)** alongside 300-DPI `.png` previews.
 
-## Repository Contents
+## Repository Structure
 
-- `2025_ICM_Problem_D.pdf` — Original COMAP problem statement.
-- `2025_ICM_Problem_D_中文翻译.md` — Chinese translation of the problem statement.
-- `2025_Problem_D_Data.zip` — Raw dataset archive.
-- `clean_data.py` — Data cleaning and filtering pipeline (reads `2025_Problem_D_Data.zip` and outputs to `cleaned_data/`).
-- `cleaned_data/` — Cleaned, modeling-ready tables and summary statistics:
-  - `nodes_drive_clean.csv` / `edges_drive_clean.csv` — Drive network (37,162 nodes, 90,297 edges; 64 closed-access edges flagged).
-  - `nodes_walk_city_clean.csv` / `edges_walk_city_clean.csv` — Baltimore city walk network (82,626 nodes, 206,871 edges).
-  - `aadt_clean.csv` / `aadt_stations_unique.csv` — AADT traffic counts (2,221 unique stations: 1,445 mainline, 776 ramp).
-  - `bus_routes_clean.csv` / `bus_stops_clean.csv` — Transit data (66 bus routes, 2,654 bus stops).
-  - `edge_names_clean.csv` — Cleaned edge street names (11,843 rows).
-  - `cleaning_summary.json` — Summary metrics produced by `clean_data.py`.
-- `verify_v3_claims.py`, `verify_v3_network.py`, `verify_v3_final.py` — Verification scripts for the v3 network reconstruction, freeway stitches, zone connectors, and closed I-695 corridor checks.
-- `_verify_out.txt`, `_verify_out2.txt` — Captured verification outputs.
-
-## Usage
-
-Re-run the data cleaning pipeline from the repository root:
-
-```bash
-python clean_data.py
+```text
+2025-icm-problem-d/
+├── 2025_ICM_Problem_D.pdf               # Official COMAP problem statement
+├── 2025_ICM_Problem_D_中文翻译.md        # Chinese translation of problem statement
+├── 2025_Problem_D_Data.zip              # Untouched raw dataset archive
+├── clean_data.py                        # Data cleaning & validation pipeline
+├── cleaned_data/                        # Cleaned drive/walk/AADT/bus tables & summary JSON
+├── Problem_1/                           # Question 1: Key Bridge Collapse & Rebuild (v5.1 CFW-UE)
+│   ├── code/                            # Solver (q1_model_solve.py) & vector visualizer (q1_visualize.py)
+│   ├── figures/                         # 5 figures in .svg, .pdf, and .png
+│   ├── results/                         # Master JSON, OD matrices, Tables 1–4, edge flow diffs
+│   └── README.md                        # Q1 algorithms, key metrics, audit notes & figure gallery
+├── verify_v3_claims.py                  # Topology & corridor verification scripts
+├── verify_v3_network.py
+├── verify_v3_final.py
+└── README.md
 ```
 
-> Note: `verify_v3_claims.py`, `verify_v3_network.py`, and `verify_v3_final.py` currently reference a local `BASE` path to `cleaned_data/`; update `BASE` if running from a different directory.
+## Quick Start
+
+1. **Data Cleaning** (reads `2025_Problem_D_Data.zip` → writes `cleaned_data/`):
+   ```bash
+   python clean_data.py
+   ```
+2. **Problem 1 — Solve & Generate Vector Figures** (reads `cleaned_data/` → writes `Problem_1/results/` & `Problem_1/figures/`):
+   ```bash
+   python Problem_1/code/q1_model_solve.py
+   python Problem_1/code/q1_visualize.py
+   ```
+
+See [`Problem_1/README.md`](Problem_1/README.md) for detailed Problem 1 methodology, algorithms, results, and audit findings.
