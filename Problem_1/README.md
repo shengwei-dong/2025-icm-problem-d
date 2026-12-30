@@ -6,13 +6,14 @@
 Problem_1/
 ├── code/
 │   ├── q1_model_solve.py          # v5.2 13-zone BFW-UE + Embedded Akçelik + ODME + Freight + Sensitivity
-│   └── q1_visualize.py            # O-Award unified vector figure generator (.svg, .pdf, .png)
+│   ├── q1_visualize_oprize.py     # Primary O-Prize / Nature-style vector figure generator (.svg, .pdf, .png)
+│   └── q1_visualize.py            # Preserved standard unified vector figure generator
 ├── figures/                       # Lossless vector (.svg, .pdf) + 300-DPI preview (.png)
-│   ├── fig1_network_and_delta_flow.{svg,pdf,png}
-│   ├── fig2_freight_detour_comparison.{svg,pdf,png}
-│   ├── fig3_scenario_vc_and_delay.{svg,pdf,png}
-│   ├── fig4_stakeholder_and_safety.{svg,pdf,png}
-│   └── fig5_sensitivity_tornado.{svg,pdf,png}
+│   ├── fig1_network_delta_flow_chord.{svg,pdf,png}
+│   ├── fig2_freight_detour_safety.{svg,pdf,png}
+│   ├── fig3_scenarios_ablation_cost.{svg,pdf,png}
+│   ├── fig4_stakeholder_safety.{svg,pdf,png}
+│   └── fig5_calibration_sensitivity.{svg,pdf,png}
 ├── results/
 │   ├── tables_index.md            # Short official table titles & file index
 │   ├── q1_master_results.json     # Full structured metrics across all scenarios & sensitivity runs
@@ -69,15 +70,15 @@ See [`results/tables_index.md`](results/tables_index.md) for concise official ta
 
 | Figure | Preview | Vector Files |
 |---|---|---|
-| **Fig. 1** — Baltimore 13-Zone Network and Collapse Flow Shift | ![](figures/fig1_network_and_delta_flow.png) | [SVG](figures/fig1_network_and_delta_flow.svg) · [PDF](figures/fig1_network_and_delta_flow.pdf) |
-| **Fig. 2** — Cross-Harbor Freight Detours and Exposure | ![](figures/fig2_freight_detour_comparison.png) | [SVG](figures/fig2_freight_detour_comparison.svg) · [PDF](figures/fig2_freight_detour_comparison.pdf) |
-| **Fig. 3** — Corridor Saturation and Rebuild Benefit | ![](figures/fig3_scenario_vc_and_delay.png) | [SVG](figures/fig3_scenario_vc_and_delay.svg) · [PDF](figures/fig3_scenario_vc_and_delay.pdf) |
-| **Fig. 4** — Stakeholder Burden and Safety Impact | ![](figures/fig4_stakeholder_and_safety.png) | [SVG](figures/fig4_stakeholder_and_safety.svg) · [PDF](figures/fig4_stakeholder_and_safety.pdf) |
-| **Fig. 5** — Model Validation and Sensitivity Analysis | ![](figures/fig5_sensitivity_tornado.png) | [SVG](figures/fig5_sensitivity_tornado.svg) · [PDF](figures/fig5_sensitivity_tornado.pdf) |
+| **Fig. 1** — Spatial Flow Shift, Harbor Zoom & 13-Zone OD | ![](figures/fig1_network_delta_flow_chord.png) | [SVG](figures/fig1_network_delta_flow_chord.svg) · [PDF](figures/fig1_network_delta_flow_chord.pdf) |
+| **Fig. 2** — Freight Detour, Safety Exposure & Annual Cost | ![](figures/fig2_freight_detour_safety.png) | [SVG](figures/fig2_freight_detour_safety.svg) · [PDF](figures/fig2_freight_detour_safety.pdf) |
+| **Fig. 3** — Corridor Saturation, Ablation & Rebuild Cost | ![](figures/fig3_scenarios_ablation_cost.png) | [SVG](figures/fig3_scenarios_ablation_cost.svg) · [PDF](figures/fig3_scenarios_ablation_cost.pdf) |
+| **Fig. 4** — Stakeholder Equity & Urban Safety Impacts | ![](figures/fig4_stakeholder_safety.png) | [SVG](figures/fig4_stakeholder_safety.svg) · [PDF](figures/fig4_stakeholder_safety.pdf) |
+| **Fig. 5** — Calibration Validation & 7-Factor Sensitivity | ![](figures/fig5_calibration_sensitivity.png) | [SVG](figures/fig5_calibration_sensitivity.svg) · [PDF](figures/fig5_calibration_sensitivity.pdf) |
 
 ## Reproducing Results & Vector Figures
 
 ```bash
 python Problem_1/code/q1_model_solve.py
-python Problem_1/code/q1_visualize.py
+python Problem_1/code/q1_visualize_oprize.py
 ```

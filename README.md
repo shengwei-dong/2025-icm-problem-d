@@ -12,8 +12,8 @@ Workspace and modeling deliverables for **2025 ICM Problem D**, organized cleanl
 ├── clean_data.py                        # Data cleaning & validation pipeline
 ├── cleaned_data/                        # Cleaned drive/walk/AADT/bus tables & summary JSON
 ├── Problem_1/                           # Question 1: Key Bridge Collapse & Rebuild (v5.2 13-Zone BFW-UE)
-│   ├── code/                            # Solver (q1_model_solve.py) & unified vector visualizer (q1_visualize.py)
-│   ├── figures/                         # Figs. 1–5 in .svg, .pdf, and .png
+│   ├── code/                            # Solver (q1_model_solve.py) & vector visualizers (q1_visualize_oprize.py, q1_visualize.py)
+│   ├── figures/                         # Figs. 1–5 (O-Prize journal style) in .svg, .pdf, and .png
 │   ├── results/                         # Tables 1–4, 13×13 OD matrices, master JSON & tables_index.md
 │   └── README.md                        # Q1 algorithms, key metrics, audit notes & figure gallery
 ├── verify_v3_claims.py                  # Topology & corridor verification scripts
@@ -28,10 +28,10 @@ Workspace and modeling deliverables for **2025 ICM Problem D**, organized cleanl
    ```bash
    python clean_data.py
    ```
-2. **Problem 1 — Solve & Generate Vector Figures** (reads `cleaned_data/` → writes `Problem_1/results/` & `Problem_1/figures/`):
+2. **Problem 1 — Solve & Generate O-Prize Vector Figures** (reads `cleaned_data/` → writes `Problem_1/results/` & `Problem_1/figures/`):
    ```bash
    python Problem_1/code/q1_model_solve.py
-   python Problem_1/code/q1_visualize.py
+   python Problem_1/code/q1_visualize_oprize.py
    ```
 
 See [`Problem_1/README.md`](Problem_1/README.md) for detailed Problem 1 v5.2 methodology, algorithms, results, and audit findings.
