@@ -32,7 +32,7 @@ PROB_DIR = os.path.dirname(CODE_DIR)
 ROOT_DIR = os.path.dirname(PROB_DIR)
 DATA_DIR = os.path.join(ROOT_DIR, "cleaned_data")
 RES_DIR  = os.path.join(PROB_DIR, "results")
-OUT_DIR  = os.path.join(PROB_DIR, "figures")
+OUT_DIR  = os.path.join(PROB_DIR, "figures", "oprize")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ---------------------------------------------------------------------------

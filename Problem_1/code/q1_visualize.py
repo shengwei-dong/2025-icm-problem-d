@@ -31,7 +31,7 @@ PROB_DIR = os.path.dirname(CODE_DIR)
 ROOT_DIR = os.path.dirname(PROB_DIR)
 DATA_DIR = os.path.join(ROOT_DIR, "cleaned_data")
 RES_DIR  = os.path.join(PROB_DIR, "results")
-FIG_DIR  = os.path.join(PROB_DIR, "figures")
+FIG_DIR  = os.path.join(PROB_DIR, "figures", "standard")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 # =============================================================================
