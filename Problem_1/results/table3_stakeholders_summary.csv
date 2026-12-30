@@ -1,6 +1,6 @@
 Group,P1_Delta_Min,P1_Delta_Pct,P2_Delta_Min,P2_Delta_Pct,Key_Note
-City Residents (Port Jobs Z3<->Z1),14.74,110.65,14.43,106.83,100m degraded surface bus exposure: 48 stops (5730 riders); 199 stops near V/C>0.85
-Port Shipping & Local Businesses,11.92,64.05,12.41,66.08,Compliant HazMat I-695W detour: +35.89 mi (+43.02 min)
-Suburban Commuters,0.48,2.57,0.7,3.27,Cross-harbor Z1<->Z2 subset: +32.43 min
-Passthrough Travelers (Z9<->Z10),1.92,7.95,1.7,6.94,I-95/I-895 N-S interstate corridor surge
-Tourists (Gateways<->CBD),1.11,6.46,0.92,5.2,Inner Harbor gateway access delay
+City Residents (Port Jobs Z3<->Z1),13.87,104.01,13.79,101.11,100m degraded surface bus exposure: 93 stops (21065 riders); 212 stops near V/C>0.85
+Port Shipping & Local Businesses,7.42,43.73,7.32,43.05,Compliant HazMat I-695W detour: +35.89 mi (+45.8 min)
+Suburban Commuters,0.59,2.82,0.47,2.26,Cross-harbor Z1<->Z2 subset: +31.81 min
+Passthrough Travelers (Z9<->Z10),1.51,6.45,1.53,6.6,I-95/I-895 N-S interstate corridor surge
+Tourists (Gateways<->CBD),0.76,3.99,0.71,3.78,Inner Harbor gateway access delay

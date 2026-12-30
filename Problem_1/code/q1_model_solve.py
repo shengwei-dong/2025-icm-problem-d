@@ -1,18 +1,20 @@
 # -*- coding: utf-8 -*-
 """
-2025 ICM Problem D — Question 1 Complete Solver (v5.1 Final with Conjugate Frank-Wolfe)
-========================================================================================
+2025 ICM Problem D — Question 1 Complete Solver (v5.2 Final: 13-Zone + BFW)
+===========================================================================
 Algorithms:
-1. Conjugate Frank-Wolfe (CFW, Mitradjieva & Lindberg 2013) with exact golden-section
+1. Bi-Conjugate Frank-Wolfe (BFW, Mitradjieva & Lindberg 2013) solving the exact
+   2x2 H-conjugate system over (y_k, s_{k-1}, s_{k-2}^shift) with exact golden-section
    line search & 8-point Gauss-Legendre integral for strictly convex Beckmann UE
    embedding the Akcelik oversaturation queue delay on point bottlenecks (rel_gap < 1e-4).
-2. Bi-level Entropy-Regularized Weighted Least Squares OD Matrix Estimation (ODME)
-   via alternating CFW-UE and L-BFGS-B projection (12 non-collinear calibration stations,
-   incl. 8 Counted 'C' stations weighted 2.0 + 4 harbor 'F' stations weighted 1.0,
-   plus 5 spatially held-out independent validation stations).
-3. Exact point-to-segment (<=100m buffer) Bus Spatial Exposure on city surface arterials
-   + 3 Quantitative Safety Indicators + 5 Explicit Stakeholder KPIs + Option A Freight
-   Sub-scenario + 7-Factor Sensitivity Analysis.
+2. Complete 13-Zone Regional Cordon (7 internal zones + 6 radial interstate gateways:
+   I-95/I-695 NE, I-95/I-895 SW, I-97 South, I-83 North, I-795 NW, I-70 West).
+3. Bi-level Entropy-Regularized Weighted Least Squares OD Matrix Estimation (ODME)
+   via alternating BFW-UE and bounded L-BFGS-B against 12 calibration stations
+   (8 Counted 'C' weighted 2.0 + 4 Harbor 'F' weighted 1.0) and 5 held-out validation stations.
+4. Exact point-to-segment (<=100 m buffer) Bus Spatial Exposure on city surface arterials
+   + 3 Quantitative Safety Indicators + 5 Stakeholder KPIs + Option A Freight Sub-scenario
+   + 7-Factor (11-case) Sensitivity Analysis.
 
 Directory layout:
   Reads:  ../../cleaned_data/
@@ -50,7 +52,7 @@ V55_MPM = 55.0 * MPH_TO_MPM
 V35_MPM = 35.0 * MPH_TO_MPM
 
 # =============================================================================
-# 1. EXACT V5 SPECIFICATION CONSTANTS
+# 1. EXACT V5.2 SPECIFICATION CONSTANTS
 # =============================================================================
 V_HP_ID = -1
 V_I97_ID = -2
@@ -73,23 +75,13 @@ CITY_COUNTY_STITCHES = [
 
 # 14 Key Bridge North Closed Control Edges E_KB,north
 E_KB_NORTH = {
-    # 8 named I-695 mainline
-    (11763173296, 10053084035),
-    (11735704183, 11763173297),
-    (10053084035, 775383839),
-    (775383890,   11735704183),
-    (27029857,    775383890),
-    (37577875,    37577918),
-    (37574728,    1334544861),
-    (37574794,    37574728),
-    # 4 1-hop ramps
-    (775383785,   11735704183),
-    (10053084035, 10053084038),
-    (9334050693,  775383890),
-    (37574728,    37454866),
-    # 2 downstream exit ramps
-    (37454866,    683046514),
-    (37454866,    683046426),
+    (11763173296, 10053084035), (11735704183, 11763173297),
+    (10053084035, 775383839),   (775383890,   11735704183),
+    (27029857,    775383890),   (37577875,    37577918),
+    (37574728,    1334544861),  (37574794,    37574728),
+    (775383785,   11735704183), (10053084035, 10053084038),
+    (9334050693,  775383890),   (37574728,    37454866),
+    (37454866,    683046514),   (37454866,    683046426),
 }
 
 # Explicit Bottleneck Edge Capacity Overrides & Embedded Akcelik Set E_bottle
@@ -112,9 +104,10 @@ TUNNEL_BANNED_EDGES = {
     (49451594,  49404636),   (9660093703, 1690031522),
 }
 
+# 13 Zones: 7 internal zones + 6 complete radial interstate gateways
 ZONES = [
     ("Z1",  "Dundalk / Port East",      [37582148, 37677132, 1030356845], [37582148, 37677132, 1030356845], (-76.500, 39.255)),
-    ("Z2",  "South External / I-97",    [V_HP_ID, V_I97_ID],              [V_HP_ID, V_I97_ID],              (-76.582, 39.205)),
+    ("Z2",  "South / I-97 Gateway",     [V_HP_ID, V_I97_ID],              [V_HP_ID, V_I97_ID],              (-76.582, 39.205)),
     ("Z3",  "Brooklyn / Curtis Bay",    [49521022, 49469237, 49437729],   [49521022, 49469237, 49437729],   (-76.602, 39.233)),
     ("Z4",  "Downtown CBD / Harbor",    [288278897, 49480794, 49514159],  [288278897, 49480794, 49514159],  (-76.615, 39.291)),
     ("Z5",  "West Baltimore",           [49466562, 49457784, 49462180],   [49466562, 49457784, 49462180],   (-76.654, 39.297)),
@@ -123,6 +116,9 @@ ZONES = [
     ("Z8",  "West Suburb / Arbutus",    [37756260, 9265750727, 960965847],[37756260, 9265750727, 960965847],(-76.716, 39.272)),
     ("Z9",  "NE Gateway (I-95/I-695)",  [37407258, 12018670784],          [37708474, 387550137],            (-76.480, 39.370)),
     ("Z10", "SW Gateway (I-95/I-895)",  [37707799, 37390446],             [37362344, 37851056],             (-76.705, 39.228)),
+    ("Z11", "North Gateway (I-83 N)",   [671741557],                      [244516861],                      (-76.642, 39.452)),
+    ("Z12", "NW Gateway (I-795 NW)",    [37454519],                       [669225194],                      (-76.819, 39.437)),
+    ("Z13", "West Gateway (I-70 W)",    [668393222],                      [699534380],                      (-76.753, 39.307)),
 ]
 ZONE_NAMES = [z[0] for z in ZONES]
 HOSPITAL_NODES = [49464574, 1234772876]  # Johns Hopkins Hospital, UMMC Shock Trauma
@@ -147,12 +143,13 @@ STATION_MAP = [
     ("B240124", "val", "I-95 S of MD 150 (F)",         [(27033900, 27033915)],                             [(2719719021, 49473282)]),
 ]
 
-COMMUTE_ZONES = {0, 1, 2, 6, 7}
+COMMUTE_ZONES = {0, 1, 2, 6, 7, 10, 11, 12}
 CITY_CORE_ZONES = {3, 4, 5}
+EXT_GATEWAYS = {8, 9, 10, 11, 12}
 
 
 # =============================================================================
-# 2. NETWORK BUILDER & CONJUGATE FRANK-WOLFE (CFW) SOLVER
+# 2. NETWORK BUILDER & BI-CONJUGATE FRANK-WOLFE (BFW) SOLVER
 # =============================================================================
 class RoadNetwork:
     def __init__(self, nd_df, ed_df,
@@ -207,9 +204,8 @@ class RoadNetwork:
 
         if kb_mode != "closed":
             kb_cap = 6000.0 if kb_mode == "rebuild_6lane" else (3800.0 if use_tunnel_reduction else 4000.0)
-            L_kb = 1600.0
             for u, v in [(11763173297, V_HP_ID), (V_HP_ID, 11763173296)]:
-                rows.append((u, v, L_kb, L_kb / V55_MPM, kb_cap, True, "KB", False, "motorway", "Key Bridge Span", "I 695", False))
+                rows.append((u, v, 1600.0, 1600.0 / V55_MPM, kb_cap, True, "KB", False, "motorway", "Key Bridge Span", "I 695", False))
 
         south_east_cap = 6000.0 if kb_mode == "rebuild_6lane" else 4000.0
         L_se = 9690.0 * south_scale
@@ -300,7 +296,7 @@ class RoadNetwork:
         return t
 
     def link_time_deriv(self, x, alpha=0.15, beta=4.0, T_hr=1.0, k_q=0.5, embed_akcelik=True):
-        """Exact diagonal Hessian H_e = dt_e / dx_e > 0 for Conjugate Frank-Wolfe."""
+        """Exact analytical diagonal Hessian H_e = dt_e / dx_e > 0 for Bi-Conjugate Frank-Wolfe."""
         vc = x / self.cap
         dt = self.t0_min * alpha * beta * np.power(np.maximum(vc, 1e-12), beta - 1.0) / self.cap
         if embed_akcelik:
@@ -339,13 +335,13 @@ class RoadNetwork:
         G = self.make_csr(weights)
         dist, pred = dijkstra(G, directed=True, indices=self.origin_idx, return_predecessors=True)
         y = np.zeros(self.M, dtype=np.float64)
-        od_time = np.zeros((len(ZONES), len(ZONES)), dtype=np.float64)
+        nz = len(ZONES)
+        od_time = np.zeros((nz, nz), dtype=np.float64)
         usage = None
         if track_edges is not None:
-            usage = np.zeros((len(track_edges), len(ZONES) * len(ZONES)), dtype=np.float64)
+            usage = np.zeros((len(track_edges), nz * nz), dtype=np.float64)
             edge_pos = {e: idx for idx, e in enumerate(track_edges)}
 
-        nz = len(ZONES)
         for i in range(nz):
             oi = self.origin_idx[i]
             pi = pred[i]
@@ -370,16 +366,17 @@ class RoadNetwork:
         return y, od_time, usage
 
     def solve_ue(self, od_mat, alpha=0.15, beta=4.0, T_hr=1.0, k_q=0.5,
-                 embed_akcelik=True, max_iter=250, tol=1e-4, track_edges=None):
+                 embed_akcelik=True, max_iter=500, tol=1e-4, track_edges=None):
         """
-        Conjugate Frank-Wolfe (CFW, Mitradjieva & Lindberg 2013) for Beckmann UE.
-        Achieves rapid convergence to relative gap < 1e-4 while strictly preserving feasibility.
+        Bi-Conjugate Frank-Wolfe (BFW, Mitradjieva & Lindberg 2013) solving the exact
+        2x2 H-conjugate system over (y_k, s_{k-1}, s_{k-2}^shift) with CFW/FW fallback.
+        Strictly preserves feasible flow polytope & exact tracked link-OD proportion matrix P.
         """
         t0 = self.link_time(np.zeros(self.M), alpha, beta, T_hr, k_q, embed_akcelik)
         x, od_t, P_acc = self.aon_assign(t0, od_mat, track_edges=track_edges)
-        s_prev = None
-        P_s_prev = None
-        last_lam = 1.0
+        s1 = None; s2 = None
+        P_s1 = None; P_s2 = None
+        lam1 = 1.0; lam2 = 1.0
         rel_gap = 1.0
 
         for it in range(1, max_iter + 1):
@@ -392,33 +389,52 @@ class RoadNetwork:
             if rel_gap < tol and it >= 8:
                 break
 
-            # Compute CFW conjugate target vertex s_k in convex hull of feasible flows
-            # Mitradjieva & Lindberg (2013): d_prev^T H [a*d_prev + (1-a)*d_fw] = 0
-            # => a = (-d_prev^T H d_fw) / (d_prev^T H (s_prev - y))
-            use_cfw = (s_prev is not None) and (last_lam < 0.995)
-            if use_cfw:
-                H = self.link_time_deriv(x, alpha, beta, T_hr, k_q, embed_akcelik)
-                d_prev = s_prev - x
-                d_fw = y - x
-                num = -float(np.dot(d_prev * H, d_fw))
-                den = float(np.dot(d_prev * H, s_prev - y))
-                if den > 1e-12 and num > 0.0:
-                    a_cfw = min(num / den, 0.99)
-                    s_cur = a_cfw * s_prev + (1.0 - a_cfw) * y
-                    # Verify descent direction; fallback to FW if not
-                    if float(np.dot(t_cur, s_cur - x)) < 0.0:
-                        P_s_cur = (a_cfw * P_s_prev + (1.0 - a_cfw) * U_cur) if track_edges is not None else None
-                    else:
-                        s_cur = y
-                        P_s_cur = U_cur
-                else:
-                    s_cur = y
-                    P_s_cur = U_cur
-            else:
-                s_cur = y
-                P_s_cur = U_cur
+            s_cur = y
+            P_s_cur = U_cur
 
-            # Golden-section exact line search along (s_cur - x)
+            if s1 is not None and lam1 < 0.995:
+                H = self.link_time_deriv(x, alpha, beta, T_hr, k_q, embed_akcelik)
+                v0 = y - x
+                v1 = s1 - x
+                bfw_ok = False
+
+                if s2 is not None and lam2 < 0.995:
+                    s2_shift = (1.0 - lam1) * s2 + lam1 * s1
+                    v2 = s2_shift - x
+                    Hv1 = H * v1; Hv2 = H * v2
+                    a11 = float(np.dot(v1, Hv1))
+                    a12 = float(np.dot(v1, Hv2))
+                    a22 = float(np.dot(v2, Hv2))
+                    b1  = -float(np.dot(v0, Hv1))
+                    b2  = -float(np.dot(v0, Hv2))
+                    det = a11 * a22 - a12 * a12
+                    if det > 1e-18 and a11 > 1e-12 and a22 > 1e-12:
+                        mu = max((a22 * b1 - a12 * b2) / det, 0.0)
+                        nu = max((a11 * b2 - a12 * b1) / det, 0.0)
+                        if mu + nu > 99.0:
+                            sc = 99.0 / (mu + nu); mu *= sc; nu *= sc
+                        if (mu + nu) > 1e-6:
+                            b0 = 1.0 / (1.0 + mu + nu)
+                            b1w = mu * b0; b2w = nu * b0
+                            s_try = b0 * y + b1w * s1 + b2w * s2_shift
+                            if float(np.dot(t_cur, s_try - x)) < -1e-9:
+                                s_cur = s_try
+                                if track_edges is not None:
+                                    P_s2_shift = (1.0 - lam1) * P_s2 + lam1 * P_s1
+                                    P_s_cur = b0 * U_cur + b1w * P_s1 + b2w * P_s2_shift
+                                bfw_ok = True
+
+                if not bfw_ok:
+                    num = -float(np.dot(v1 * H, v0))
+                    den = float(np.dot(v1 * H, s1 - y))
+                    if den > 1e-12 and num > 0.0:
+                        a_cfw = min(num / den, 0.99)
+                        s_try = a_cfw * s1 + (1.0 - a_cfw) * y
+                        if float(np.dot(t_cur, s_try - x)) < -1e-9:
+                            s_cur = s_try
+                            if track_edges is not None:
+                                P_s_cur = a_cfw * P_s1 + (1.0 - a_cfw) * U_cur
+
             diff = s_cur - x
             a_lo, b_hi = 0.0, 1.0
             gr = (math.sqrt(5.0) - 1.0) / 2.0
@@ -440,22 +456,18 @@ class RoadNetwork:
             if track_edges is not None:
                 P_acc = (1.0 - lam) * P_acc + lam * P_s_cur
 
-            s_prev = s_cur
-            P_s_prev = P_s_cur
-            last_lam = lam
+            s2 = s1; P_s2 = P_s1; lam2 = lam1
+            s1 = s_cur; P_s1 = P_s_cur; lam1 = lam
 
         t_fin = self.link_time(x, alpha, beta, T_hr, k_q, embed_akcelik)
         _, od_t_fin, _ = self.aon_assign(t_fin, od_mat, track_edges=None)
-        return {
-            "x": x, "t": t_fin, "od_time": od_t_fin,
-            "rel_gap": rel_gap, "iters": it, "P_track": P_acc,
-        }
+        return {"x": x, "t": t_fin, "od_time": od_t_fin, "rel_gap": rel_gap, "iters": it, "P_track": P_acc}
 
 
 # =============================================================================
 # 3. PRIOR GRAVITY OD & BI-LEVEL ENTROPY-REGULARIZED ODME
 # =============================================================================
-def build_zone_proxies(nd_df, ed_df, bs_df, au_df):
+def build_zone_proxies(nd_df, ed_df, bs_df):
     internal_idx = [0, 2, 3, 4, 5, 6, 7]
     z_xy = np.array([ZONES[i][4] for i in internal_idx])
 
@@ -488,13 +500,16 @@ def build_zone_proxies(nd_df, ed_df, bs_df, au_df):
         D[zi] = 0.70 * cap_norm[zi] + 0.30 * bus_norm[zi]
 
     D[3] *= 1.35
-    O[1] = 1.15; D[1] = 1.15
-    O[8] = 2.60; D[8] = 2.60
-    O[9] = 2.80; D[9] = 2.80
+    O[1] = 1.15; D[1] = 1.15    # Z2  South / I-97
+    O[8] = 2.60; D[8] = 2.60    # Z9  NE I-95/I-695
+    O[9] = 2.80; D[9] = 2.80    # Z10 SW I-95/I-895
+    O[10] = 2.00; D[10] = 2.00  # Z11 North I-83
+    O[11] = 2.10; D[11] = 2.10  # Z12 NW I-795
+    O[12] = 2.10; D[12] = 2.10  # Z13 West I-70
     return O, D
 
 
-def build_prior_od(net0, O, D, beta_grav=0.055, target_total_trips=62000.0):
+def build_prior_od(net0, O, D, beta_grav=0.055, target_total_trips=90000.0):
     nz = len(ZONES)
     dummy = np.ones((nz, nz)) - np.eye(nz)
     _, t0_od, _ = net0.aon_assign(net0.t0_min, dummy)
@@ -503,7 +518,8 @@ def build_prior_od(net0, O, D, beta_grav=0.055, target_total_trips=62000.0):
         for j in range(nz):
             if i == j: continue
             q0[i, j] = O[i] * D[j] * math.exp(-beta_grav * t0_od[i, j])
-    q0[8, 9] *= 2.5; q0[9, 8] *= 2.5
+    for a, b, fac in [(8, 9, 2.5), (10, 9, 1.5), (11, 9, 1.5), (12, 8, 1.5), (10, 8, 1.4), (11, 8, 1.5)]:
+        q0[a, b] *= fac; q0[b, a] *= fac
     q0 = q0 * (target_total_trips / q0.sum())
     return q0, t0_od
 
@@ -557,7 +573,7 @@ def calibrate_od_odme(net0, q_prior, targets, alpha=0.15, beta=4.0, T_hr=1.0, k_
             od_mat[flat_k // nz, flat_k % nz] = q_cur[idx]
 
         res = net0.solve_ue(od_mat, alpha=alpha, beta=beta, T_hr=T_hr, k_q=k_q,
-                            embed_akcelik=True, max_iter=80, tol=2e-4, track_edges=track_edge_set)
+                            embed_akcelik=True, max_iter=100, tol=2e-4, track_edges=track_edge_set)
         P_all = res["P_track"][:, off_diag]
 
         A_list, y_list, w_list = [], [], []
@@ -587,7 +603,7 @@ def calibrate_od_odme(net0, q_prior, targets, alpha=0.15, beta=4.0, T_hr=1.0, k_
         bounds = [(0.05 * q0_vec[k], 12.0 * q0_vec[k]) for k in range(len(q0_vec))]
         opt = minimize(obj_and_grad, q_cur, method="L-BFGS-B", jac=True, bounds=bounds, options={"maxiter": 300})
         step = 0.65 if oit <= 6 else 0.45
-        q_new = (1.0 - step) * q_cur + step * opt.x
+        q_cur = (1.0 - step) * q_cur + step * opt.x
 
         rel_errs = []
         for pos_maj, pos_min, obs_bi, _, _, _, sid in st_rows:
@@ -595,8 +611,7 @@ def calibrate_od_odme(net0, q_prior, targets, alpha=0.15, beta=4.0, T_hr=1.0, k_
             rel_errs.append(abs(mod_bi - obs_bi) / obs_bi)
         mape = float(np.mean(rel_errs)) * 100.0
         history.append((oit, mape, float(opt.fun)))
-        q_cur = q_new
-        if oit >= 8 and mape < 3.5:
+        if oit >= 8 and mape < 2.0:
             break
 
     od_final = np.zeros((nz, nz))
@@ -611,7 +626,7 @@ def make_p2_od(od_p1):
     swapped = set()
     for i in range(nz):
         for j in range(nz):
-            if i == j or (i, j) in swapped or {i, j} == {8, 9}:
+            if i == j or (i, j) in swapped or (i in EXT_GATEWAYS and j in EXT_GATEWAYS):
                 continue
             if (i in COMMUTE_ZONES and j in CITY_CORE_ZONES) or (j in COMMUTE_ZONES and i in CITY_CORE_ZONES) or (i in {0, 1, 2} and j in {0, 1, 2}):
                 od_p2[i, j] = od_p1[j, i]
@@ -697,11 +712,6 @@ def extract_corridor_metrics(net, x, t_tot, t_bpr, dq, od_mat, od_time):
 
 
 def compute_bus_exposure(net, x, t_tot, x_base_map, t_base_map, bs_df, buffer_m=100.0):
-    """
-    Spatial buffer (<=100m exact point-to-segment distance) exposure of city bus stops
-    (excluding 22 >200m drive-match outliers) to congested or collapse-degraded city SURFACE arterials
-    (primary / secondary / tertiary, excluding limited-access motorways).
-    """
     bs_clean = bs_df[bs_df["dist_to_drive_node_m"] <= 200.0].copy()
     lat0 = math.radians(39.29)
     mx = 111320.0 * math.cos(lat0)
@@ -738,12 +748,10 @@ def compute_bus_exposure(net, x, t_tot, x_base_map, t_base_map, bs_df, buffer_m=
         b2 = buffer_m * buffer_m
         for i in range(0, len(edge_list), 128):
             sl = slice(i, i + 128)
-            t = ((px[:, None] - ax[None, sl]) * abx[None, sl] + (py[:, None] - ay[None, sl]) * aby[None, sl]) / ab2[None, sl]
-            t = np.clip(t, 0.0, 1.0)
+            t = np.clip(((px[:, None] - ax[None, sl]) * abx[None, sl] + (py[:, None] - ay[None, sl]) * aby[None, sl]) / ab2[None, sl], 0.0, 1.0)
             dx = px[:, None] - (ax[None, sl] + t * abx[None, sl])
             dy = py[:, None] - (ay[None, sl] + t * aby[None, sl])
-            d2_min = np.min(dx * dx + dy * dy, axis=1)
-            hit |= (d2_min <= b2)
+            hit |= (np.min(dx * dx + dy * dy, axis=1) <= b2)
         return hit
 
     m_cong = stops_within_buffer(cong_edges)
@@ -793,9 +801,9 @@ def compute_stakeholder_kpis(od_mat, od_t_cur, od_t_base, bus_cur, bus_base, emg
     t_pj_cur, t_pj_base = w_avg([(2, 0), (0, 2)], od_t_cur), w_avg([(2, 0), (0, 2)], od_t_base)
     t_ci_cur, t_ci_base = w_avg([(2,3),(3,2),(4,3),(3,4),(5,3),(3,5)], od_t_cur), w_avg([(2,3),(3,2),(4,3),(3,4),(5,3),(3,5)], od_t_base)
     t_pb_cur, t_pb_base = w_avg([(0,1),(1,0),(0,9),(9,0),(0,8),(8,0),(1,8),(8,1),(0,3),(3,0)], od_t_cur), w_avg([(0,1),(1,0),(0,9),(9,0),(0,8),(8,0),(1,8),(8,1),(0,3),(3,0)], od_t_base)
-    t_sub_cur, t_sub_base = w_avg([(3,6),(6,3),(3,7),(7,3),(1,0),(0,1),(1,5),(5,1),(1,6),(6,1)], od_t_cur), w_avg([(3,6),(6,3),(3,7),(7,3),(1,0),(0,1),(1,5),(5,1),(1,6),(6,1)], od_t_base)
+    t_sub_cur, t_sub_base = w_avg([(3,6),(6,3),(3,7),(7,3),(1,0),(0,1),(1,5),(5,1),(1,6),(6,1),(3,10),(10,3),(3,11),(11,3),(3,12),(12,3)], od_t_cur), w_avg([(3,6),(6,3),(3,7),(7,3),(1,0),(0,1),(1,5),(5,1),(1,6),(6,1),(3,10),(10,3),(3,11),(11,3),(3,12),(12,3)], od_t_base)
     t_pas_cur, t_pas_base = w_avg([(8,9),(9,8)], od_t_cur), w_avg([(8,9),(9,8)], od_t_base)
-    t_tou_cur, t_tou_base = w_avg([(8,3),(3,8),(9,3),(3,9),(1,3),(3,1)], od_t_cur), w_avg([(8,3),(3,8),(9,3),(3,9),(1,3),(3,1)], od_t_base)
+    t_tou_cur, t_tou_base = w_avg([(8,3),(3,8),(9,3),(3,9),(1,3),(3,1),(10,3),(3,10),(12,3),(3,12)], od_t_cur), w_avg([(8,3),(3,8),(9,3),(3,9),(1,3),(3,1),(10,3),(3,10),(12,3),(3,12)], od_t_base)
 
     return {
         "City_Residents": {
@@ -936,7 +944,7 @@ def run_freight_subscenario(net0, res0, net1, res1, bs_df):
 # =============================================================================
 def main():
     t_start = time.time()
-    print("Loading cleaned_data/...")
+    print("Loading cleaned_data/...", flush=True)
     nd = pd.read_csv(os.path.join(DATA_DIR, "nodes_drive_clean.csv"))
     ed = pd.read_csv(os.path.join(DATA_DIR, "edges_drive_clean.csv"), low_memory=False)
     au = pd.read_csv(os.path.join(DATA_DIR, "aadt_stations_unique.csv"))
@@ -949,28 +957,28 @@ def main():
     targets_aadt = load_station_targets(au, base_col="AADT (Current)")
     targets_aawdt = load_station_targets(au, base_col="AAWDT (Current)")
 
-    O, D = build_zone_proxies(nd, ed, bs, au)
-    q_prior, _ = build_prior_od(net0, O, D, beta_grav=0.055, target_total_trips=62000.0)
-    print("Running Bi-Level Entropy-Regularized ODME (CFW-UE inner solver)...")
+    O, D = build_zone_proxies(nd, ed, bs)
+    q_prior, _ = build_prior_od(net0, O, D, beta_grav=0.055, target_total_trips=90000.0)
+    print("Running 13-Zone Bi-Level Entropy-Regularized ODME (BFW inner solver)...", flush=True)
     od_p1, odme_hist = calibrate_od_odme(net0, q_prior, targets_aadt, outer_iters=14)
     od_p2 = make_p2_od(od_p1)
 
     pd.DataFrame(od_p1, index=ZONE_NAMES, columns=ZONE_NAMES).round(1).to_csv(os.path.join(OUT_DIR, "od_matrix_P1_calibrated.csv"))
     pd.DataFrame(od_p2, index=ZONE_NAMES, columns=ZONE_NAMES).round(1).to_csv(os.path.join(OUT_DIR, "od_matrix_P2_reverse.csv"))
 
-    print("Solving Core Scenarios with Conjugate Frank-Wolfe (tol=1e-4, max_iter=250)...")
-    r_p1_s0      = net0.solve_ue(od_p1, max_iter=250, tol=1e-4)
-    r_p1_s1      = net1.solve_ue(od_p1, max_iter=250, tol=1e-4)
-    r_p1_s1_bpr  = net1.solve_ue(od_p1, embed_akcelik=False, max_iter=250, tol=1e-4)
+    print("Solving Core Scenarios with Bi-Conjugate Frank-Wolfe (tol=1e-4, max_iter=500)...", flush=True)
+    r_p1_s0      = net0.solve_ue(od_p1, max_iter=500, tol=1e-4)
+    r_p1_s1      = net1.solve_ue(od_p1, max_iter=500, tol=1e-4)
+    r_p1_s1_bpr  = net1.solve_ue(od_p1, embed_akcelik=False, max_iter=500, tol=1e-4)
     y_aon, _, _  = net1.aon_assign(net1.t0_min, od_p1)
-    r_p1_s2_g15  = net0.solve_ue(od_p1 * 1.15, max_iter=250, tol=1e-4)
-    r_p1_s1_g15  = net1.solve_ue(od_p1 * 1.15, max_iter=250, tol=1e-4)
-    r_p1_s2b_g15 = net2b.solve_ue(od_p1 * 1.15, max_iter=250, tol=1e-4)
+    r_p1_s2_g15  = net0.solve_ue(od_p1 * 1.15, max_iter=500, tol=1e-4)
+    r_p1_s1_g15  = net1.solve_ue(od_p1 * 1.15, max_iter=500, tol=1e-4)
+    r_p1_s2b_g15 = net2b.solve_ue(od_p1 * 1.15, max_iter=500, tol=1e-4)
 
-    r_p2_s0      = net0.solve_ue(od_p2, max_iter=250, tol=1e-4)
-    r_p2_s1      = net1.solve_ue(od_p2, max_iter=250, tol=1e-4)
-    r_p2_s2_g15  = net0.solve_ue(od_p2 * 1.15, max_iter=250, tol=1e-4)
-    r_p2_s2b_g15 = net2b.solve_ue(od_p2 * 1.15, max_iter=250, tol=1e-4)
+    r_p2_s0      = net0.solve_ue(od_p2, max_iter=500, tol=1e-4)
+    r_p2_s1      = net1.solve_ue(od_p2, max_iter=500, tol=1e-4)
+    r_p2_s2_g15  = net0.solve_ue(od_p2 * 1.15, max_iter=500, tol=1e-4)
+    r_p2_s2b_g15 = net2b.solve_ue(od_p2 * 1.15, max_iter=500, tol=1e-4)
 
     st_eval_df = evaluate_stations(net0, r_p1_s0["x"], targets_aadt)
     st_eval_df.to_csv(os.path.join(OUT_DIR, "table1_calibration_validation.csv"), index=False)
@@ -1041,7 +1049,7 @@ def main():
 
     freight_res = run_freight_subscenario(net0, r_p1_s0, net1, r_p1_s1, bs)
 
-    print("Running 7-Factor Sensitivity Analysis (CFW)...")
+    print("Running 7-Factor Sensitivity Analysis (BFW)...", flush=True)
     sens_rows = []
     def record_sens(name, r0_s, r1_s, n0_s, n1_s, od_s, alpha=0.15, beta=4.0, T_hr=1.0):
         m0 = extract_corridor_metrics(n0_s, r0_s["x"], r0_s["t"], n0_s.link_time_pure_bpr(r0_s["x"], alpha, beta), n0_s.queue_delay_only(r0_s["x"], T_hr), od_s, r0_s["od_time"])
@@ -1058,33 +1066,33 @@ def main():
             "Z1_Z2_Delta_Min": round(z12_dt, 2),
         })
 
-    record_sens("0. Baseline (v5 Main)", r_p1_s0, r_p1_s1, net0, net1, od_p1)
+    record_sens("0. Baseline (v5.2 Main)", r_p1_s0, r_p1_s1, net0, net1, od_p1)
     od_aawdt, _ = calibrate_od_odme(net0, q_prior * 1.06, targets_aawdt, outer_iters=10)
-    record_sens("1. AAWDT*K Weekday Basis", net0.solve_ue(od_aawdt, max_iter=180, tol=2e-4), net1.solve_ue(od_aawdt, max_iter=180, tol=2e-4), net0, net1, od_aawdt)
+    record_sens("1. AAWDT×K Weekday Basis", net0.solve_ue(od_aawdt, max_iter=250, tol=2e-4), net1.solve_ue(od_aawdt, max_iter=250, tol=2e-4), net0, net1, od_aawdt)
 
     n0_r = RoadNetwork(nd, ed, kb_mode="open", use_tunnel_reduction=True)
     n1_r = RoadNetwork(nd, ed, kb_mode="closed", use_tunnel_reduction=True)
-    record_sens("2a. Tunnel Cap Reduced (7400/3500)", n0_r.solve_ue(od_p1, max_iter=180, tol=2e-4), n1_r.solve_ue(od_p1, max_iter=180, tol=2e-4), n0_r, n1_r, od_p1)
+    record_sens("2a. Tunnel Cap (7400/3500)", n0_r.solve_ue(od_p1, max_iter=250, tol=2e-4), n1_r.solve_ue(od_p1, max_iter=250, tol=2e-4), n0_r, n1_r, od_p1)
 
     n0_s = RoadNetwork(nd, ed, kb_mode="open", city_primary_cap=850.0)
     n1_s = RoadNetwork(nd, ed, kb_mode="closed", city_primary_cap=850.0)
-    record_sens("2b. City Primary Signal Cap 850", n0_s.solve_ue(od_p1, max_iter=180, tol=2e-4), n1_s.solve_ue(od_p1, max_iter=180, tol=2e-4), n0_s, n1_s, od_p1)
+    record_sens("2b. City Primary Cap 850", n0_s.solve_ue(od_p1, max_iter=250, tol=2e-4), n1_s.solve_ue(od_p1, max_iter=250, tol=2e-4), n0_s, n1_s, od_p1)
 
-    record_sens("3a. Queue Duration T=0.5 hr", net0.solve_ue(od_p1, T_hr=0.5, max_iter=180, tol=2e-4), net1.solve_ue(od_p1, T_hr=0.5, max_iter=180, tol=2e-4), net0, net1, od_p1, T_hr=0.5)
-    record_sens("3b. Stiffer BPR (a=0.25, b=5)", net0.solve_ue(od_p1, alpha=0.25, beta=5.0, max_iter=180, tol=2e-4), net1.solve_ue(od_p1, alpha=0.25, beta=5.0, max_iter=180, tol=2e-4), net0, net1, od_p1, alpha=0.25, beta=5.0)
+    record_sens("3a. Queue Window T=0.5 h", net0.solve_ue(od_p1, T_hr=0.5, max_iter=250, tol=2e-4), net1.solve_ue(od_p1, T_hr=0.5, max_iter=250, tol=2e-4), net0, net1, od_p1, T_hr=0.5)
+    record_sens("3b. Stiffer BPR (α=0.25, β=5)", net0.solve_ue(od_p1, alpha=0.25, beta=5.0, max_iter=250, tol=2e-4), net1.solve_ue(od_p1, alpha=0.25, beta=5.0, max_iter=250, tol=2e-4), net0, net1, od_p1, alpha=0.25, beta=5.0)
 
-    for bg, lbl in [(0.035, "4a. Gravity Prior beta=0.035"), (0.080, "4b. Gravity Prior beta=0.080")]:
-        qp_b, _ = build_prior_od(net0, O, D, beta_grav=bg, target_total_trips=62000.0)
+    for bg, lbl in [(0.035, "4a. Gravity Prior β=0.035"), (0.080, "4b. Gravity Prior β=0.080")]:
+        qp_b, _ = build_prior_od(net0, O, D, beta_grav=bg, target_total_trips=90000.0)
         od_b, _ = calibrate_od_odme(net0, qp_b, targets_aadt, outer_iters=10)
-        record_sens(lbl, net0.solve_ue(od_b, max_iter=180, tol=2e-4), net1.solve_ue(od_b, max_iter=180, tol=2e-4), net0, net1, od_b)
+        record_sens(lbl, net0.solve_ue(od_b, max_iter=250, tol=2e-4), net1.solve_ue(od_b, max_iter=250, tol=2e-4), net0, net1, od_b)
 
-    for sc, lbl in [(0.85, "5a. South Ring Length -15%"), (1.15, "5b. South Ring Length +15%")]:
+    for sc, lbl in [(0.85, "5a. South Ring Length −15%"), (1.15, "5b. South Ring Length +15%")]:
         n0_l = RoadNetwork(nd, ed, kb_mode="open", south_scale=sc)
         n1_l = RoadNetwork(nd, ed, kb_mode="closed", south_scale=sc)
-        record_sens(lbl, n0_l.solve_ue(od_p1, max_iter=180, tol=2e-4), n1_l.solve_ue(od_p1, max_iter=180, tol=2e-4), n0_l, n1_l, od_p1)
+        record_sens(lbl, n0_l.solve_ue(od_p1, max_iter=250, tol=2e-4), n1_l.solve_ue(od_p1, max_iter=250, tol=2e-4), n0_l, n1_l, od_p1)
 
-    for el, lbl in [(0.95, "6a. Post-Collapse Demand -5%"), (0.90, "6b. Post-Collapse Demand -10%")]:
-        r1_el = net1.solve_ue(od_p1 * el, max_iter=180, tol=2e-4)
+    for el, lbl in [(0.95, "6a. Post-Collapse Demand −5%"), (0.90, "6b. Post-Collapse Demand −10%")]:
+        r1_el = net1.solve_ue(od_p1 * el, max_iter=250, tol=2e-4)
         m0 = scenarios["P1_s0_Baseline"]
         m1 = extract_corridor_metrics(net1, r1_el["x"], r1_el["t"], net1.link_time_pure_bpr(r1_el["x"]), net1.queue_delay_only(r1_el["x"]), od_p1 * el, r1_el["od_time"])
         dtstt = m1["_global"]["TSTT_veh_hr"] - m0["_global"]["TSTT_veh_hr"]
@@ -1099,7 +1107,7 @@ def main():
             "Z1_Z2_Delta_Min": round(z12_dt, 2),
         })
 
-    pd.DataFrame(sens_rows).to_csv(os.path.join(OUT_DIR, "table4_sensitivity_analysis.csv"), index=False)
+    pd.DataFrame(sens_rows).to_csv(os.path.join(OUT_DIR, "table4_sensitivity_analysis.csv"), index=False, encoding="utf-8")
 
     # Edge flow diff
     f0_map = {(int(net0.u_osm[e]), int(net0.v_osm[e])): (float(r_p1_s0["x"][e]), float(r_p1_s0["x"][e]/net0.cap[e]), float(r_p1_s0["t"][e])) for e in range(net0.M) if not net0.is_conn[e]}
@@ -1139,7 +1147,6 @@ def main():
         })
     pd.DataFrame(t2_rows).to_csv(os.path.join(OUT_DIR, "table2_scenarios_summary.csv"), index=False)
 
-    # Save Table 3 (Stakeholders & Safety summary CSV)
     t3_rows = [
         {"Group": "City Residents (Port Jobs Z3<->Z1)", "P1_Delta_Min": stake_p1_s1["City_Residents"]["Z3_Z1_delta_min"], "P1_Delta_Pct": stake_p1_s1["City_Residents"]["Z3_Z1_delta_pct"], "P2_Delta_Min": stake_p2_s1["City_Residents"]["Z3_Z1_delta_min"], "P2_Delta_Pct": stake_p2_s1["City_Residents"]["Z3_Z1_delta_pct"], "Key_Note": f"100m degraded surface bus exposure: {bus_p1_s1['stops_within_100m_degraded']} stops ({bus_p1_s1['ridership_within_100m_degraded']} riders); {bus_p1_s1['stops_within_100m_vc_gt085']} stops near V/C>0.85"},
         {"Group": "Port Shipping & Local Businesses", "P1_Delta_Min": stake_p1_s1["Port_Shipping_Local_Biz"]["delta_min"], "P1_Delta_Pct": stake_p1_s1["Port_Shipping_Local_Biz"]["delta_pct"], "P2_Delta_Min": stake_p2_s1["Port_Shipping_Local_Biz"]["delta_min"], "P2_Delta_Pct": stake_p2_s1["Port_Shipping_Local_Biz"]["delta_pct"], "Key_Note": f"Compliant HazMat I-695W detour: +{freight_res['summary_avg']['compliant_extra_mi']} mi (+{freight_res['summary_avg']['compliant_extra_min']} min)"},
@@ -1153,15 +1160,19 @@ def main():
     with open(os.path.join(OUT_DIR, "freight_paths_coords.json"), "w", encoding="utf-8") as f:
         json.dump(freight_coords, f)
 
+    val_main = st_eval_df[(st_eval_df["Group"] == "val") & (st_eval_df["Station_ID"] != "BC044")]
     master = {
+        "version": "v5.2",
         "runtime_sec": round(time.time() - t_start, 2),
-        "algorithm": "Conjugate Frank-Wolfe (CFW) + Embedded Akcelik Queue Delay + Bi-level Entropy-Regularized WLS ODME (L-BFGS-B)",
+        "algorithm": "Bi-Conjugate Frank-Wolfe (BFW) + Embedded Akcelik Queue Delay + 13-Zone Bi-level Entropy-Regularized WLS ODME (L-BFGS-B)",
         "network_stats": {
+            "zones": len(ZONES),
             "N_open": net0.N, "M_open": net0.M, "N_closed": net1.N, "M_closed": net1.M,
             "total_trips_P1": round(float(od_p1.sum()), 1),
             "cal_mape_pct": round(float(st_eval_df[st_eval_df["Group"] == "cal"]["Err_Bi_Pct"].abs().mean()), 2),
             "cal_harbor4_mape_pct": round(float(st_eval_df[st_eval_df["Station_ID"].isin(["T0006","T0007","T0004","B240006"])]["Err_Bi_Pct"].abs().mean()), 2),
             "val_mape_pct": round(float(st_eval_df[st_eval_df["Group"] == "val"]["Err_Bi_Pct"].abs().mean()), 2),
+            "val_mainline4_mape_pct": round(float(val_main["Err_Bi_Pct"].abs().mean()), 2),
         },
         "scenarios": scenarios,
         "aon_flow_vc_only": aon_summary,
@@ -1177,7 +1188,8 @@ def main():
     with open(os.path.join(OUT_DIR, "q1_master_results.json"), "w", encoding="utf-8") as f:
         json.dump(master, f, indent=2, ensure_ascii=False)
 
-    print(f"\nDONE in {master['runtime_sec']} s! Bus 100m degraded exposure (P1): {bus_p1_s1['stops_within_100m_degraded']} stops / {bus_p1_s1['ridership_within_100m_degraded']} riders; near V/C>0.85: {bus_p1_s1['stops_within_100m_vc_gt085']} stops / {bus_p1_s1['ridership_within_100m_vc_gt085']} riders.")
+    print(f"\nDONE v5.2 in {master['runtime_sec']} s! Cal MAPE={master['network_stats']['cal_mape_pct']}%, Harbor4={master['network_stats']['cal_harbor4_mape_pct']}%, Val(5)={master['network_stats']['val_mape_pct']}%, Val(4 mainline)={master['network_stats']['val_mainline4_mape_pct']}%.", flush=True)
+    print(f"Bus 100m degraded (P1): {bus_p1_s1['stops_within_100m_degraded']} stops / {bus_p1_s1['ridership_within_100m_degraded']} riders; near V/C>0.85: {bus_p1_s1['stops_within_100m_vc_gt085']} stops / {bus_p1_s1['ridership_within_100m_vc_gt085']} riders.", flush=True)
 
 
 if __name__ == "__main__":

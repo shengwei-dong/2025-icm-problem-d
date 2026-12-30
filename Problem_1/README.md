@@ -1,12 +1,12 @@
-# Problem 1 — Baltimore Transportation Network Impact Analysis (Key Bridge Collapse & Rebuild, v5.1)
+# Problem 1 — Key Bridge Collapse & Rebuild Analysis (v5.2 Final)
 
 ## Directory Structure
 
 ```text
 Problem_1/
 ├── code/
-│   ├── q1_model_solve.py          # v5.1 CFW-UE + Embedded Akçelik + Bi-level ODME + Freight + Sensitivity
-│   └── q1_visualize.py            # Publication-grade figure generator (.svg, .pdf, .png)
+│   ├── q1_model_solve.py          # v5.2 13-zone BFW-UE + Embedded Akçelik + ODME + Freight + Sensitivity
+│   └── q1_visualize.py            # O-Award unified vector figure generator (.svg, .pdf, .png)
 ├── figures/                       # Lossless vector (.svg, .pdf) + 300-DPI preview (.png)
 │   ├── fig1_network_and_delta_flow.{svg,pdf,png}
 │   ├── fig2_freight_detour_comparison.{svg,pdf,png}
@@ -14,9 +14,9 @@ Problem_1/
 │   ├── fig4_stakeholder_and_safety.{svg,pdf,png}
 │   └── fig5_sensitivity_tornado.{svg,pdf,png}
 ├── results/
+│   ├── tables_index.md            # Short official table titles & file index
 │   ├── q1_master_results.json     # Full structured metrics across all scenarios & sensitivity runs
-│   ├── od_matrix_P1_calibrated.csv
-│   ├── od_matrix_P2_reverse.csv
+│   ├── od_matrix_P1_calibrated.csv / od_matrix_P2_reverse.csv  # 13×13 OD matrices
 │   ├── table1_calibration_validation.csv
 │   ├── table2_scenarios_summary.csv
 │   ├── table3_stakeholders_summary.csv
@@ -26,41 +26,54 @@ Problem_1/
 └── README.md
 ```
 
-## Algorithms Implemented
+## Algorithms & Model Upgrades (v5.2)
 
-1. **Multi-Source Shortest Path**: SciPy Cython CSR **Dijkstra** (`scipy.sparse.csgraph.dijkstra`) over the reconstructed `motorway..tertiary` drive graph ($N = 14{,}576$ nodes, $M = 27{,}512$ directed edges; including 10 city-county highway stitches, 14 `E_KB,north` control edges, 1.60 km Key Bridge gap, `v_HP`/`v_I97` south ring closure, MD 173 industrial link, and split pure-origin/pure-destination zone centroids).
-2. **Traffic Assignment (Wardrop User Equilibrium)**: **Conjugate Frank-Wolfe (CFW, Mitradjieva & Lindberg 2013)** minimizing the strictly convex Beckmann objective with:
-   - Standard **BPR** congestion function ($\alpha = 0.15, \beta = 4.0$) on all links;
-   - **Embedded Akçelik coordinate-transformation queue delay** ($T = 1.0\text{ h}, k_q = 0.5$) inside Beckmann UE on the 10 harbor bottleneck edges (`E_bottle`);
-   - Exact analytical diagonal Hessian $H_e = \mathrm{d}t_e/\mathrm{d}x_e$ for conjugate search directions, **8-point Gauss-Legendre quadrature** for the Akçelik integral, and **24-step Golden-Section line search**.
-   - Achieves relative duality gap `0.00106–0.00181` (P1) and `0.00184–0.00257` (P2).
-3. **OD Matrix Estimation (ODME)**: **Bi-level Entropy-Regularized Weighted Least Squares** starting from an empirical Gravity prior ($O_i, D_j$ built from arterial capacity and bus ridership) and alternating CFW-UE link-OD proportion extraction with bounded **L-BFGS-B** optimization against 12 calibration stations (8 MDOT Counted `C` stations weighted $2\times$ + 4 Harbor `F` stations weighted $1\times$, dictionary-consistent `AADT × K` basis) plus 5 spatially held-out validation stations.
-4. **Spatial, Safety & Freight Analytics**:
-   - **All-or-Nothing (AON)** unguided baseline contrast (flow and $V/C$ only);
-   - **Constrained Dijkstra** for Option A dual-mode restricted HazMat/oversized freight routing (Compliant I-695 West Beltway vs. Unregulated tunnel-banned surface cut-through);
-   - **Vectorized exact point-to-segment distance ($\le 100\text{ m}$ buffer)** on city surface arterials (`primary`/`secondary`/`tertiary`/`trunk`, excluding motorways and 22 $>200\text{ m}$ outlier stops) for bus spatial exposure;
-   - **Demand-weighted OD network efficiency** $E_{\text{OD}}$ and **Level-I trauma center emergency access** (Johns Hopkins Hospital & UMMC Shock Trauma).
+1. **Complete 13-Zone Regional Cordon** (`N = 14,582` nodes, `M = 27,518` directed edges open):
+   - **7 internal zones** (`Z1, Z3–Z8`) + **6 radial interstate gateways** (`Z2` I-97 South, `Z9` I-95/I-695 NE, `Z10` I-95/I-895 SW, `Z11` I-83 North, `Z12` I-795 NW, `Z13` I-70 West), all using verified directional split origin/destination centroids.
+   - Retains the 10 city–county boundary stitches, 14 `E_KB,north` closed control edges, 1.60 km Key Bridge gap, `v_HP`/`v_I97` south ring closure, and capped MD 173 link.
+2. **Bi-Conjugate Frank-Wolfe (BFW, Mitradjieva & Lindberg 2013)**:
+   - Solves the exact 2×2 `H`-conjugate system over `(y_k, s_{k-1}, s_{k-2}^shift)` using analytical diagonal Hessian `dt_e/dx_e`, 8-point Gauss–Legendre quadrature for the embedded **Akçelik** bottleneck queue integral, and 24-step golden-section line search.
+   - All 10 core scenarios converge to **`rel_gap = 0.000083–0.000100` in 82–167 iterations**.
+3. **Bi-Level Entropy-Regularized WLS ODME**:
+   - Empirical Gravity prior (`O_i, D_j` from arterial capacity & bus ridership) refined via alternating BFW-UE link-OD proportion extraction and bounded **L-BFGS-B** against 12 calibration stations (8 Counted `C` weighted 2× + 4 Harbor `F` weighted 1×, `AADT × K` basis) plus 5 held-out validation stations.
+4. **Safety, Bus Exposure & Freight Sub-Scenario**:
+   - **Constrained Dijkstra** for Option A restricted HazMat/oversized routing (compliant I-695 West Beltway vs. unregulated tunnel-banned surface cut-through).
+   - **Vectorized point-to-segment distance (`≤ 100 m` buffer)** against city surface arterials (excluding motorways and 22 `> 200 m` outlier stops).
+   - **Level-I trauma emergency access** (Johns Hopkins Hospital & UMMC Shock Trauma) and **AON** unguided contrast.
 
-## Key Verified Results (v5.1)
+## Key Verified Results (v5.2)
 
-| Metric | Result | Notes |
+| Metric | v5.2 Result | v5.1 Comparison / Notes |
 |---|---|---|
-| Harbor 4 Calibration MAPE | **1.79%** | `T0006` +0.69%, `T0007` −3.18%, `T0004` +1.90%, `B240006` −1.39% |
-| Core Corridor Fit (10 cal + 2 I-95 val) | **Within ±3.75%** | `B240123` +0.50%, `B240124` +3.75% out-of-sample |
-| Tunnel Flow Surge (`P1 s=1 vs s=0`) | **Fort McHenry +18.2%, Harbor Tunnel +22.4%** | Max $V/C$: `0.911` / `0.982` (P2: `1.070`, queue `+2.22 min`) |
-| Cross-Harbor Detour (`Z1 ↔ Z2`) | **+32.43 min** | Robust across all 11 sensitivity runs: **+30.69 to +36.37 min** |
-| Official 4-Lane Rebuild vs. 6-Lane (`+15%` growth) | **−2,571 veh-hr/h saved by 4L; ~0 gain from 6L** | Key Bridge $V/C = 0.700$ under 4L; bottlenecks shift to tunnels & I-695 |
-| 4.5-Year Construction Cumulative Time Cost | **\$267.0M** (\$59.3M/yr) | Based on `1,068` equivalent peak hrs/yr and \$30/veh-hr |
-| City Residents Port-Job Commute (`Z3 ↔ Z1`) | **+110.7% (+14.74 min)** | Hardest-hit stakeholder group |
-| City Core Congested Arterial Length ($V/C > 0.85$) | **102.9 → 133.4 km (+30.5 km)** | Surface bus stops $\le 100\text{ m}$ of degraded links: **48 stops (5,730 riders)** in P1 |
-| Emergency Trauma Access (`Z1 → UMMC / Nearest`) | **+4.64 min to UMMC (+2.22 min nearest)** | Shifts Z1 nearest trauma center from UMMC to JHH |
-| Option A Compliant HazMat Detour (`I-695 W`) | **+57.75 km (+35.89 mi) / +43.02 min** | Matches 30–35 mi reports; **0 km city surface / 0 bus stops** vs. **46 stops / 15,718 riders** if unregulated (`Z1→Z2`) |
+| Harbor 4 Calibration MAPE | **1.56%** | Improved from 1.79% (`T0006` +0.67%, `T0007` +0.65%, `T0004` −3.17%, `B240006` −1.77%) |
+| All 12 Calibration MAPE | **1.08%** | Improved ~9× from 9.32% (all 12 within ±3.17%) |
+| Held-Out Validation MAPE (5 / 4 mainline) | **18.27% / 8.21%** | `B1103`: −59.5% → **−4.16%**; `P0032`: −35.9% → **+16.57%**; `B240124`: **+3.20%**; `B240123`: **−8.92%** |
+| Core Scenario Convergence (`rel_gap`) | **0.000083–0.000100** | 12–30× tighter than v5.1; zero 4L/6L numerical flip |
+| Tunnel Flow Surge (`P1 s=1 vs s=0`) | **FMT +11.45%, HT +21.45%** | FMT lands squarely in reported +11% to +15% band; max `V/C`: `0.774` / `0.930` (`+15%` no-rebuild HT: `1.019`) |
+| Cross-Harbor Detour (`Z1 ↔ Z2`) | **+31.81 min** | All 11 sensitivity cases: **+30.14 to +35.73 min** |
+| 4-Lane vs. 6-Lane Rebuild (`+15%` growth) | **−2,262 veh-hr/h (4L); −3.1 veh-hr/h extra (6L)** | Strictly monotone; 6L adds only `−0.007%` (P2: `−4.8 veh-hr/h`, `−0.011%`) |
+| 4.5-Year Construction Time Cost | **\$210.8M** (\$46.8M/yr) | Based on `1,068` eq. peak hrs/yr and \$30/veh-hr |
+| City Residents Port Jobs (`Z3 ↔ Z1`) | **+104.0% (+13.87 min)** | Hardest-hit stakeholder group |
+| City Core Congested Arterials (`V/C > 0.85`) | **104.8 → 119.7 km (+14.8 km)** | Bus stops `≤ 100 m` of degraded links: **93 stops (21,065 daily riders)** |
+| Option A Compliant HazMat Detour (`I-695 W`) | **+57.75 km (+35.89 mi) / +45.80 min** | Matches 30–35 mi reports; **0 bus stops** vs. **44 stops / 9.42 km city surface** if unregulated (`Z1→Z2`) |
 
 ## Known Limitations (Transparent Audit)
 
-- **Outer Cordon Scope**: The 10-zone cordon targets N–S harbor-competing gateways (`Z9/Z10/Z2`) without separate external gateways for I-83 North, I-795 NW, or I-70 West; accordingly, NW/N beltway and I-83 stations (`P0078`, `P0076`, `P0032`, `B1103`) are underpredicted by 36%–62%.
-- **`BC044` Local Ramp Effect**: `BC044` (I-895 S Frankfurst Ave) is overpredicted (+58.6%) because local ramps between Frankfurst Ave and the tunnel portal are aggregated onto Z3/Z10 connectors.
-- **Macro Static Queue Lower Bound**: Single-hour macroscopic UE with embedded Akçelik produces conservative point-queue delays (+0.27 min in P1, +2.22 min in P2) compared to real-world 15–25 min toll-plaza shockwaves, and should be interpreted as a lower-bound equilibrium estimate.
+- **`BC044` Local Ramp Effect**: `BC044` (I-895 S Frankfurst Ave) remains overpredicted (+58.5%) due to local industrial ramps between Frankfurst Ave and the Harbor Tunnel portal aggregated onto `Z3`/`Z10` connectors.
+- **Static Macro Queue Lower Bound**: Single-hour macroscopic UE yields conservative point-queue delays (+0.10 min at `V/C = 0.930`, +0.84 min at `V/C = 1.019`) relative to multi-hour toll-plaza shockwaves (15–25 min reports), serving as a rigorous equilibrium lower bound.
+- **Estimated OD & Exposure-Only Transit**: OD flows are inferred from link counts (validated out-of-sample on `B1103`, `P0032`, `B240123`, `B240124`); transit impact reports spatial exposure rather than simulated headway delay.
+
+## Tables & Figures Gallery
+
+See [`results/tables_index.md`](results/tables_index.md) for concise official table titles.
+
+| Figure | Preview | Vector Files |
+|---|---|---|
+| **Fig. 1** — Baltimore 13-Zone Network and Collapse Flow Shift | ![](figures/fig1_network_and_delta_flow.png) | [SVG](figures/fig1_network_and_delta_flow.svg) · [PDF](figures/fig1_network_and_delta_flow.pdf) |
+| **Fig. 2** — Cross-Harbor Freight Detours and Exposure | ![](figures/fig2_freight_detour_comparison.png) | [SVG](figures/fig2_freight_detour_comparison.svg) · [PDF](figures/fig2_freight_detour_comparison.pdf) |
+| **Fig. 3** — Corridor Saturation and Rebuild Benefit | ![](figures/fig3_scenario_vc_and_delay.png) | [SVG](figures/fig3_scenario_vc_and_delay.svg) · [PDF](figures/fig3_scenario_vc_and_delay.pdf) |
+| **Fig. 4** — Stakeholder Burden and Safety Impact | ![](figures/fig4_stakeholder_and_safety.png) | [SVG](figures/fig4_stakeholder_and_safety.svg) · [PDF](figures/fig4_stakeholder_and_safety.pdf) |
+| **Fig. 5** — Model Validation and Sensitivity Analysis | ![](figures/fig5_sensitivity_tornado.png) | [SVG](figures/fig5_sensitivity_tornado.svg) · [PDF](figures/fig5_sensitivity_tornado.pdf) |
 
 ## Reproducing Results & Vector Figures
 
@@ -68,13 +81,3 @@ Problem_1/
 python Problem_1/code/q1_model_solve.py
 python Problem_1/code/q1_visualize.py
 ```
-
-## Figures Preview
-
-| Figure | Preview | Vector Files |
-|---|---|---|
-| Fig 1 — Network & Flow Redistribution | ![](figures/fig1_network_and_delta_flow.png) | [SVG](figures/fig1_network_and_delta_flow.svg) · [PDF](figures/fig1_network_and_delta_flow.pdf) |
-| Fig 2 — Option A Freight Detour vs. Safety | ![](figures/fig2_freight_detour_comparison.png) | [SVG](figures/fig2_freight_detour_comparison.svg) · [PDF](figures/fig2_freight_detour_comparison.pdf) |
-| Fig 3 — Corridor Saturation & 4L vs. 6L Rebuild | ![](figures/fig3_scenario_vc_and_delay.png) | [SVG](figures/fig3_scenario_vc_and_delay.svg) · [PDF](figures/fig3_scenario_vc_and_delay.pdf) |
-| Fig 4 — Stakeholder Burden & Safety Metrics | ![](figures/fig4_stakeholder_and_safety.png) | [SVG](figures/fig4_stakeholder_and_safety.svg) · [PDF](figures/fig4_stakeholder_and_safety.pdf) |
-| Fig 5 — Calibration Fit & 7-Factor Sensitivity | ![](figures/fig5_sensitivity_tornado.png) | [SVG](figures/fig5_sensitivity_tornado.svg) · [PDF](figures/fig5_sensitivity_tornado.pdf) |
