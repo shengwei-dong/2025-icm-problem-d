@@ -18,6 +18,11 @@ Workspace and modeling deliverables for **2025 ICM Problem D**, organized cleanl
 │   │   └── standard/                    # Standard unified-style Figs. 1–5 (.svg, .pdf, .png)
 │   ├── results/                         # Tables 1–4, 13×13 OD matrices, master JSON & tables_index.md
 │   └── README.md                        # Q1 algorithms, key metrics, audit notes & figure gallery
+├── Problem_2/                           # Question 2: Project I South Balt. Bus Priority & 500 m Walk (v2.1)
+│   ├── code/                            # Coupled solver (q2_model_solve.py) & O-Prize visualizer (q2_visualize_oprize.py)
+│   ├── figures/                         # Unified O-Prize Figs. 1–4 (.svg, .pdf, .png)
+│   ├── results/                         # Tables 1–4, 58-route audit, B1 edge list, Lorenz CSV & master JSON
+│   └── README.md                        # Q2 formulas, algorithms, verified results & honest audit
 ├── verify_v3_claims.py                  # Topology & corridor verification scripts
 ├── verify_v3_network.py
 ├── verify_v3_final.py
@@ -36,5 +41,10 @@ Workspace and modeling deliverables for **2025 ICM Problem D**, organized cleanl
    python Problem_1/code/q1_visualize_oprize.py
    python Problem_1/code/q1_visualize.py
    ```
+3. **Problem 2 — Solve & Generate Vector Figures** (reuses Q1 `RoadNetwork`/`BFW` + `cleaned_data/` → writes `Problem_2/results/` & `Problem_2/figures/`):
+   ```bash
+   python Problem_2/code/q2_model_solve.py
+   python Problem_2/code/q2_visualize_oprize.py
+   ```
 
-See [`Problem_1/README.md`](Problem_1/README.md) for detailed Problem 1 v5.2 methodology, algorithms, results, and audit findings.
+See [`Problem_1/README.md`](Problem_1/README.md) and [`Problem_2/README.md`](Problem_2/README.md) for detailed methodology, algorithms, results, and audit findings.

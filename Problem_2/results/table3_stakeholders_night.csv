@@ -1,0 +1,7 @@
+Group,S0_Min,S3_dq0_Min,Delta_S3_Min,Delta_S3_Pct,S4_Min,Key_Metric
+South Baltimore Transit Riders (126 stops),57.3,54.24,-3.06,-5.34,53.05,Shelter rider cov 28.6% -> 93.0%; Cap30 5.78% -> 8.86%
+Pedestrians & Unsheltered Stop Users (W1),12.17,11.27,-0.9,-7.4,10.32,73 shelters + 40.84 cl-km arterial sidewalks (500 m net)
+Hospital & Port Essential Workers (SB->Hosp),45.51,43.08,-2.43,-5.34,41.65,JHH 51.84->48.81m; UMMC 39.17->37.36m
+"Port Commuters (SB->East Port, S4 B2 focus)",69.09,66.02,-3.07,-4.44,52.53,S4 B2 Express removes transfer: 69.09->52.53m
+Auto Commuters & Freight (Road TSTT/Bridge),36795.4,36813.3,17.9,0.05,36813.3,veh-hr units! HAN V/C 0.74->0.651 (dq=0) / 0.653 (FP)
+Night Stadium Attendees (Hypothetical Stress Test),48.24,44.0,-4.24,-8.79,43.98,"M&T Bank (1074589146) -> Brooklyn; H_CL=30, H_LL=45, th_u=0.80"

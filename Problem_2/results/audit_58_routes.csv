@@ -1,0 +1,59 @@
+Route_Code,Route_Type,Matched_Stops,Dir0_Stops,Dir1_Stops,Hops,Discontinuities,Detours_gt3x,Detour_Pct,Reconstructed_km
+103,MTA Local Bus - Express BusLink,61,33,32,61,0,1,1.64,27.6
+104,MTA Local Bus - Express BusLink,28,14,15,24,2,0,0.0,12.79
+105,MTA Local Bus - Express BusLink,62,34,40,70,0,0,0.0,37.91
+115,MTA Local Bus - Express BusLink,39,26,29,51,0,0,0.0,29.71
+120,MTA Local Bus - Express BusLink,38,21,22,41,0,1,2.44,14.51
+150,MTA Local Bus - Express BusLink,30,18,13,28,1,0,0.0,19.1
+154,MTA Local Bus - Express BusLink,65,36,36,65,2,0,0.0,36.83
+160,MTA Local Bus - Express BusLink,16,10,10,16,2,3,18.75,7.1
+163,MTA Local Bus - Express BusLink,19,10,11,15,2,4,26.67,20.03
+21,MTA Local Bus - LocalLink,111,58,57,106,0,0,0.0,51.35
+22,MTA Local Bus - LocalLink,145,78,70,137,0,1,0.73,75.49
+26,MTA Local Bus - LocalLink,104,48,60,95,0,1,1.05,48.62
+28,MTA Local Bus - LocalLink,91,49,44,90,1,2,2.22,71.79
+29,MTA Local Bus - LocalLink,113,62,56,107,3,3,2.8,96.85
+30,MTA Local Bus - LocalLink,115,59,61,110,3,2,1.82,58.63
+31,MTA Local Bus - LocalLink,43,19,24,36,2,0,0.0,16.52
+33,MTA Local Bus - LocalLink,54,28,28,49,5,0,0.0,42.61
+34,MTA Local Bus - LocalLink,95,40,55,86,0,4,4.65,79.26
+36,MTA Local Bus - LocalLink,23,12,12,20,2,0,0.0,11.59
+51,MTA Local Bus - LocalLink,69,33,38,67,0,1,1.49,23.74
+52,MTA Local Bus - LocalLink,57,33,30,57,0,2,3.51,17.18
+53,MTA Local Bus - LocalLink,95,67,29,85,0,1,1.18,36.21
+54,MTA Local Bus - LocalLink,112,58,61,114,0,0,0.0,53.27
+56,MTA Local Bus - LocalLink,64,33,32,62,0,4,6.45,25.36
+57,MTA Local Bus - LocalLink,33,18,15,29,0,1,3.45,14.12
+59,MTA Local Bus - LocalLink,53,27,26,48,1,0,0.0,48.74
+63,MTA Local Bus - LocalLink,83,48,37,82,1,2,2.44,50.09
+65,MTA Local Bus - LocalLink,64,36,32,62,0,4,6.45,31.99
+67,MTA Local Bus - LocalLink,72,32,46,62,1,1,1.61,25.98
+69,MTA Local Bus - LocalLink,34,17,21,31,0,0,0.0,30.98
+70,MTA Local Bus - LocalLink,42,24,22,38,0,3,7.89,37.87
+71,MTA Local Bus - LocalLink,79,40,42,75,0,9,12.0,74.7
+73,MTA Local Bus - LocalLink,59,25,34,54,0,0,0.0,20.69
+75,MTA Local Bus - LocalLink,20,11,13,19,0,0,0.0,14.1
+76,MTA Local Bus - LocalLink,64,38,39,72,2,7,9.72,49.07
+77,MTA Local Bus - LocalLink,44,24,21,43,0,0,0.0,14.41
+78,MTA Local Bus - LocalLink,73,42,33,68,0,0,0.0,20.37
+79,MTA Local Bus - LocalLink,75,41,35,71,0,2,2.82,36.89
+80,MTA Local Bus - LocalLink,113,55,61,113,0,0,0.0,31.02
+82,MTA Local Bus - LocalLink,82,52,33,79,0,2,2.53,44.99
+83,MTA Local Bus - LocalLink,56,28,29,55,0,0,0.0,15.61
+85,MTA Local Bus - LocalLink,85,46,39,80,0,0,0.0,22.59
+89,MTA Local Bus - LocalLink,20,11,11,19,0,0,0.0,6.73
+91,MTA Local Bus - LocalLink,34,17,19,33,0,4,12.12,16.21
+94,MTA Local Bus - LocalLink,141,68,74,134,0,1,0.75,54.63
+95,MTA Local Bus - LocalLink,79,42,38,72,0,1,1.39,22.24
+BL,MTA Local Bus - CityLink,114,51,66,103,5,1,0.97,41.02
+BR,MTA Local Bus - CityLink,105,52,55,103,0,1,0.97,31.8
+GD,MTA Local Bus - CityLink,120,62,63,117,0,1,0.85,66.58
+GR,MTA Local Bus - CityLink,89,46,46,88,0,2,2.27,25.43
+LM,MTA Local Bus - CityLink,102,59,50,106,0,1,0.94,39.21
+NV,MTA Local Bus - CityLink,114,60,56,109,1,1,0.92,42.86
+OR,MTA Local Bus - CityLink,89,44,47,82,1,0,0.0,30.61
+PK,MTA Local Bus - CityLink,104,55,60,109,0,0,0.0,54.2
+PR,MTA Local Bus - CityLink,109,55,63,111,0,1,0.9,53.96
+RD,MTA Local Bus - CityLink,85,40,57,94,0,5,5.32,38.04
+SV,MTA Local Bus - CityLink,134,65,77,133,0,1,0.75,63.36
+YW,MTA Local Bus - CityLink,94,43,52,91,1,2,2.2,44.66

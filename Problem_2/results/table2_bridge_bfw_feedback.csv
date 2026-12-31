@@ -1,0 +1,5 @@
+Bridge_Policy,Regime,Cost_M,HAN_VC_Max,HAN_VC_NB,HAN_VC_SB,HAN_QDelay_Min,Appr_VC,Appr_QDelay_Min,SB_Cong_km,dTSTT_vh,SB_CBD_Min,PT_PaxMin_Saved,Car_PaxMin_Added,Net_PaxMin_Saved,CE_per_M,Shift_Pax_Hr,FP_Iters,FP_Res_Min,Pass_Gate_105
+B1-b1: Preserve 2200 + South Approach QJ,dq0 (Fixed Car OD),49.35,0.651,0.651,0.568,0.025,0.651,0.025,10.62,17.9,33.09,4721.4,1233.0,3488.4,70.7,0.0,0,0.0,True
+B1-b1: Preserve 2200 + South Approach QJ,Fixed-Point Logit,49.35,0.653,0.653,0.558,0.026,0.653,0.026,10.62,-8.1,33.09,4935.8,788.9,4147.0,84.0,146.2,6,0.01602,True
+B1-b2: Hard Bridge Lane Drop (1320),dq0 (Fixed Car OD),49.89,0.932,0.913,0.932,0.276,0.365,0.0,11.31,18.3,33.15,4681.9,1262.2,3419.7,68.5,0.0,0,0.0,True
+B1-b2: Hard Bridge Lane Drop (1320),Fixed-Point Logit,49.89,0.923,0.914,0.923,0.247,0.366,0.0,11.31,-7.9,33.14,4877.0,867.9,4009.1,80.4,147.4,6,0.01766,True

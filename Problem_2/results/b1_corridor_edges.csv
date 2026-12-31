@@ -1,0 +1,170 @@
+u,v,segment,name_clean,highway_clean,length_m,lanes_dir,lanes_imputed,q1_cap,treatment_b1b1,treatment_b1b2
+49388560,49541707,B1-a_south,South Hanover Street,secondary,63.85212821826582,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49388565,9932752703,B1-a_south,South Hanover Street,secondary,52.53998755,1.0,False,900.0,TSP_only,TSP_only
+49393165,49437729,B1-a_south,West Patapsco Avenue,primary,1800.9590700093333,3.5,False,3850.0,DedLane_TSP,DedLane_TSP
+49399020,49533578,B1-a_south,Potee Street,primary,134.63030618618828,4.0,False,4400.0,DedLane_TSP,DedLane_TSP
+49421007,49467420,B1-a_south,South Hanover Street,primary,398.4722666371228,4.0,False,4400.0,DedLane_TSP,DedLane_TSP
+49428819,49505782,B1-a_south,East Patapsco Avenue,secondary,53.52801407514699,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49428819,49548195,B1-a_south,East Patapsco Avenue,secondary,23.04007642059786,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49435518,908885978,B1-a_south,East Patapsco Avenue,secondary,64.20111505000568,2.25,False,2025.0,DedLane_TSP,DedLane_TSP
+49435518,11337250637,B1-a_south,East Patapsco Avenue,secondary,59.957896101763595,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49437729,908885978,B1-a_south,East Patapsco Avenue,primary,11.217996136181272,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+49437729,4243450558,B1-a_south,West Patapsco Avenue,primary,1735.2673336263472,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+49438222,49399020,B1-a_south,Potee Street,primary,249.4175475809897,3.5,False,3850.0,DedLane_TSP,DedLane_TSP
+49438892,49464548,B1-a_south,South Hanover Street,primary,13.84945144403541,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49438892,1921377315,B1-a_south,South Hanover Street,primary,41.26801213388343,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49449239,632728837,B1-a_south,Potee Street,primary,88.62831413125664,2.0,False,2200.0,DedLane_TSP,DedLane_TSP
+49450379,49474051,B1-a_south,South Hanover Street,primary,75.67159344933556,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49450379,49541621,B1-a_south,South Hanover Street,primary,126.71096947493392,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49457040,49462937,B1-a_south,East Patapsco Avenue,secondary,74.73733245141591,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49457040,49515228,B1-a_south,East Patapsco Avenue,secondary,74.54484991412801,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49462937,49457040,B1-a_south,East Patapsco Avenue,secondary,74.73733245141591,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49462937,49485629,B1-a_south,East Patapsco Avenue,secondary,143.30982752244748,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49464548,49438892,B1-a_south,South Hanover Street,primary,13.84945144403541,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49464548,1921377341,B1-a_south,South Hanover Street,primary,40.571334616203536,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49467420,49399033,B1-a_south,South Hanover Street,primary,100.01918176795027,4.0,False,4400.0,DedLane_TSP,DedLane_TSP
+49474051,49450379,B1-a_south,South Hanover Street,primary,75.67159344933556,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49474051,1921377383,B1-a_south,South Hanover Street,secondary,227.68772044224247,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49476065,49492788,B1-a_south,South Hanover Street,secondary,37.41927814945695,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49476065,49524638,B1-a_south,South Hanover Street,secondary,61.82139918855451,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49485629,49462937,B1-a_south,East Patapsco Avenue,secondary,143.30982752244748,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49485629,11337250637,B1-a_south,East Patapsco Avenue,secondary,90.14894091714352,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49492754,49492788,B1-a_south,South Hanover Street,secondary,21.755006868514958,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49492754,49539868,B1-a_south,South Hanover Street,secondary,41.820909826608926,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49492788,49476065,B1-a_south,South Hanover Street,secondary,37.41927814945695,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49492788,49492754,B1-a_south,South Hanover Street,secondary,21.755006868514958,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49499061,49499066,B1-a_south,South Hanover Street,secondary,12.109942311228197,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49499061,49539874,B1-a_south,South Hanover Street,secondary,48.267277631121694,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49499066,49499061,B1-a_south,South Hanover Street,secondary,12.109942311228197,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49499066,49538036,B1-a_south,South Hanover Street,secondary,52.91982630524615,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49500762,49421007,B1-a_south,South Hanover Street,primary,731.7875540332916,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+49500966,11337250637,B1-a_south,South Hanover Street,secondary,126.44210190395472,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49505782,49428819,B1-a_south,East Patapsco Avenue,secondary,53.52801407514699,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49505782,49548185,B1-a_south,East Patapsco Avenue,secondary,92.82166546827563,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49511092,49500966,B1-a_south,South Hanover Street,secondary,45.56648303930124,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49515228,49457040,B1-a_south,East Patapsco Avenue,secondary,74.54484991412801,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49515228,49521022,B1-a_south,East Patapsco Avenue,secondary,142.96612741184478,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49520209,49522465,B1-a_south,East Patapsco Avenue,secondary,135.43618601897782,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49520209,49523031,B1-a_south,East Patapsco Avenue,secondary,143.0441531,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49521022,49515228,B1-a_south,East Patapsco Avenue,secondary,142.96612741184478,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49521022,49523031,B1-a_south,East Patapsco Avenue,secondary,142.69789768839786,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49522465,49520209,B1-a_south,East Patapsco Avenue,secondary,135.43618601897782,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49522465,49524265,B1-a_south,East Patapsco Avenue,secondary,147.9894185926858,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49523031,49520209,B1-a_south,East Patapsco Avenue,secondary,143.0441531,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49523031,49521022,B1-a_south,East Patapsco Avenue,secondary,142.69789768839786,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49523726,49527108,B1-a_south,South Hanover Street,secondary,53.192650528674434,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49523726,49538036,B1-a_south,South Hanover Street,secondary,9.161486207428615,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49524265,49522465,B1-a_south,East Patapsco Avenue,secondary,147.9894185926858,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49524265,49548200,B1-a_south,East Patapsco Avenue,secondary,107.53386306583575,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49524638,49476065,B1-a_south,South Hanover Street,secondary,61.82139918855451,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49524638,11337250637,B1-a_south,South Hanover Street,secondary,65.69825526188426,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49526654,49548185,B1-a_south,East Patapsco Avenue,secondary,70.93144315474038,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49526654,610423044,B1-a_south,East Patapsco Avenue,secondary,153.4887920344236,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49527108,49523726,B1-a_south,South Hanover Street,secondary,53.192650528674434,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49527108,1704041489,B1-a_south,South Hanover Street,secondary,8.298300564,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49533578,49544524,B1-a_south,Potee Street,primary,388.94843863896966,4.0,False,4400.0,DedLane_TSP,DedLane_TSP
+49538036,49499066,B1-a_south,South Hanover Street,secondary,52.91982630524615,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49538036,49523726,B1-a_south,South Hanover Street,secondary,9.161486207428615,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49539868,49492754,B1-a_south,South Hanover Street,secondary,41.820909826608926,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49539868,49539874,B1-a_south,South Hanover Street,secondary,19.952909557946782,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49539874,49499061,B1-a_south,South Hanover Street,secondary,48.267277631121694,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49539874,49539868,B1-a_south,South Hanover Street,secondary,19.952909557946782,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49541621,49450379,B1-a_south,South Hanover Street,primary,126.71096947493393,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49541621,1034816049,B1-a_south,South Hanover Street,primary,125.84822957246665,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+49541707,49511092,B1-a_south,South Hanover Street,secondary,146.3218212,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49544524,49579004,B1-a_south,Potee Street,primary,741.4785208018372,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+49548185,49505782,B1-a_south,East Patapsco Avenue,secondary,92.82166546827563,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548185,49526654,B1-a_south,East Patapsco Avenue,secondary,70.93144315474038,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548195,49428819,B1-a_south,East Patapsco Avenue,secondary,23.04007642059786,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548195,49548197,B1-a_south,East Patapsco Avenue,secondary,79.04380314489569,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548197,49548195,B1-a_south,East Patapsco Avenue,secondary,79.04380314489569,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548197,49548200,B1-a_south,East Patapsco Avenue,secondary,72.23910579758272,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548200,49524265,B1-a_south,East Patapsco Avenue,secondary,107.53386306583575,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49548200,49548197,B1-a_south,East Patapsco Avenue,secondary,72.23910579758272,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49579004,266979975,B1-a_south,Potee Street,primary,510.5404606649081,2.0,False,2200.0,DedLane_TSP,DedLane_TSP
+266979975,49437729,B1-a_south,Potee Street,primary,66.52249064236823,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+610423044,49526654,B1-a_south,East Patapsco Avenue,secondary,153.4887920344236,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+610423044,842768118,B1-a_south,East Patapsco Avenue,secondary,75.62930524056874,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+632728837,49500762,B1-a_south,Potee Street,primary,162.58821437537907,2.0,False,2200.0,DedLane_TSP,DedLane_TSP
+842768006,610423044,B1-a_south,East Patapsco Avenue,secondary,37.10140206253861,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+908885978,49435518,B1-a_south,East Patapsco Avenue,secondary,64.20111505000568,2.25,False,2025.0,DedLane_TSP,DedLane_TSP
+908885978,49449239,B1-a_south,Potee Street,primary,386.9813917285669,2.0,False,2200.0,DedLane_TSP,DedLane_TSP
+1034816049,49541621,B1-a_south,South Hanover Street,primary,125.84822957246665,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+1034816049,1921377341,B1-a_south,South Hanover Street,primary,90.50240154480363,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+1704041489,49527108,B1-a_south,South Hanover Street,secondary,8.298300564,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+1921377315,49438892,B1-a_south,South Hanover Street,primary,41.26801213388343,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+1921377341,49464548,B1-a_south,South Hanover Street,primary,40.571334616203536,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+1921377341,1034816049,B1-a_south,South Hanover Street,primary,90.50240154480363,2.5,False,2750.0,DedLane_TSP,DedLane_TSP
+1921377383,49474051,B1-a_south,South Hanover Street,secondary,227.68772044224247,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+9932752703,49388560,B1-a_south,South Hanover Street,secondary,34.83759504358127,1.0,False,900.0,TSP_only,TSP_only
+11337250637,49435518,B1-a_south,East Patapsco Avenue,secondary,59.957896101763595,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+11337250637,49485629,B1-a_south,East Patapsco Avenue,secondary,90.14894091714352,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+11337250637,49524638,B1-a_south,South Hanover Street,secondary,65.69825526188426,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49399033,49438222,B1-b_approach,South Hanover Street,primary,235.56882958109367,3.0,False,3300.0,QueueJump_cap_2200,Untouched_cap_3300
+49438222,1921377315,B1-b_bridge,South Hanover Street,primary,694.0320003241842,2.5,False,2200.0,TSP_preserve_2200,DedLane_cap_1320
+1921377315,49438222,B1-b_bridge,South Hanover Street,primary,694.0320003241842,2.5,False,2200.0,TSP_preserve_2200,DedLane_cap_1320
+49401069,49503063,B1-c_cbd,Light Street,primary,135.46856205265058,4.5,False,4950.0,DedLane_TSP,DedLane_TSP
+49426754,841433540,B1-c_cbd,Light Street,primary,64.74894774849443,3.5,False,3850.0,DedLane_TSP,DedLane_TSP
+49426755,49426754,B1-c_cbd,Light Street,primary,123.78753748500317,5.0,False,5500.0,DedLane_TSP,DedLane_TSP
+49426762,9915815156,B1-c_cbd,Light Street,primary,11.542939530017266,6.0,False,6600.0,DedLane_TSP,DedLane_TSP
+49439308,288278897,B1-c_cbd,North Charles Street,secondary,92.89364426327985,4.0,False,3600.0,DedLane_TSP,DedLane_TSP
+49456207,49573525,B1-c_cbd,South Charles Street,tertiary,97.08968527487454,3.0,False,2250.0,DedLane_TSP,DedLane_TSP
+49456626,49479753,B1-c_cbd,South Charles Street,secondary,118.99074044885285,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49457503,49502937,B1-c_cbd,North Charles Street,secondary,109.74452940918835,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49457509,49457503,B1-c_cbd,North Charles Street,secondary,67.84432394126947,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49459849,49464275,B1-c_cbd,South Charles Street,tertiary,121.71626064258044,1.0,False,750.0,TSP_only,TSP_only
+49459851,49468891,B1-c_cbd,Light Street,tertiary,27.121196545717872,1.0,False,750.0,TSP_only,TSP_only
+49462986,49574884,B1-c_cbd,South Charles Street,secondary,82.60140509800661,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49464275,49574895,B1-c_cbd,South Charles Street,tertiary,20.585043232485216,1.0,False,750.0,TSP_only,TSP_only
+49468890,49459849,B1-c_cbd,South Charles Street,tertiary,27.041794552558176,1.0,False,750.0,TSP_only,TSP_only
+49468891,49484751,B1-c_cbd,Light Street,tertiary,88.92327549357984,1.0,False,750.0,TSP_only,TSP_only
+49469080,49522249,B1-c_cbd,North Charles Street,secondary,150.9747929,2.5,False,2250.0,DedLane_TSP,DedLane_TSP
+49470162,49479695,B1-c_cbd,South Charles Street,tertiary,101.30975288691768,1.0,False,750.0,TSP_only,TSP_only
+49470166,49473938,B1-c_cbd,Light Street,tertiary,16.283277355810192,2.0,False,1500.0,DedLane_TSP,DedLane_TSP
+49473938,49484730,B1-c_cbd,Light Street,tertiary,73.99819297383203,2.0,False,1500.0,DedLane_TSP,DedLane_TSP
+49474644,49456626,B1-c_cbd,South Charles Street,secondary,137.62790640034186,4.0,False,3600.0,DedLane_TSP,DedLane_TSP
+49479392,49514373,B1-c_cbd,North Charles Street,secondary,118.39319691249128,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49479410,49484761,B1-c_cbd,Light Street,tertiary,39.870792466481326,1.0,False,750.0,TSP_only,TSP_only
+49479695,49546336,B1-c_cbd,South Charles Street,tertiary,64.1065133,1.0,False,750.0,TSP_only,TSP_only
+49479699,49470166,B1-c_cbd,Light Street,tertiary,101.54577718459183,1.0,False,750.0,TSP_only,TSP_only
+49479719,1234772948,B1-c_cbd,Light Street,primary,85.93474788,4.5,False,4950.0,DedLane_TSP,DedLane_TSP
+49479753,49439308,B1-c_cbd,South Charles Street,secondary,82.09128257880813,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49482326,49459851,B1-c_cbd,Light Street,tertiary,71.98640695071705,1.0,False,750.0,TSP_only,TSP_only
+49484549,852344341,B1-c_cbd,North Charles Street,secondary,132.9721817770526,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49484730,49482326,B1-c_cbd,Light Street,tertiary,62.521683281258916,1.0,False,750.0,TSP_only,TSP_only
+49484751,49484756,B1-c_cbd,Light Street,tertiary,130.7461615497528,1.0,False,750.0,TSP_only,TSP_only
+49484756,49484757,B1-c_cbd,Light Street,tertiary,14.074592708129865,1.0,False,750.0,TSP_only,TSP_only
+49484757,49484759,B1-c_cbd,Light Street,tertiary,54.152767273315746,1.0,False,750.0,TSP_only,TSP_only
+49484759,49479410,B1-c_cbd,Light Street,tertiary,67.84298545933049,1.0,False,750.0,TSP_only,TSP_only
+49484761,49484763,B1-c_cbd,Light Street,tertiary,61.234642780191706,1.0,False,750.0,TSP_only,TSP_only
+49490145,49456207,B1-c_cbd,South Charles Street,tertiary,123.43636235749634,3.0,False,2250.0,DedLane_TSP,DedLane_TSP
+49496795,49531475,B1-c_cbd,South Charles Street,tertiary,69.68085232,1.0,False,750.0,TSP_only,TSP_only
+49498723,49496795,B1-c_cbd,South Charles Street,tertiary,48.239369089356956,1.0,False,750.0,TSP_only,TSP_only
+49501741,49470176,B1-c_cbd,North Charles Street,secondary,103.10787766897516,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49502937,49504457,B1-c_cbd,North Charles Street,secondary,62.176930273795435,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49503048,9915815123,B1-c_cbd,Light Street,primary,245.10933850196585,5.0,False,5500.0,DedLane_TSP,DedLane_TSP
+49503063,49426762,B1-c_cbd,Light Street,primary,224.27978345649115,5.0,False,5500.0,DedLane_TSP,DedLane_TSP
+49503122,49479719,B1-c_cbd,Light Street,primary,82.34418468,4.5,False,4950.0,DedLane_TSP,DedLane_TSP
+49503130,49503048,B1-c_cbd,Light Street,primary,135.16077155367014,5.5,False,6050.0,DedLane_TSP,DedLane_TSP
+49504457,49512565,B1-c_cbd,North Charles Street,secondary,75.45089067327575,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49514373,49501741,B1-c_cbd,North Charles Street,secondary,116.36729839436906,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+49522249,49479392,B1-c_cbd,North Charles Street,secondary,154.10805242740003,2.5,False,2250.0,DedLane_TSP,DedLane_TSP
+49529495,49468890,B1-c_cbd,South Charles Street,tertiary,91.66226745057753,1.0,False,750.0,TSP_only,TSP_only
+49531475,49529495,B1-c_cbd,South Charles Street,tertiary,112.77263044276587,1.0,False,750.0,TSP_only,TSP_only
+49541955,49498723,B1-c_cbd,South Charles Street,tertiary,117.87537818737034,1.0,False,750.0,TSP_only,TSP_only
+49546336,49490145,B1-c_cbd,South Charles Street,secondary,189.01538662545403,1.5,False,1350.0,TSP_only,TSP_only
+49573525,49462986,B1-c_cbd,South Charles Street,tertiary,17.948280163231306,3.0,False,2250.0,DedLane_TSP,DedLane_TSP
+49574884,49474644,B1-c_cbd,South Charles Street,secondary,161.98194584766475,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+49574895,49470162,B1-c_cbd,South Charles Street,tertiary,96.97891872987252,1.0,False,750.0,TSP_only,TSP_only
+267709614,49488417,B1-c_cbd,Light Street,primary,44.75388916023016,4.0,False,4400.0,DedLane_TSP,DedLane_TSP
+288278897,49484549,B1-c_cbd,North Charles Street,secondary,81.94002215369765,3.0,False,2700.0,DedLane_TSP,DedLane_TSP
+841433540,841433475,B1-c_cbd,Light Street,primary,113.94555634815363,2.0,False,2200.0,DedLane_TSP,DedLane_TSP
+841433540,4495515719,B1-c_cbd,Light Street,primary,77.05859962,1.5,False,1650.0,TSP_only,TSP_only
+841433546,49479699,B1-c_cbd,Light Street,secondary,59.640014923135865,2.5,False,2250.0,DedLane_TSP,DedLane_TSP
+852344247,49469080,B1-c_cbd,North Charles Street,secondary,105.46121255176463,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+852344341,49457509,B1-c_cbd,North Charles Street,secondary,136.11244163326936,2.0,False,1800.0,DedLane_TSP,DedLane_TSP
+1234772948,49503130,B1-c_cbd,Light Street,primary,35.39254783928917,5.0,False,5500.0,DedLane_TSP,DedLane_TSP
+4495515719,841433546,B1-c_cbd,Light Street,primary,55.899449793843765,1.5,False,1650.0,TSP_only,TSP_only
+9915815123,9915815157,B1-c_cbd,Light Street,primary,16.46416313526776,3.0,False,3300.0,DedLane_TSP,DedLane_TSP
+9915815156,267709614,B1-c_cbd,Light Street,primary,234.44364323098324,4.5,False,4950.0,DedLane_TSP,DedLane_TSP
+9915815157,49426755,B1-c_cbd,Light Street,primary,99.64770075993917,3.5,False,3850.0,DedLane_TSP,DedLane_TSP
