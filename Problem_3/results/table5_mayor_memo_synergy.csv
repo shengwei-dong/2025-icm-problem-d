@@ -1,0 +1,8 @@
+Metric,C1_Project_I,C6_Project_II,Additive_Sum,S_12_Coupled,Synergy_Delta
+Capital Investment (M USD),53.85,100.06,153.91,153.91,0.0
+Net System Welfare Saved (pax-min/h),6361.12,8831.62,15192.74,14931.48,-261.26
+Car-to-Transit Modal Shift (pax/h),213.43,299.65,513.08,508.88,-4.2
+Citywide Gini Reduction (-dG x 10^3),1.3796,0.7199,2.0995,1.8876,-0.2119
+KSI Crash Risk Reduction (-dSRI risk-km),17.195,3.758,20.953,21.396,0.443
+Night Exposure Reduction (-dE_night pm/h),1654.22,2746.01,4400.23,4382.59,-17.64
+Reclaimed Public Green & CLT Housing Land (ha),0.0,14.24,14.24,14.24,0.0

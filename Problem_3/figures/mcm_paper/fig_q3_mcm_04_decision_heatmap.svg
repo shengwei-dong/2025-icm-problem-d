@@ -1,0 +1,834 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="428.34875pt" height="203.813455pt" viewBox="0 0 428.34875 203.813455" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-02T17:27:17.253295</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 203.813455 
+L 428.34875 203.813455 
+L 428.34875 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.48875 125.481499 
+L 426.18875 125.481499 
+L 426.18875 21.198859 
+L 63.48875 21.198859 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5df5207294)">
+    <image xlink:href="data:image/png;base64,
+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" id="image3fccd5c9d7" transform="scale(1 -1) translate(0 -104.4)" x="63.6" y="-21.173455" width="362.64" height="104.4"/>
+   </g>
+   <g id="axes_2">
+    <g id="patch_3">
+     <path d="M 63.48875 21.198859 
+L 426.18875 21.198859 
+L 426.18875 21.198859 
+L 63.48875 21.198859 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <g id="matplotlib.axis_1">
+     <g id="xtick_1">
+      <g id="line2d_1"/>
+      <g id="text_1">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="76.442321" y="17.936164" transform="rotate(-0 76.442321 17.936164)">7.9%</text>
+      </g>
+     </g>
+     <g id="xtick_2">
+      <g id="line2d_2"/>
+      <g id="text_2">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="102.349464" y="17.936164" transform="rotate(-0 102.349464 17.936164)">7.0%</text>
+      </g>
+     </g>
+     <g id="xtick_3">
+      <g id="line2d_3"/>
+      <g id="text_3">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="128.256607" y="17.936164" transform="rotate(-0 128.256607 17.936164)">6.2%</text>
+      </g>
+     </g>
+     <g id="xtick_4">
+      <g id="line2d_4"/>
+      <g id="text_4">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="154.16375" y="17.936164" transform="rotate(-0 154.16375 17.936164)">8.3%</text>
+      </g>
+     </g>
+     <g id="xtick_5">
+      <g id="line2d_5"/>
+      <g id="text_5">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="180.070893" y="17.936164" transform="rotate(-0 180.070893 17.936164)">9.4%</text>
+      </g>
+     </g>
+     <g id="xtick_6">
+      <g id="line2d_6"/>
+      <g id="text_6">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="205.978036" y="17.936164" transform="rotate(-0 205.978036 17.936164)">7.1%</text>
+      </g>
+     </g>
+     <g id="xtick_7">
+      <g id="line2d_7"/>
+      <g id="text_7">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="231.885179" y="17.936164" transform="rotate(-0 231.885179 17.936164)">7.0%</text>
+      </g>
+     </g>
+     <g id="xtick_8">
+      <g id="line2d_8"/>
+      <g id="text_8">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="257.792321" y="17.936164" transform="rotate(-0 257.792321 17.936164)">7.4%</text>
+      </g>
+     </g>
+     <g id="xtick_9">
+      <g id="line2d_9"/>
+      <g id="text_9">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="283.699464" y="17.936164" transform="rotate(-0 283.699464 17.936164)">6.9%</text>
+      </g>
+     </g>
+     <g id="xtick_10">
+      <g id="line2d_10"/>
+      <g id="text_10">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="309.606607" y="17.936164" transform="rotate(-0 309.606607 17.936164)">7.5%</text>
+      </g>
+     </g>
+     <g id="xtick_11">
+      <g id="line2d_11"/>
+      <g id="text_11">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="335.51375" y="17.936164" transform="rotate(-0 335.51375 17.936164)">6.4%</text>
+      </g>
+     </g>
+     <g id="xtick_12">
+      <g id="line2d_12"/>
+      <g id="text_12">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="361.420893" y="17.936164" transform="rotate(-0 361.420893 17.936164)">5.4%</text>
+      </g>
+     </g>
+     <g id="xtick_13">
+      <g id="line2d_13"/>
+      <g id="text_13">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="387.328036" y="17.936164" transform="rotate(-0 387.328036 17.936164)">6.8%</text>
+      </g>
+     </g>
+     <g id="xtick_14">
+      <g id="line2d_14"/>
+      <g id="text_14">
+       <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="413.235179" y="17.936164" transform="rotate(-0 413.235179 17.936164)">6.8%</text>
+      </g>
+     </g>
+     <g id="text_15">
+      <!-- Fused Shrinkage-CRITIC $\times$ policy weight $w_k^*$ (%) -->
+      <g style="fill: #222222" transform="translate(166.82675 8.568)">
+       <text>
+        <tspan x="0" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">F</tspan>
+        <tspan x="4.390411" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">u</tspan>
+        <tspan x="8.387756" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">s</tspan>
+        <tspan x="11.981506" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">e</tspan>
+        <tspan x="15.978851" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">d</tspan>
+        <tspan x="19.976196" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="21.973114" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">S</tspan>
+        <tspan x="26.76712" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">h</tspan>
+        <tspan x="30.764465" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">r</tspan>
+        <tspan x="33.157959" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">i</tspan>
+        <tspan x="34.754791" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">n</tspan>
+        <tspan x="38.752136" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">k</tspan>
+        <tspan x="42.345886" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">a</tspan>
+        <tspan x="46.343231" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">g</tspan>
+        <tspan x="50.340576" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">e</tspan>
+        <tspan x="54.337921" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">-</tspan>
+        <tspan x="56.731415" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">C</tspan>
+        <tspan x="61.921997" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">R</tspan>
+        <tspan x="67.112579" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">I</tspan>
+        <tspan x="69.109497" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">T</tspan>
+        <tspan x="73.499908" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">I</tspan>
+        <tspan x="75.496826" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">C</tspan>
+        <tspan x="80.687408" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="87.284393" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="89.281311" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">p</tspan>
+        <tspan x="93.278656" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">o</tspan>
+        <tspan x="97.276001" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">l</tspan>
+        <tspan x="98.872833" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">i</tspan>
+        <tspan x="100.469666" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">c</tspan>
+        <tspan x="104.063416" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">y</tspan>
+        <tspan x="107.657166" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="109.654083" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">w</tspan>
+        <tspan x="114.844666" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">e</tspan>
+        <tspan x="118.84201" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">i</tspan>
+        <tspan x="120.438843" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">g</tspan>
+        <tspan x="124.436188" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">h</tspan>
+        <tspan x="128.433533" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">t</tspan>
+        <tspan x="130.43045" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="142.516447" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222"> </tspan>
+        <tspan x="144.513365" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">(</tspan>
+        <tspan x="146.906859" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">%</tspan>
+        <tspan x="153.297697" y="-0.624837" style="font-size: 7.2px; font-family: 'Arial'; fill: #222222">)</tspan>
+        <tspan x="82.684326" y="-0.624837" style="font-size: 7.2px; font-family: 'STIXGeneral'; fill: #222222">×</tspan>
+        <tspan x="132.427368" y="-0.624837" style="font-style: italic; font-size: 7.2px; font-family: 'STIXGeneral'; fill: #222222">w</tspan>
+        <tspan x="138.66879" y="-3.598438" style="font-size: 5.04px; font-family: 'STIXGeneral'; fill: #222222">*</tspan>
+        <tspan x="137.221497" y="1.635937" style="font-style: italic; font-size: 5.04px; font-family: 'STIXGeneral'; fill: #222222">k</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="matplotlib.axis_2"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_15">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <!-- $\Delta A$ city -->
+      <g style="fill: #333333" transform="translate(58.209872 143.968451) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.28125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="4.760651" y="-0.28125" style="font-style: italic; font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">A</tspan>
+        <tspan x="8.789398" y="-0.28125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333"> </tspan>
+        <tspan x="10.621353" y="-0.28125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">c</tspan>
+        <tspan x="13.918228" y="-0.28125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">i</tspan>
+        <tspan x="15.383148" y="-0.28125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">t</tspan>
+        <tspan x="17.215103" y="-0.28125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">y</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(79.217084 147.051141) rotate(-32)">Bus RoH</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(101.70124 149.190061) rotate(-32)">Mode shift</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(128.445327 148.66708) rotate(-32)">Walk RoH</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19"/>
+     <g id="text_20">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(155.377374 148.026606) rotate(-32)">Land (ha)</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20"/>
+     <g id="text_21">
+      <!-- $-\Delta\mathrm{SRI}$ -->
+      <g style="fill: #333333" transform="translate(188.618558 143.443831) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.546875" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">−</tspan>
+        <tspan x="4.516693" y="-0.546875" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="9.277344" y="-0.546875" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">S</tspan>
+        <tspan x="12.943451" y="-0.546875" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">R</tspan>
+        <tspan x="17.341446" y="-0.546875" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">I</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21"/>
+     <g id="text_22">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(205.949799 148.802607) rotate(-32)">Night exp.</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_22"/>
+     <g id="text_23">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(232.7989 148.214049) rotate(-32)">EMS time</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_23"/>
+     <g id="text_24">
+      <!-- $-\Delta\mathrm{Gini}$ -->
+      <g style="fill: #333333" transform="translate(265.10862 144.213274) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">−</tspan>
+        <tspan x="4.516693" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="9.277344" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">G</tspan>
+        <tspan x="14.037994" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">i</tspan>
+        <tspan x="15.871048" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">n</tspan>
+        <tspan x="19.167908" y="-0.5" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">i</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_24"/>
+     <g id="text_25">
+      <!-- $-\Delta L_{\mathrm{eq}}$ -->
+      <g style="fill: #333333" transform="translate(293.578089 142.394591) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.5625" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">−</tspan>
+        <tspan x="4.516693" y="-0.5625" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="9.277344" y="-0.5625" style="font-style: italic; font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">L</tspan>
+        <tspan x="12.943451" y="0.4275" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">e</tspan>
+        <tspan x="14.99278" y="0.4275" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">q</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_25"/>
+     <g id="text_26">
+      <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(310.832474 148.018956) rotate(-32)">CapEx (-)</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_26"/>
+     <g id="text_27">
+      <!-- $\Delta\mathrm{TSTT}$ (-) -->
+      <g style="fill: #333333" transform="translate(336.080105 148.421276) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="4.760651" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">T</tspan>
+        <tspan x="8.789398" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">S</tspan>
+        <tspan x="12.455505" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">T</tspan>
+        <tspan x="16.484253" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">T</tspan>
+        <tspan x="20.513" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333"> </tspan>
+        <tspan x="22.344955" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">(</tspan>
+        <tspan x="24.540726" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">-</tspan>
+        <tspan x="26.736496" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_27"/>
+     <g id="text_28">
+      <!-- $\Delta\mathrm{VKT}_{\mathrm{res}}$ (-) -->
+      <g style="fill: #333333" transform="translate(358.908833 150.344883) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">Δ</tspan>
+        <tspan x="4.760651" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">V</tspan>
+        <tspan x="9.521301" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">K</tspan>
+        <tspan x="14.281952" y="-0.203125" style="font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">T</tspan>
+        <tspan x="18.414649" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">r</tspan>
+        <tspan x="19.951646" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">e</tspan>
+        <tspan x="22.000975" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">s</tspan>
+        <tspan x="24.093444" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333"> </tspan>
+        <tspan x="25.925399" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">(</tspan>
+        <tspan x="28.121169" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">-</tspan>
+        <tspan x="30.31694" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_28"/>
+     <g id="text_29">
+      <!-- $D_{\mathrm{con}}$ (-) -->
+      <g style="fill: #333333" transform="translate(395.338556 143.769645) rotate(-32)">
+       <text>
+        <tspan x="0" y="-0.203125" style="font-style: italic; font-size: 6.6px; font-family: 'STIXGeneral'; fill: #333333">D</tspan>
+        <tspan x="4.760651" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">c</tspan>
+        <tspan x="6.809979" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">o</tspan>
+        <tspan x="9.117781" y="0.786875" style="font-size: 4.62px; font-family: 'STIXGeneral'; fill: #333333">n</tspan>
+        <tspan x="11.722583" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333"> </tspan>
+        <tspan x="13.554538" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">(</tspan>
+        <tspan x="15.750308" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">-</tspan>
+        <tspan x="17.946078" y="-0.203125" style="font-size: 6.6px; font-family: 'Arial'; fill: #333333">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_1">
+     <g id="line2d_29"/>
+     <g id="text_30">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="32.437175" transform="rotate(-0 59.98875 32.437175)">#1  C6 (Project II)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_30"/>
+     <g id="text_31">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="49.817615" transform="rotate(-0 59.98875 49.817615)">#2  C3 (East Infill)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_31"/>
+     <g id="text_32">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="67.198055" transform="rotate(-0 59.98875 67.198055)">#3  C5 (Lid Cap)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_32"/>
+     <g id="text_33">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="84.578495" transform="rotate(-0 59.98875 84.578495)">#4  C1 (Project I)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_33"/>
+     <g id="text_34">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="101.960918" transform="rotate(-0 59.98875 101.960918)">#5  C2 (Blvd Only)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_34"/>
+     <g id="text_35">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="59.98875" y="119.339375" transform="rotate(-0 59.98875 119.339375)">#6  C4 (Surf. BRT)</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="76.442321" y="31.493572" transform="rotate(-0 76.442321 31.493572)">1.00</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="102.349464" y="31.493572" transform="rotate(-0 102.349464 31.493572)">1.00</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="128.256607" y="31.493572" transform="rotate(-0 128.256607 31.493572)">1.00</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="154.16375" y="31.493572" transform="rotate(-0 154.16375 31.493572)">0.09</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="180.070893" y="31.493572" transform="rotate(-0 180.070893 31.493572)">0.87</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="205.978036" y="31.493572" transform="rotate(-0 205.978036 31.493572)">0.44</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="231.885179" y="31.493572" transform="rotate(-0 231.885179 31.493572)">1.00</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="257.792321" y="31.493572" transform="rotate(-0 257.792321 31.493572)">0.26</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="283.699464" y="31.493572" transform="rotate(-0 283.699464 31.493572)">0.80</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="309.606607" y="31.493572" transform="rotate(-0 309.606607 31.493572)">0.80</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="335.51375" y="31.493572" transform="rotate(-0 335.51375 31.493572)">0.50</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="361.420893" y="31.493572" transform="rotate(-0 361.420893 31.493572)">0.52</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="387.328036" y="31.493572" transform="rotate(-0 387.328036 31.493572)">0.30</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="413.235179" y="31.493572" transform="rotate(-0 413.235179 31.493572)">0.00</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="76.442321" y="48.874012" transform="rotate(-0 76.442321 48.874012)">0.19</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="102.349464" y="48.874012" transform="rotate(-0 102.349464 48.874012)">0.15</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="128.256607" y="48.874012" transform="rotate(-0 128.256607 48.874012)">0.11</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="154.16375" y="48.874012" transform="rotate(-0 154.16375 48.874012)">0.12</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="180.070893" y="48.874012" transform="rotate(-0 180.070893 48.874012)">0.37</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="205.978036" y="48.874012" transform="rotate(-0 205.978036 48.874012)">0.00</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="231.885179" y="48.874012" transform="rotate(-0 231.885179 48.874012)">0.18</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="257.792321" y="48.874012" transform="rotate(-0 257.792321 48.874012)">1.00</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="283.699464" y="48.874012" transform="rotate(-0 283.699464 48.874012)">0.44</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="309.606607" y="48.874012" transform="rotate(-0 309.606607 48.874012)">0.00</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="335.51375" y="48.874012" transform="rotate(-0 335.51375 48.874012)">0.98</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="361.420893" y="48.874012" transform="rotate(-0 361.420893 48.874012)">0.54</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="387.328036" y="48.874012" transform="rotate(-0 387.328036 48.874012)">1.00</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="413.235179" y="48.874012" transform="rotate(-0 413.235179 48.874012)">0.84</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="76.442321" y="66.254452" transform="rotate(-0 76.442321 66.254452)">0.22</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="102.349464" y="66.254452" transform="rotate(-0 102.349464 66.254452)">0.17</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="128.256607" y="66.254452" transform="rotate(-0 128.256607 66.254452)">0.11</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="154.16375" y="66.254452" transform="rotate(-0 154.16375 66.254452)">0.21</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="180.070893" y="66.254452" transform="rotate(-0 180.070893 66.254452)">0.31</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="205.978036" y="66.254452" transform="rotate(-0 205.978036 66.254452)">0.23</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="231.885179" y="66.254452" transform="rotate(-0 231.885179 66.254452)">0.20</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="257.792321" y="66.254452" transform="rotate(-0 257.792321 66.254452)">0.94</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="283.699464" y="66.254452" transform="rotate(-0 283.699464 66.254452)">0.35</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="309.606607" y="66.254452" transform="rotate(-0 309.606607 66.254452)">0.01</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="335.51375" y="66.254452" transform="rotate(-0 335.51375 66.254452)">0.00</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="361.420893" y="66.254452" transform="rotate(-0 361.420893 66.254452)">0.69</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="387.328036" y="66.254452" transform="rotate(-0 387.328036 66.254452)">0.95</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="413.235179" y="66.254452" transform="rotate(-0 413.235179 66.254452)">0.83</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="76.442321" y="83.634892" transform="rotate(-0 76.442321 83.634892)">0.60</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="102.349464" y="83.634892" transform="rotate(-0 102.349464 83.634892)">0.59</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="128.256607" y="83.634892" transform="rotate(-0 128.256607 83.634892)">0.73</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="154.16375" y="83.634892" transform="rotate(-0 154.16375 83.634892)">1.00</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="180.070893" y="83.634892" transform="rotate(-0 180.070893 83.634892)">0.00</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="205.978036" y="83.634892" transform="rotate(-0 205.978036 83.634892)">1.00</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="231.885179" y="83.634892" transform="rotate(-0 231.885179 83.634892)">0.65</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="257.792321" y="83.634892" transform="rotate(-0 257.792321 83.634892)">0.06</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="283.699464" y="83.634892" transform="rotate(-0 283.699464 83.634892)">1.00</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="309.606607" y="83.634892" transform="rotate(-0 309.606607 83.634892)">0.22</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="335.51375" y="83.634892" transform="rotate(-0 335.51375 83.634892)">0.78</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="361.420893" y="83.634892" transform="rotate(-0 361.420893 83.634892)">1.00</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="387.328036" y="83.634892" transform="rotate(-0 387.328036 83.634892)">0.87</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="413.235179" y="83.634892" transform="rotate(-0 413.235179 83.634892)">1.00</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="76.442321" y="101.015332" transform="rotate(-0 76.442321 101.015332)">0.00</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="102.349464" y="101.015332" transform="rotate(-0 102.349464 101.015332)">0.00</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="128.256607" y="101.015332" transform="rotate(-0 128.256607 101.015332)">0.00</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="154.16375" y="101.015332" transform="rotate(-0 154.16375 101.015332)">0.15</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="180.070893" y="101.015332" transform="rotate(-0 180.070893 101.015332)">1.00</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="205.978036" y="101.015332" transform="rotate(-0 205.978036 101.015332)">0.18</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="231.885179" y="101.015332" transform="rotate(-0 231.885179 101.015332)">0.00</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="257.792321" y="101.015332" transform="rotate(-0 257.792321 101.015332)">0.28</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="283.699464" y="101.015332" transform="rotate(-0 283.699464 101.015332)">0.69</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="309.606607" y="101.015332" transform="rotate(-0 309.606607 101.015332)">1.00</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="335.51375" y="101.015332" transform="rotate(-0 335.51375 101.015332)">0.77</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="361.420893" y="101.015332" transform="rotate(-0 361.420893 101.015332)">0.00</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="387.328036" y="101.015332" transform="rotate(-0 387.328036 101.015332)">0.89</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="413.235179" y="101.015332" transform="rotate(-0 413.235179 101.015332)">0.25</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="76.442321" y="118.395772" transform="rotate(-0 76.442321 118.395772)">0.59</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="102.349464" y="118.395772" transform="rotate(-0 102.349464 118.395772)">0.48</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="128.256607" y="118.395772" transform="rotate(-0 128.256607 118.395772)">0.43</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="154.16375" y="118.395772" transform="rotate(-0 154.16375 118.395772)">0.00</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="180.070893" y="118.395772" transform="rotate(-0 180.070893 118.395772)">0.00</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="205.978036" y="118.395772" transform="rotate(-0 205.978036 118.395772)">0.41</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="231.885179" y="118.395772" transform="rotate(-0 231.885179 118.395772)">0.52</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="257.792321" y="118.395772" transform="rotate(-0 257.792321 118.395772)">0.00</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="283.699464" y="118.395772" transform="rotate(-0 283.699464 118.395772)">0.00</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="309.606607" y="118.395772" transform="rotate(-0 309.606607 118.395772)">0.00</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="335.51375" y="118.395772" transform="rotate(-0 335.51375 118.395772)">1.00</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="361.420893" y="118.395772" transform="rotate(-0 361.420893 118.395772)">0.56</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="387.328036" y="118.395772" transform="rotate(-0 387.328036 118.395772)">0.00</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="413.235179" y="118.395772" transform="rotate(-0 413.235179 118.395772)">0.91</text>
+   </g>
+   <g id="line2d_35">
+    <path d="M 167.117321 125.481499 
+L 167.117321 21.198859 
+" clip-path="url(#p5df5207294)" style="fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 270.745893 125.481499 
+L 270.745893 21.198859 
+" clip-path="url(#p5df5207294)" style="fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 322.560179 125.481499 
+L 322.560179 21.198859 
+" clip-path="url(#p5df5207294)" style="fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 96.13175 177.984119 
+L 393.54575 177.984119 
+L 393.54575 169.722619 
+L 96.13175 169.722619 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_29">
+     <g id="line2d_38">
+      <defs>
+       <path id="m7f43408efd" d="M 0 0 
+L 0 2 
+" style="stroke: #333333; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7f43408efd" x="96.13175" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_120">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="96.13175" y="188.580311" transform="rotate(-0 96.13175 188.580311)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m7f43408efd" x="155.61455" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_121">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="155.61455" y="188.580311" transform="rotate(-0 155.61455 188.580311)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m7f43408efd" x="215.09735" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_122">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="215.09735" y="188.580311" transform="rotate(-0 215.09735 188.580311)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m7f43408efd" x="274.58015" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_123">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="274.58015" y="188.580311" transform="rotate(-0 274.58015 188.580311)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m7f43408efd" x="334.06295" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_124">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="334.06295" y="188.580311" transform="rotate(-0 334.06295 188.580311)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m7f43408efd" x="393.54575" y="177.984119" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_125">
+      <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="393.54575" y="188.580311" transform="rotate(-0 393.54575 188.580311)">1.0</text>
+     </g>
+    </g>
+    <g id="text_126">
+     <!-- Normalized QoL utility score $Z_{mk} \in [0, 1]$ (1.00 = citywide best, 0.00 = worst) -->
+     <g style="fill: #222222" transform="translate(112.23875 199.893455)">
+      <text>
+       <tspan x="0" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">N</tspan>
+       <tspan x="5.777344" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">o</tspan>
+       <tspan x="10.226562" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">r</tspan>
+       <tspan x="12.890625" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">m</tspan>
+       <tspan x="19.554688" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">a</tspan>
+       <tspan x="24.003906" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">l</tspan>
+       <tspan x="25.78125" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">i</tspan>
+       <tspan x="27.558594" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">z</tspan>
+       <tspan x="31.558594" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">e</tspan>
+       <tspan x="36.007812" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">d</tspan>
+       <tspan x="40.457031" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="42.679688" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">Q</tspan>
+       <tspan x="48.902344" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">o</tspan>
+       <tspan x="53.351562" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">L</tspan>
+       <tspan x="57.800781" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="60.023438" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">u</tspan>
+       <tspan x="64.472656" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">t</tspan>
+       <tspan x="66.695312" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">i</tspan>
+       <tspan x="68.472656" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">l</tspan>
+       <tspan x="70.25" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">i</tspan>
+       <tspan x="72.027344" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">t</tspan>
+       <tspan x="74.25" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">y</tspan>
+       <tspan x="78.25" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="80.472656" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">s</tspan>
+       <tspan x="84.472656" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">c</tspan>
+       <tspan x="88.472656" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">o</tspan>
+       <tspan x="92.921875" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">r</tspan>
+       <tspan x="95.585938" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">e</tspan>
+       <tspan x="100.035156" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="139.203021" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="141.425677" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">(</tspan>
+       <tspan x="144.089739" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">1</tspan>
+       <tspan x="148.538958" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">.</tspan>
+       <tspan x="150.761614" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">0</tspan>
+       <tspan x="155.210833" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">0</tspan>
+       <tspan x="159.660052" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="161.882708" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">=</tspan>
+       <tspan x="166.554583" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="168.777239" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">c</tspan>
+       <tspan x="172.777239" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">i</tspan>
+       <tspan x="174.554583" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">t</tspan>
+       <tspan x="176.777239" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">y</tspan>
+       <tspan x="180.777239" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">w</tspan>
+       <tspan x="186.554583" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">i</tspan>
+       <tspan x="188.331927" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">d</tspan>
+       <tspan x="192.781146" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">e</tspan>
+       <tspan x="197.230364" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="199.453021" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">b</tspan>
+       <tspan x="203.902239" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">e</tspan>
+       <tspan x="208.351458" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">s</tspan>
+       <tspan x="212.351458" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">t</tspan>
+       <tspan x="214.574114" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">,</tspan>
+       <tspan x="216.796771" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="219.019427" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">0</tspan>
+       <tspan x="223.468646" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">.</tspan>
+       <tspan x="225.691302" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">0</tspan>
+       <tspan x="230.140521" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">0</tspan>
+       <tspan x="234.589739" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="236.812396" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">=</tspan>
+       <tspan x="241.484271" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222"> </tspan>
+       <tspan x="243.706927" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">w</tspan>
+       <tspan x="249.484271" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">o</tspan>
+       <tspan x="253.933489" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">r</tspan>
+       <tspan x="256.597552" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">s</tspan>
+       <tspan x="260.597552" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">t</tspan>
+       <tspan x="262.820208" y="-0.171875" style="font-size: 8px; font-family: 'Arial'; fill: #222222">)</tspan>
+       <tspan x="102.257812" y="-0.171875" style="font-style: italic; font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">Z</tspan>
+       <tspan x="106.70575" y="1.028125" style="font-style: italic; font-size: 5.6px; font-family: 'STIXGeneral'; fill: #222222">m</tspan>
+       <tspan x="110.748897" y="1.028125" style="font-style: italic; font-size: 5.6px; font-family: 'STIXGeneral'; fill: #222222">k</tspan>
+       <tspan x="115.195266" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">∈</tspan>
+       <tspan x="122.275201" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">[</tspan>
+       <tspan x="124.939172" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">0</tspan>
+       <tspan x="128.939126" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">,</tspan>
+       <tspan x="132.539095" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">1</tspan>
+       <tspan x="136.53905" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #222222">]</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABNcAAAAiCAYAAAB8+z+dAAACAUlEQVR4nO3YQU7DMAAEwMD//8sBKemFAxBXXdYurWDm1sjZ2ImTSvvy9n4c2ydff30c24YHk0NZ3sqsK+NWZg3jy7yVWdfyzuNWZmX7Y2VWmnf3fRvm/YV36mnXOTh5lLUPwmauuQd7rc1K80b5+8Q8krz8OzFYZzguyYuzwvkm+yNfU5gfjBvujYnnvpdzG88j28t7+06Fc43vUbLObebZjeZxe77xeRN7PlnDVFY4t/MzDt/Z+Lnfnlv6PO99b9vv/o/yvo2b+Ta1zyrPWjePlVkz49Zfc+F7vD/L/c7+pM/39rhrfnxsZVY430es/SH3dvH9Hm/KwT/r6ZrBmKvjynPbuf7GNfd/vPYjG/d6HgUAAAAAJJRrAAAAAFBSrgEAAABASbkGAAAAACXlGgAAAACUlGsAAAAAUFKuAQAAAEBJuQYAAAAAJeUaAAAAAJSUawAAAABQUq4BAAAAQEm5BgAAAAAl5RoAAAAAlJRrAAAAAFBSrgEAAABASbkGAAAAACXlGgAAAACUlGsAAAAAUFKuAQAAAEBJuQYAAAAAJeUaAAAAAJSUawAAAABQUq4BAAAAQEm5BgAAAAAl5RoAAAAAlJRrAAAAAFBSrgEAAABASbkGAAAAACXlGgAAAACUlGsAAAAAUFKuAQAAAEBJuQYAAAAAJeUaAAAAAGydC91kFwRZw5YoAAAAAElFTkSuQmCC" id="imageacef0149ef" transform="scale(1 -1) translate(0 -8.16)" x="96.24" y="-169.68" width="297.36" height="8.16"/>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5df5207294">
+   <rect x="63.48875" y="21.198859" width="362.7" height="104.28264"/>
+  </clipPath>
+ </defs>
+</svg>

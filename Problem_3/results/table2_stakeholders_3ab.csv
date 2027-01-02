@@ -1,0 +1,10 @@
+Group,Unit,P0_Base,C1_South,C6_West,S_12_Synergy,Delta_West_Pct
+G1a West Balt. Transit Residents (307 stops -> CBD),min,28.69,28.58,27.31,27.16,-4.81
+G1b South Balt. Transit Residents (126 stops -> East Port),min,70.3,52.57,68.36,51.94,-2.76
+G2a Cross-Trench Pedestrians (Walk Detour Ratio PDR),ratio,1.4186,1.4186,1.3744,1.3744,-3.12
+G2b Night Unsheltered & Arterial Exposure Saved (RoH),pax-min/h,0.0,1654.22,2746.01,4382.59,1.78
+G3a Hospital Workers (West Balt. -> JHH / UMMC avg),min,29.39,29.39,26.52,26.52,-9.75
+G3b EMS Level-I Trauma Peak Auto Response (Citywide Signed),min,5.6011,5.6018,5.5885,5.5909,-0.22
+"G4a West Suburban Auto Commuters (I-70/Arbutus Z8,Z13 -> CBD)",min,24.08,24.1,24.05,24.11,-0.12
+G4b Suburban MARC Rail-to-CBD Multimodal Commuters (MARC_WB -> CBD),min,19.74,19.65,18.49,18.37,-6.33
+G5 Downtown Visitors & Night Event Riders (Stadium -> West Balt.),min,43.37,43.36,42.72,42.72,-1.5

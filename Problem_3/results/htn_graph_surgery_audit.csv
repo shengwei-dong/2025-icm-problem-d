@@ -1,0 +1,14 @@
+Category,ID,u,v,Length_m,Cap_P0,P0_Flow_vehh,P0_VC,Audit_Note
+Removed_HTN_Edge,HTN_WB_East,49408685,49396087,778.3,4000.0,1325.1,0.331,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Removed_HTN_Edge,HTN_WB_West,49396087,49502982,1292.4,6000.0,1325.1,0.221,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Removed_HTN_Edge,HTN_WB_OnRamp,49396094,49396087,323.9,3200.0,0.0,0.0,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Removed_HTN_Edge,HTN_EB_West,49519849,49408709,1309.2,5000.0,1410.1,0.282,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Removed_HTN_Edge,HTN_EB_East,49408709,49408689,741.1,4000.0,1410.1,0.353,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Removed_HTN_Edge,HTN_EB_OffRamp,49408709,49419432,332.2,3200.0,0.0,0.0,"MDOT B240040 peak dir=1,116 veh/h; Exit4 ramps S2009240049/50=650/568 veh/h"
+Drive_Walk_Stitch,S1,49448074,49448080,105.8,0.0,0.0,0.0,N Stricker St
+Drive_Walk_Stitch,S2,49502965,49519824,110.0,0.0,0.0,0.0,N Carrollton Ave
+Drive_Walk_Stitch,S3,49482351,49482347,120.4,0.0,0.0,0.0,N Fremont Ave
+Drive_Walk_Stitch,S4,49396094,49423815,115.7,0.0,0.0,0.0,W Cherry Blossom / Poppleton
+Drive_Walk_Stitch,S5,49408685,49408689,115.9,0.0,0.0,0.0,East Portal (PA Ave / N Arch)
+Walk_Greenway_Stitch,S6,2610340418,49564778,310.5,0.0,0.0,0.0,N Vincent St Greenway
+Walk_Greenway_Stitch,S7,49502968,992820333,213.2,0.0,0.0,0.0,N Woodyear St Greenway
