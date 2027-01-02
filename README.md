@@ -3,6 +3,12 @@
 **2025 美赛 D 题（巴尔的摩城市交通网络重构）全套建模文档、耦合求解代码、审计数据表与论文级矢量配图仓库。**  
 全仓库按问题模块（`cleaned_data/` → `Problem_1/` → `Problem_2/` → `Problem_3/`）严格解耦组织，所有代码均使用**相对路径**，队友克隆仓库后可直接跨机复现；所有论文图均导出无损矢量格式（`.pdf` Type-42 字体 + 可编辑 `.svg`）及 `300-DPI .png` 预览。
 
+### 全题总体技术路线图（Master Technical Roadmap）
+
+![2025 ICM Problem D Master Technical Roadmap](figures/fig00_overall_problem_flowchart.png)
+
+矢量原图：[`figures/fig00_overall_problem_flowchart.pdf`](figures/fig00_overall_problem_flowchart.pdf) · [`figures/fig00_overall_problem_flowchart.svg`](figures/fig00_overall_problem_flowchart.svg) · 复现脚本：[`plot_overall_flowchart.py`](plot_overall_flowchart.py)
+
 ---
 
 ## 一、全仓库目录结构（Repository Structure）
@@ -15,6 +21,11 @@
 ├── requirements.txt                     # Python 依赖环境清单
 ├── clean_data.py                        # 原始数据清洗与拓扑校验流水线
 ├── cleaned_data/                        # 清洗后的驾车网/步行网/AADT/公交站点与线路表
+├── plot_overall_flowchart.py            # 全题总技术路线图绘制脚本（基于 mcm-figures，ocean 主题）
+├── plot_lib/                            # 根目录内置 mcm-figures 绘图引擎（脱离全局路径复现）
+│   ├── mcm_style.py
+│   └── diagram_kit.py
+├── figures/                             # 全题总览图输出（fig00_overall_problem_flowchart.{pdf,svg,png}）
 │
 ├── Problem_1/                           # 第一问：Key Bridge 坍塌冲击与重建评估 (v5.2)
 │   ├── code/
@@ -57,6 +68,7 @@
 | 阶段 | 脚本路径 | 代码角色 | 核心模型与算法 | 主要输出目录 |
 |---|---|---|---|---|
 | **0. 数据层** | `clean_data.py` | 数据清洗 | 驾车/步行图连通分量提取、OSM 车道与限速修复、MDOT AADT 匹配、公交站点清洗 | `cleaned_data/` |
+| **0. 总览图** | `plot_overall_flowchart.py` | 论文总览图 | 基于 `plot_lib/{mcm_style,diagram_kit}.py` 绘制 Q1–Q3 及市长备忘录四阶段技术路线图 | `figures/` |
 | **1. 第一问** | `Problem_1/code/q1_model_solve.py` | 建模+求解 | 13 分区双层熵正则 WLS OD 反推（`L-BFGS-B`）+ 双共轭 Frank-Wolfe（`BFW`）+ `Akçelik` 排队延误 | `Problem_1/results/` |
 | **1. 第一问** | `Problem_1/code/q1_visualize_oprize.py` | 论文绘图 | 断桥流量重分配弦图、货运绕行与安全、情景消融、利益相关者与标定敏感性 | `Problem_1/figures/oprize/` |
 | **2. 第二问** | `Problem_2/code/q2_model_solve.py` | 建模+求解 | 切向内积 58 条公交线拓扑重构、`2.0 km` 步行缩并三层超图、`2×2` Hanover 桥测试、`ω=0.50` 阻尼不动点 | `Problem_2/results/` |
@@ -94,6 +106,10 @@
    python Problem_3/code/q3_model_solve.py
    python Problem_3/code/q3_visualize_mcm.py
    python Problem_3/code/q3_visualize_clean.py
+   ```
+6. **全题总体技术路线图**：
+   ```bash
+   python plot_overall_flowchart.py
    ```
 
 各问详细数学公式、表格解读与局限性审计请直接查阅：
